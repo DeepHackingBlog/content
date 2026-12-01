@@ -21,7 +21,7 @@ Ah nono espera, esta es la más famosa, pero no la mejor.
 
 ![Certificación CWP de WiFiChallenge](https://cdn.deephacking.tech/i/posts/wifichallenge-cwp-review/wifichallenge-cwp-review-2.avif)
 
-Ahora sí. Vamos a hablar de la [Certified WiFiChallenge Professional](https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp-esp?ref=4f2784), en otras palabras, el [CWP](https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp-esp?ref=4f2784).
+Ahora sí. Vamos a hablar de la [Certified WiFiChallenge Professional](https://academy.securitypaths.com/es/courses/certified-wifichallenge-professional-cwp?ref=DEEPHACKING), en otras palabras, el [CWP](https://academy.securitypaths.com/es/courses/certified-wifichallenge-professional-cwp?ref=DEEPHACKING).
 
 - [¿Qué es el CWP?](#qué-es-el-cwp)
 - [Temario](#temario)
@@ -32,7 +32,7 @@ Ahora sí. Vamos a hablar de la [Certified WiFiChallenge Professional](https://a
 
 ## ¿Qué es el CWP?
 
-El [CWP](https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp-esp?ref=4f2784) es una certificación nacida del proyecto de WiFiChallenge Lab, para quien no lo conozca, es un laboratorio de hacking wifi totalmente virtual, es decir, los puntos de acceso están totalmente virtualizados y no tienes la necesidad de tener una tarjeta de red comprada. En otras palabras: _"tienes una máquina virtual con muchos wifi's disponibles dentro"_.
+El [CWP](https://academy.securitypaths.com/es/courses/certified-wifichallenge-professional-cwp?ref=DEEPHACKING) es una certificación nacida del proyecto de WiFiChallenge Lab, para quien no lo conozca, es un laboratorio de hacking wifi totalmente virtual, es decir, los puntos de acceso están totalmente virtualizados y no tienes la necesidad de tener una tarjeta de red comprada. En otras palabras: _"tienes una máquina virtual con muchos wifi's disponibles dentro"_.
 
 ![WiFiChallenge Lab interfaz de laboratorio virtual de hacking WiFi](https://cdn.deephacking.tech/i/posts/wifichallenge-cwp-review/wifichallenge-cwp-review-3.avif)
 
@@ -60,7 +60,7 @@ Según la propia página del CWP, el curso abarca los siguientes temas:
 - Experiencia en el mundo real
 - Securización de redes Wi-Fi
 
-Puedes obtener más información de cada tema en la [página oficial del curso CWP](https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp-esp?ref=4f2784). El caso es que en el curso aprendes la teoría y práctica de todos los tipos de wifi existentes a día de hoy. Lo verdaderamente interesante es la parte práctica gracias a que se apoya en el laboratorio de WiFiChallenge, que está dividido por retos en formato _Capture The Flag (CTF)_:
+Puedes obtener más información de cada tema en la [página oficial del curso CWP](https://academy.securitypaths.com/es/courses/certified-wifichallenge-professional-cwp?ref=DEEPHACKING). El caso es que en el curso aprendes la teoría y práctica de todos los tipos de wifi existentes a día de hoy. Lo verdaderamente interesante es la parte práctica gracias a que se apoya en el laboratorio de WiFiChallenge, que está dividido por retos en formato _Capture The Flag (CTF)_:
 
 ![Retos CTF del WiFiChallenge Lab organizados por dificultad](https://cdn.deephacking.tech/i/posts/wifichallenge-cwp-review/wifichallenge-cwp-review-4.avif)
 
@@ -68,7 +68,7 @@ Mientras vas aprendiendo en el curso del CWP irás poniendo todo en práctica en
 
 Además de todo esto, hay un detalle especialmente interesante y que no se suele ver en ninguna otra certificación, y es que el curso está completamente en español. A la hora de comprarlo tienes para elegir entre español e inglés:
 
-[![Opciones de idioma disponibles para el curso CWP en español e inglés](https://cdn.deephacking.tech/i/posts/wifichallenge-cwp-review/wifichallenge-cwp-review-5.avif)](https://academy.wifichallenge.com/?ref=4f2784)
+[![Opciones de idioma disponibles para el curso CWP en español e inglés](https://cdn.deephacking.tech/i/posts/wifichallenge-cwp-review/wifichallenge-cwp-review-5.avif)](https://academy.securitypaths.com/es/?ref=DEEPHACKING)
 
 Por lo que en esta certificación no existe la barrera del idioma. También tened en cuenta este detalle si optáis por comprarla, no os equivoqueis de versión, aunque siempre contactando con soporte os la modificarán sin problemas.
 
@@ -108,7 +108,7 @@ Por este tipo de cosas pienso que el CWP es bastante superior a cualquier otra c
 
 ## Examen
 
-Cuando compras el [CWP](https://academy.wifichallenge.com/courses/certified-wifichallenge-professional-cwp-esp?ref=4f2784) viene incluido un intento gratuito de examen. Aunque también puedes hacer el examen sin necesidad de comprar el curso, puedes obtener más información en la [página oficial del examen CWP](https://academy.wifichallenge.com/pages/examen?ref=4f2784).
+Cuando compras el [CWP](https://academy.securitypaths.com/es/courses/certified-wifichallenge-professional-cwp?ref=DEEPHACKING) viene incluido un intento gratuito de examen. Aunque también puedes hacer el examen sin necesidad de comprar el curso, puedes obtener más información en la [página oficial del examen CWP](https://academy.securitypaths.com/es/exam/cwp-exam?ref=DEEPHACKING).
 
 Sobre el examen no hay mucho que comentar, te conectas por SSH a un equipo y desde ese equipo tienes que comprometer como mínimo 4 de los 5 AP disponibles en el entorno. Para esta tarea tienes un tiempo límite de 6 horas, después de esas 6 horas, deberás de hacer un informe estilo write-up de como has comprometido los distintos AP. Para enviar este informe tienes como límite 24h una vez finalizada la parte práctica del examen.
 
@@ -116,4 +116,4 @@ Tras el envío, tu reporte se revisará y, tanto si apruebas como si no, obtendr
 
 ## Conclusión
 
-Y pues listo, creo que he hablado de prácticamente todo lo relevante y puntos a tener en cuenta para que consideres si esta certificación puede ayudar a tu desarrollo profesional. Tanto si sí, como si no, lo que está claro es que es el mejor curso y certificación de hacking wifi existente a día de hoy, ya no solo por todo lo que he comentado, que de ahí cada uno sacará sus propias conclusiones, sino porque conozco personalmente a la persona que está detrás del curso y sé de primera mano el trabajo, esfuerzo y cariño que ha puesto sobre este proyecto. Por esto, y por todo lo ya comentado, recomiendo el [Certified WiFiChallenge Professional (CWP)](https://academy.wifichallenge.com/?ref=4f2784).
+Y pues listo, creo que he hablado de prácticamente todo lo relevante y puntos a tener en cuenta para que consideres si esta certificación puede ayudar a tu desarrollo profesional. Tanto si sí, como si no, lo que está claro es que es el mejor curso y certificación de hacking wifi existente a día de hoy, ya no solo por todo lo que he comentado, que de ahí cada uno sacará sus propias conclusiones, sino porque conozco personalmente a la persona que está detrás del curso y sé de primera mano el trabajo, esfuerzo y cariño que ha puesto sobre este proyecto. Por esto, y por todo lo ya comentado, recomiendo el [Certified WiFiChallenge Professional (CWP)](https://academy.securitypaths.com/es/?ref=DEEPHACKING).
