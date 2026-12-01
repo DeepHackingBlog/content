@@ -3,7 +3,7 @@ id: "wifichallenge-cwp-review"
 title: "Certified WiFiChallenge Professional (CWP) Review 2025 - The Best WiFi Hacking Certification"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2024-11-26
-updatedDate: 2024-11-26
+updatedDate: 2026-12-01
 image: "https://cdn.deephacking.tech/i/posts/wifichallenge-cwp-review/wifichallenge-cwp-review-0.webp"
 description: "Complete review of the CWP (Certified WiFiChallenge Professional) certification, the best WiFi hacking certification on the market. Analysis of the course, lab, exam, and comparison with OSWP."
 categories:
@@ -22,6 +22,8 @@ Oh no wait, this is the most famous one, but not the best.
 ![CWP Certification from WiFiChallenge](https://cdn.deephacking.tech/i/posts/wifichallenge-cwp-review/wifichallenge-cwp-review-2.avif)
 
 Now that's right. Let's talk about the [Certified WiFiChallenge Professional](https://academy.securitypaths.com/courses/certified-wifichallenge-professional-cwp?ref=DEEPHACKING), in other words, the [CWP](https://academy.securitypaths.com/courses/certified-wifichallenge-professional-cwp?ref=DEEPHACKING).
+
+> **Note (December 2026):** the WiFiChallenge academy, where the CWP is taught, has rebranded and is now called [SecurityPaths](https://academy.securitypaths.com/?ref=DEEPHACKING). The certification keeps its name (Certified WiFiChallenge Professional) and the lab is still available at [lab.wifichallenge.com](https://lab.wifichallenge.com/). The links in this article already point to the new website.
 
 - [What is the CWP?](#what-is-the-cwp)
 - [Syllabus](#syllabus)
