@@ -13,7 +13,7 @@ featured: false
 lang: "es"
 ---
 
-Previamente hemos hablado en otro artículo del [Unconstrained Delegation](/es/posts/unconstrained-delegation-kerberos/) y gracias a ello, sabemos que la delegación es un mecanismo existente en Kerberos para la delegación de credenciales y la impersonación de usuarios en un Directorio Activo.
+Previamente hemos hablado en otro artículo del [Unconstrained Delegation](/es/posts/unconstrained-delegation/) y gracias a ello, sabemos que la delegación es un mecanismo existente en Kerberos para la delegación de credenciales y la impersonación de usuarios en un Directorio Activo.
 
 Debido a que la delegación no restringida era demasiado insegura, Microsoft decidió lanzar dos opciones más seguras, el Constrained Delegation y el Resource-Based Constrained Delegation, también conocido como RBCD.
 
@@ -23,8 +23,8 @@ En cualquier caso, el verdadero fin del artículo es obtener la suficiente base 
 
 > Antes de leer este artículo es importante que no solo conozcas cómo funciona Kerberos, sino que también hayas visto y conozcas el funcionamiento de la delegación no restringida. De ambos temas hay artículos en el blog:
 > 
-> - [Humilde intento de explicar Kerberos](/es/posts/humilde-intento-de-explicar-kerberos/)
-> - [Unconstrained Delegation – Kerberos](/es/posts/unconstrained-delegation-kerberos/)
+> - [Humilde intento de explicar Kerberos](/es/posts/como-funciona-el-protocolo-kerberos/)
+> - [Unconstrained Delegation – Kerberos](/es/posts/unconstrained-delegation/)
 
 - [Constrained Delegation](#constrained-delegation)
 - [Resource-Based Constrained Delegation (RBCD)](#resource-based-constrained-delegation-rbcd)

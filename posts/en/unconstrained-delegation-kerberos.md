@@ -15,7 +15,7 @@ lang: "en"
 
 Unconstrained Delegation is an existing feature in Active Directory environments that allows, so to speak, "blindly trusting" a domain computer (or user, although the latter is not the most common). When we talk about "trusting," I'm referring to, for example, allowing that computer or user to carry out actions on my behalf.
 
-> If you haven't read it, I recommend that before continuing you read [Humble Attempt to Explain Kerberos](/en/posts/humilde-intento-de-explicar-kerberos/)
+> If you haven't read it, I recommend that before continuing you read [Humble Attempt to Explain Kerberos](/en/posts/how-the-kerberos-protocol-works/)
 
 In Kerberos, the way to be able to say "I am me" is through a TGT, this is how we prove who we are in this type of environment. Therefore, for a computer or user to be able to perform actions on my behalf, they will need my TGT. And this is somewhat the basic idea of delegation.
 

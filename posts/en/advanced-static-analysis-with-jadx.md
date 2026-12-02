@@ -17,7 +17,7 @@ Hello again! In the previous article we took our first steps in the static analy
 
 In this post we are going to push *Jadx* to a more advanced level: we will look at the logic behind an analysis, how to follow the trail of data inside the application, how to deal with obfuscated code and what to do when the tool is unable to show us the code.
 
-I assume you already have *Jadx* installed and that you know how to open an *APK* and move around its tabs, since we covered that in the previous article. If not, I recommend you take a look at it before continuing with this article. You can find it [here](https://blog.deephacking.tech/en/posts/introduccion-al-analisis-estatico-en-aplicaciones-android/).
+I assume you already have *Jadx* installed and that you know how to open an *APK* and move around its tabs, since we covered that in the previous article. If not, I recommend you take a look at it before continuing with this article. You can find it [here](https://blog.deephacking.tech/en/posts/introduction-to-static-analysis-in-android-applications/).
 
 Throughout the article we are going to work with a vulnerable application called ***InsecureShop***, designed precisely to practice this kind of analysis. You can download it from its official website:
 

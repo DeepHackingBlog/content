@@ -17,7 +17,7 @@ Si indagamos en el mundo de los cursos de ciberseguridad (o cualquier otro secto
 
 ![Ejemplo de cursos básicos de ciberseguridad](https://cdn.deephacking.tech/i/posts/maldevacademy-offensive-phishing-operations-review/maldevacademy-offensive-phishing-operations-review-1.avif)
 
-Sin embargo, cuanto más avances en un sector y más busques sobre temas especializados y complejos, menos información encontrarás, o al menos, menos centralizada estará. Aquí es donde destacan los cursos de MalDev Academy. Hace tiempo, publicamos un artículo sobre su _[curso de desarrollo de malware en MalDev Academy](https://blog.deephacking.tech/es/posts/maldevacademy-desarrollo-de-malware-review)_, destacando su estructura y contenido. Ahora, es el turno de explorar el segundo curso de su plataforma: _[Offensive Phishing Operations](https://maldevacademy.com/phishing-course)_.
+Sin embargo, cuanto más avances en un sector y más busques sobre temas especializados y complejos, menos información encontrarás, o al menos, menos centralizada estará. Aquí es donde destacan los cursos de MalDev Academy. Hace tiempo, publicamos un artículo sobre su _[curso de desarrollo de malware en MalDev Academy](https://blog.deephacking.tech/es/posts/maldevacademy-malware-development-course-review/)_, destacando su estructura y contenido. Ahora, es el turno de explorar el segundo curso de su plataforma: _[Offensive Phishing Operations](https://maldevacademy.com/phishing-course)_.
 
 ![Portada del curso Offensive Phishing Operations](https://cdn.deephacking.tech/i/posts/maldevacademy-offensive-phishing-operations-review/maldevacademy-offensive-phishing-operations-review-2.avif)
 

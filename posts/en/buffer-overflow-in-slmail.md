@@ -660,7 +660,7 @@ In addition, to make sure that everything goes correctly, we are going to add NO
 
 ![Add NOPS to exploit](https://cdn.deephacking.tech/i/posts/buffer-overflow-en-slmail/buffer-overflow-en-slmail-74.avif)
 
-If you don't know what NOPS are, you can see it in the post on [Fundamentals for Stack Based Buffer Overflow](https://blog.deephacking.tech/en/posts/fundamentals-for-stack-based-buffer-overflow/#nops).
+If you don't know what NOPS are, you can see it in the post on [Fundamentals for Stack Based Buffer Overflow](https://blog.deephacking.tech/en/posts/fundamentals-for-stack-based-buffer-overflow/#nops---no-operation-instruction).
 
 In this way, everything is ready. If we listen on the port we specified earlier in msfvenom and execute the exploit:
 

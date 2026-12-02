@@ -107,7 +107,7 @@ Complementing this attribute there is also `gpOptions`, present in the same cont
 
 ### Components of a GPO
 
-As mentioned in the article about [Active Directory Directory and Schema](https://blog.deephacking.tech/en/posts/directorio-y-esquema-de-active-directory/), all Active Directory objects are stored in the `NTDS.dit` database. However, GPOs use a hybrid model: one part resides in Active Directory (like any object) and the other in the `SYSVOL` shared folder to facilitate replication and distributed access by clients.
+As mentioned in the article about [Active Directory Directory and Schema](https://blog.deephacking.tech/en/posts/directory-and-schema-of-active-directory/), all Active Directory objects are stored in the `NTDS.dit` database. However, GPOs use a hybrid model: one part resides in Active Directory (like any object) and the other in the `SYSVOL` shared folder to facilitate replication and distributed access by clients.
 
 These two locations (`NTDS.dit` and `SYSVOL`) are the two main components of a GPO and are known as GPC and GPT, respectively:
 

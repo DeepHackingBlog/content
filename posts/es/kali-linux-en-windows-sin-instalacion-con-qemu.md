@@ -14,7 +14,7 @@ featured: false
 lang: "es"
 ---
 
-Todo el mundo sabe instalar Kali Linux en VMWare o VirtualBox. O si también eres fiel seguidor del blog, también conocerás como hacerlo en [WSL2](https://blog.deephacking.tech/es/posts/kali-linux-en-windows-a-traves-de-wsl2/) y [Docker](https://blog.deephacking.tech/es/posts/kali-linux-en-docker//). Ahora bien, ¿Qué ocurre si nos encontramos en un entorno tan restrictivo que ni siquiera tenemos privilegios de administrador o incluso internet para instalar cualquiera de las opciones recién mencionadas?
+Todo el mundo sabe instalar Kali Linux en VMWare o VirtualBox. O si también eres fiel seguidor del blog, también conocerás como hacerlo en [WSL2](https://blog.deephacking.tech/es/posts/kali-linux-en-windows-a-traves-de-wsl2/) y [Docker](https://blog.deephacking.tech/es/posts/kali-linux-en-docker/). Ahora bien, ¿Qué ocurre si nos encontramos en un entorno tan restrictivo que ni siquiera tenemos privilegios de administrador o incluso internet para instalar cualquiera de las opciones recién mencionadas?
 
 Pues aunque no lo parezca incluso en una situación así es posible ejecutar Kali Linux sin necesidad de privilegios de administrador. Esto es posible gracias a herramientas como Qemu, que actúan como emuladores, y permiten ejecutar un sistema operativo sin la necesidad de interactuar directamente con los recursos de hardware, como lo hacen los hipervisores tradicionales.
 

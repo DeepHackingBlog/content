@@ -23,7 +23,7 @@ In any case, the true purpose of this article is to obtain sufficient foundation
 
 > Before reading this article, it's important that you not only know how Kerberos works, but that you've also seen and understand how unconstrained delegation works. There are articles on both topics in the blog:
 > 
-> - [Humble Attempt to Explain Kerberos](/en/posts/humilde-intento-de-explicar-kerberos/)
+> - [Humble Attempt to Explain Kerberos](/en/posts/how-the-kerberos-protocol-works/)
 > - [Unconstrained Delegation – Kerberos](/en/posts/unconstrained-delegation-kerberos/)
 
 - [Constrained Delegation](#constrained-delegation)
