@@ -371,7 +371,7 @@ I hope this article has cleared up any doubts about how to contribute to the blo
 1. **Propose your article** by email before you start writing.
 2. **Write it** following the Markdown format with its frontmatter.
 3. **Create your author page** if you want to appear in the Hall of Fame.
-4. **Translate it to Spanish** if you want to reach more people.
+4. **Translate it to English** if you want to reach more people.
 5. **Open the Pull Request** with all the files.
 
 You don't need to be an expert in Git or Markdown to contribute. If you get stuck at any step, send me an email or drop by the Discord server and we'll sort it out together. Community comes first.
