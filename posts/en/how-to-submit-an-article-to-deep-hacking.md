@@ -268,7 +268,7 @@ I don't know how far this project will go or what paths it will take, but I do k
 
 Just as with articles, you can check the [Deep Hacking authors folder](https://github.com/DeepHackingBlog/content/tree/1f59b5a6b92fdb7d52623374ab2c482a8df750bc/authors) in the repository for examples from all authors if you have any doubts.
 
-Finally, for both articles and authors, you can check all available fields and whether they are required or optional in the [config.ts](https://github.com/DeepHackingBlog/content/blob/1f59b5a6b92fdb7d52623374ab2c482a8df750bc/config.ts) file in the repository.
+Finally, for both articles and authors, you can check all available fields and whether they are required or optional in the [schema.ts](https://github.com/DeepHackingBlog/content/blob/main/schema.ts) file in the repository.
 
 ## Submitting your article in English too
 

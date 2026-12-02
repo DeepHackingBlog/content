@@ -268,7 +268,7 @@ No sé hasta dónde llegará este proyecto ni qué caminos recorrerá, pero sí 
 
 Al igual que con los artículos, puedes consultar en la [carpeta de autores de Deep Hacking](https://github.com/DeepHackingBlog/content/tree/1f59b5a6b92fdb7d52623374ab2c482a8df750bc/authors) todos los ejemplos de todos los autores si tienes dudas.
 
-Por último, tanto para los artículos como para los autores, puedes consultar todos los campos disponibles y si son obligatorios u opcionales en el archivo [config.ts](https://github.com/DeepHackingBlog/content/blob/1f59b5a6b92fdb7d52623374ab2c482a8df750bc/config.ts) del repositorio.
+Por último, tanto para los artículos como para los autores, puedes consultar todos los campos disponibles y si son obligatorios u opcionales en el archivo [schema.ts](https://github.com/DeepHackingBlog/content/blob/main/schema.ts) del repositorio.
 
 ## Subir tu artículo también en inglés
 
