@@ -1,45 +1,23 @@
-import { defineCollection, z } from 'astro:content'
-import { CATEGORY_IDS } from '@content/categories'
-import { LANG_VALUES } from '@i18n/languages'
-
-const LANG_ENUM = z.enum(LANG_VALUES)
+// Configuración con la API antigua de colecciones de Astro (type: 'content').
+// Solo la usan las versiones del blog anteriores a la migración al Content Layer,
+// que ahora define las colecciones en su propio src/content.config.ts.
+// Se eliminará cuando esa migración esté en producción. Los campos están en schema.ts.
+import { defineCollection } from 'astro:content'
+import { postSchema, authorSchema, pageSchema } from './schema'
 
 const posts = defineCollection({
   type: 'content',
-  schema: z.object({
-    id: z.string(),
-    title: z.string(),
-    author: z.string(),
-    publishedDate: z.date(),
-    updatedDate: z.date().optional(),
-    image: z.string().url().optional(),
-    description: z.string().optional(),
-    categories: z.array(z.enum(CATEGORY_IDS as [string, ...string[]])).min(1),
-    draft: z.boolean().default(false),
-    featured: z.boolean().default(false),
-    lang: LANG_ENUM.default('es'),
-  }),
+  schema: postSchema,
 })
 
 const authors = defineCollection({
   type: 'content',
-  schema: z.object({
-    name: z.string(),
-    bio: z.string().optional(),
-    avatar: z.string().url().optional(),
-    website: z.string().url().optional(),
-    github: z.string().url().optional(),
-    twitter: z.string().url().optional(),
-    linkedin: z.string().url().optional(),
-    lang: LANG_ENUM.default('es'),
-  }),
+  schema: authorSchema,
 })
 
 const pages = defineCollection({
   type: 'content',
-  schema: z.object({
-    lang: LANG_ENUM.optional(),
-  }),
+  schema: pageSchema,
 })
 
 export const collections = {
