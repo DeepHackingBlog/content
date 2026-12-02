@@ -3,7 +3,7 @@
 //
 // Frontmatter fields for each collection (posts, authors, pages).
 // A field with .optional() or .default(...) is optional; the rest are required.
-import { z } from 'astro:content'
+import { z } from 'astro/zod'
 import { CATEGORY_IDS } from './categories'
 import { LANG_VALUES } from '@i18n/languages'
 
@@ -15,7 +15,7 @@ export const postSchema = z.object({
   author: z.string(),
   publishedDate: z.date(),
   updatedDate: z.date().optional(),
-  image: z.string().url().optional(),
+  image: z.url().optional(),
   description: z.string().optional(),
   categories: z.array(z.enum(CATEGORY_IDS as [string, ...string[]])).min(1),
   draft: z.boolean().default(false),
@@ -26,11 +26,11 @@ export const postSchema = z.object({
 export const authorSchema = z.object({
   name: z.string(),
   bio: z.string().optional(),
-  avatar: z.string().url().optional(),
-  website: z.string().url().optional(),
-  github: z.string().url().optional(),
-  twitter: z.string().url().optional(),
-  linkedin: z.string().url().optional(),
+  avatar: z.url().optional(),
+  website: z.url().optional(),
+  github: z.url().optional(),
+  twitter: z.url().optional(),
+  linkedin: z.url().optional(),
   lang: LANG_ENUM.default('es'),
 })
 
