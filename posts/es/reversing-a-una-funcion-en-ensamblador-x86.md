@@ -19,7 +19,7 @@ A modo de introducción, el ejercicio trata sobre una función en ensamblador x8
 
 Resolveremos el ejercicio de dos formas diferentes: primero con análisis estático y luego con análisis dinámico. Esto servirá como ejemplo para los que sois nuevos en el mundo del reversing. La intención es explicar todo en detalle y con dibujitos para que sea más fácil de entender.
 
-En cualquier caso, si aún así os quedan dudas, no dudéis en preguntar en los comentarios o en la comunidad Яeverse ESP. Por si todavía no la conocéis, esta comunidad se enfoca en la seguridad a bajo nivel (entre otras cacharrerías y proyectos variados). Podéis encontrarnos tanto en [Discord](https://discord.gg/HxvetecGFF) como en [Telegram](https://t.me/reversersesp).
+En cualquier caso, si aún así os quedan dudas, no dudéis en preguntar en el [Discord de Deep Hacking](https://discord.gg/TVcDmHduAm) o en la comunidad Яeverse ESP. Por si todavía no la conocéis, esta comunidad se enfoca en la seguridad a bajo nivel (entre otras cacharrerías y proyectos variados). Podéis encontrarnos tanto en [Discord](https://discord.gg/HxvetecGFF) como en [Telegram](https://t.me/reversersesp).
 
 Antes de empezar el artículo recomiendo encarecidamente que tengáis conocimiento de los temas tratados en los siguientes recursos para poder comprender de una mejor forma ciertas prácticas llevadas a cabo en este post:
 - [Guía de x86 de University of Virginia](https://www.cs.virginia.edu/~evans/cs216/guides/x86.html#calling)

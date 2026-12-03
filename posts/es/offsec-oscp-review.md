@@ -149,7 +149,7 @@ Esto no es tan fácil como decir, esta es más difícil, y esta es más fácil y
 - Máquinas estilo HTB o THM (dificultad de vulnerar una máquina y posteriormente, escalar privilegios)
     - eCPPTv2 < OSCP
 
-**_Si queréis que lo compare con alguna categoría que no esté aquí, ponedlo en los comentarios ^^_**
+**_Si queréis que lo compare con alguna categoría que no esté aquí, ponedlo en el [Discord de Deep Hacking](https://discord.gg/TVcDmHduAm) ^^_**
 
 Y estas diría que son las principales categorías. El OSCP no es "la más difícil", simplemente, como cualquier otra certificación, en algunas categorías, sí que puede ser un poco más difícil que las demás, pero de la misma manera, que en otras, es mucho más sencilla.
 

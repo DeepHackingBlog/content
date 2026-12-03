@@ -121,4 +121,4 @@ Me faltaban 10 mins para que se terminara el tiempo de laboratorio y estaba bast
 
 Yo creo que Paco lo celebró conmigo, pero nunca lo sabremos, en resumen la moraleja es que os quedéis hasta el último minuto y si creéis que algo no va como tiene que ir reiniciad, y si no buscad otra alternativa que lo más seguro es que funcione. Como añadido, también existen los malos momentos y los días malos y por lo general no están vinculados a tu nivel de conocimientos ;).
 
-Bueno mi gente, un placer estar por aquí, cualquier duda dejadla en los comentarios o me enviáis un md en [mi perfil de Twitter](https://twitter.com/b1n4ri0) o [mi perfil de LinkedIn](https://www.linkedin.com/in/b1n4ri0/) y os responderé en cuanto pueda, espero que nos veamos pronto. <3
+Bueno mi gente, un placer estar por aquí, cualquier duda dejadla en el [Discord de Deep Hacking](https://discord.gg/TVcDmHduAm) o me enviáis un md en [mi perfil de Twitter](https://twitter.com/b1n4ri0) o [mi perfil de LinkedIn](https://www.linkedin.com/in/b1n4ri0/) y os responderé en cuanto pueda, espero que nos veamos pronto. <3

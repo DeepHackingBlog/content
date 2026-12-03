@@ -199,6 +199,6 @@ A continuación adjunto algunos enlaces que me sirvieron y reviews que leí en s
 
 Espero te sirva y muchas gracias por leer ;)
 
-Deja algún comentario y, cualquier cosa, mi DM está abierto. 😜
+Déjame un mensaje en el [Discord de Deep Hacking](https://discord.gg/TVcDmHduAm) y, cualquier cosa, mi DM está abierto. 😜
 
 Estar aquí igual es un sueño =) Gracias Sikumy.

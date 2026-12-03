@@ -213,7 +213,7 @@ Hemos dejado atrás el uso básico que vimos en el artículo introductorio para 
 
 Con todo esto, ya tenéis un dominio de *Jadx* muy por encima de lo que la mayoría llega a exprimir de la herramienta. Mi consejo es siempre el mismo: practicad. Coged cualquiera de las aplicaciones vulnerables que hay repartidas por los distintos recursos y repositorios y perdeos un rato dándole a la `X`, renombrando clases y trasteando con sus opciones. No hay mejor manera de interiorizar todo esto que ensuciarse las manos.
 
-Nos vemos pronto con más novedades. Espero que os haya servido de ayuda para llevar vuestro análisis estático al siguiente nivel. ¡Contadme en comentarios qué funcionalidades de *Jadx* no conocíais y si echáis en falta alguna!
+Nos vemos pronto con más novedades. Espero que os haya servido de ayuda para llevar vuestro análisis estático al siguiente nivel. ¡Contadme en el [Discord de Deep Hacking](https://discord.gg/TVcDmHduAm) qué funcionalidades de *Jadx* no conocíais y si echáis en falta alguna!
 
 Gracias por estar al otro lado. ¡Un abrazo! 🙂
 

@@ -149,7 +149,7 @@ This is not as simple as saying this one is harder and that one is easier, becau
 - HTB or THM style boxes, difficulty of compromising a machine and then escalating
   - eCPPTv2 < OSCP
 
-If you want me to compare it with another category that is not here, let me know in the comments.
+If you want me to compare it with another category that is not here, let me know on the [Deep Hacking Discord](https://discord.gg/TVcDmHduAm).
 
 These are the main categories in my view. OSCP is not “the hardest one.” Like any other certification, in some categories it can be a bit more difficult than the rest, and in others it is much simpler.
 
