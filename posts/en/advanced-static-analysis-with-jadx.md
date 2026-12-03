@@ -5,7 +5,7 @@ author: "pablo-castillo"
 publishedDate: 2026-11-16
 updatedDate: 2026-11-16
 image: "https://cdn.deephacking.tech/i/posts/analisis-estatico-avanzado-con-jadx/analisis-estatico-avanzado-con-jadx-0.webp"
-description: "Advanced static code analysis of Android applications with Jadx"
+description: "Advanced static analysis of Android applications with Jadx: following the data trail with xrefs, deobfuscating and renaming obfuscated code, and reading smali when Jadx falls short."
 categories:
   - "mobile-pentesting"
 draft: false
