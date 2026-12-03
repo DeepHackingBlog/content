@@ -14,8 +14,8 @@ lang: "en"
 ---
 
 In previous Active Directory articles, we've seen an introduction to its main concepts and components.
-- [What is Active Directory? - Introduction](https://blog.deephacking.tech/en/posts/introduction-to-active-directory/)
-- [Trusts – Active Directory](https://blog.deephacking.tech/en/posts/trusts-in-active-directory/)
+- [Introduction to Active Directory](https://blog.deephacking.tech/en/posts/introduction-to-active-directory/)
+- [Trusts in Active Directory](https://blog.deephacking.tech/en/posts/trusts-in-active-directory/)
 
 We've mentioned that Active Directory works with the concept of objects and that everything is one. Now, this information must be stored somewhere, and that's exactly what we're going to see today. We're going to talk about the Active Directory database and how everything is structured.
 

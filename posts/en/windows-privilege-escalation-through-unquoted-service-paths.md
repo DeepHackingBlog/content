@@ -27,7 +27,7 @@ Index:
 - [Exploitation Example](#exploitation-example)
 - [References](#references)
 
-Note: before continuing, I recommend reading the post: [¿Qué es un servicio en Windows? - Privilege Escalation](https://blog.deephacking.tech/en/posts/what-is-a-windows-service/)
+Note: before continuing, I recommend reading the post: [What is a Windows Service](https://blog.deephacking.tech/en/posts/what-is-a-windows-service/)
 
 ## Introduction
 

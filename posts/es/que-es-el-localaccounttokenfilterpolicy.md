@@ -17,7 +17,7 @@ lang: "es"
 Cuando obtenemos credenciales de administrador en un entorno de equipos Windows, es muy típico comprobar si tenemos el clásico Pwn3d! de CrackMapExec para verificar si podemos ejecutar comandos y obtener shell.
 
 Post que recomiendo leer:
-- [¿Qué es y por qué funciona Pass The Hash? - Autenticación NTLM](https://blog.deephacking.tech/es/posts/como-funciona-la-autenticacion-ntlm/)
+- [Cómo funciona la autenticación NTLM](https://blog.deephacking.tech/es/posts/como-funciona-la-autenticacion-ntlm/)
 
 Sin embargo, puede ocurrir que tengamos credenciales de administrador, pero no tengamos la capacidad de ejecutar comandos. Esto puede ser por el LocalAccountTokenFilterPolicy.
 

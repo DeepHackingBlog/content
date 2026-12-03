@@ -327,7 +327,7 @@ Por otro lado, **Kerberos** es el protocolo de autenticación predeterminado uti
 
 Sobre Kerberos ya hay un artículo en el blog donde explicamos como funciona:
 
-- [Humilde intento de explicar Kerberos](https://blog.deephacking.tech/es/posts/como-funciona-el-protocolo-kerberos/)
+- [Cómo funciona el protocolo Kerberos](https://blog.deephacking.tech/es/posts/como-funciona-el-protocolo-kerberos/)
 
 Entonces básicamente lo importante y con lo que nos tenemos que quedar de esta sección es la existencia e importancia de los protocolos de LDAP y Kerberos en los entornos de AD.
 

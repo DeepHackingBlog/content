@@ -172,7 +172,7 @@ Aun así, no sé qué hace INE… que su forma de enseñar no me llega a gustar,
 
 No tengo más que añadir, recomendaría ir a la review que hice en su momento de INE-eMAPT:
 
-- [eMAPT Review - Mobile Application Penetration Tester 2025 - Deep Hacking](https://blog.deephacking.tech/es/posts/ine-emapt-review/)
+- [eMAPT Review - Mobile Application Penetration Tester 2025](https://blog.deephacking.tech/es/posts/ine-emapt-review/)
 
 ## ¿Vale la pena?
 

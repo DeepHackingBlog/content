@@ -14,8 +14,8 @@ lang: "es"
 ---
 
 En los anteriores artículos de Active Directory hemos visto una introducción a sus conceptos principales y componentes.
-- [¿Qué es Active Directory? - Introducción](https://blog.deephacking.tech/es/posts/introduccion-a-active-directory/)
-- [Trusts (Confianzas) – Active Directory](https://blog.deephacking.tech/es/posts/confianzas-en-active-directory/)
+- [Introducción a Active Directory](https://blog.deephacking.tech/es/posts/introduccion-a-active-directory/)
+- [Confianzas en Active Directory (Trusts)](https://blog.deephacking.tech/es/posts/confianzas-en-active-directory/)
 
 Hemos mencionado que Active Directory trabaja con el concepto de objetos y que todo lo es. Ahora bien, esta información debe de guardarse en algún lado, y es eso mismo lo que vamos a ver hoy, vamos a hablar de la base de datos de Active Directory y como se estructura todo.
 

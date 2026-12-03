@@ -23,7 +23,7 @@ En cualquier caso, el verdadero fin del artículo es obtener la suficiente base 
 
 > Antes de leer este artículo es importante que no solo conozcas cómo funciona Kerberos, sino que también hayas visto y conozcas el funcionamiento de la delegación no restringida. De ambos temas hay artículos en el blog:
 > 
-> - [Humilde intento de explicar Kerberos](/es/posts/como-funciona-el-protocolo-kerberos/)
+> - [Cómo funciona el protocolo Kerberos](/es/posts/como-funciona-el-protocolo-kerberos/)
 > - [Unconstrained Delegation – Kerberos](/es/posts/unconstrained-delegation/)
 
 - [Constrained Delegation](#constrained-delegation)

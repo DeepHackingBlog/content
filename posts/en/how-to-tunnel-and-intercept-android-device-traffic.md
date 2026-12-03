@@ -44,7 +44,7 @@ If a user installs a certificate, it is stored in the User Credentials section. 
 
 To begin the process, we must have started our Android device with _Android Studio_ along with _Burp Suite_. If you don't know what I'm referring to, you can review my previous article:
 
-- [Creating a Work Environment – Android Pentesting](https://blog.deephacking.tech/en/posts/creating-android-work-environment/)
+- [Creating a Work Environment in Android](https://blog.deephacking.tech/en/posts/creating-android-work-environment/)
 
 Once we have the device started, the next step will be, within the proxy server, to access the tabs:
 

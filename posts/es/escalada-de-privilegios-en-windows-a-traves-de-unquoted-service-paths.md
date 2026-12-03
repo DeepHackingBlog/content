@@ -27,7 +27,7 @@ De la primera forma, el sistema sabe exactamente donde está el ejecutable, sin 
 - [Ejemplo de Explotación](#ejemplo-de-explotación)
 - [Referencias](#referencias)
 
-Nota: antes de seguir, recomiendo leer el post de: [¿Qué es un servicio en Windows? - Privilege Escalation](https://blog.deephacking.tech/es/posts/que-es-un-servicio-en-windows/)
+Nota: antes de seguir, recomiendo leer el post de: [Qué es un servicio en Windows](https://blog.deephacking.tech/es/posts/que-es-un-servicio-en-windows/)
 
 ## Introducción
 

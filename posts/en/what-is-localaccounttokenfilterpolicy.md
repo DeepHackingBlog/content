@@ -17,7 +17,7 @@ lang: "en"
 When we obtain administrator credentials in a Windows environment, it's very common to check if we get the classic Pwn3d! from CrackMapExec to verify whether we can execute commands and obtain a shell.
 
 Post I recommend reading:
-- [What is Pass The Hash and Why Does It Work? - NTLM Authentication](https://blog.deephacking.tech/en/posts/how-ntlm-authentication-works/)
+- [How NTLM Authentication Works](https://blog.deephacking.tech/en/posts/how-ntlm-authentication-works/)
 
 However, it can happen that we have administrator credentials but don't have the ability to execute commands. This can be due to LocalAccountTokenFilterPolicy.
 

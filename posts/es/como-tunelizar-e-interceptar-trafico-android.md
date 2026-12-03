@@ -44,7 +44,7 @@ Si un usuario instala un certificado, este se almacena en la parte de Credencial
 
 Para comenzar con el proceso, tendremos que haber iniciado nuestro dispositivo Android con _Android Studio_ junto con _Burp Suite_. Si no sabes a qué me refiero puedes revisar mi anterior artículo:
 
-- [Creación de un entorno de trabajo – Pentesting Android](https://blog.deephacking.tech/es/posts/creacion-entorno-trabajo-android/)
+- [Creación de un entorno de trabajo en Android](https://blog.deephacking.tech/es/posts/creacion-entorno-trabajo-android/)
 
 Cuando tengamos iniciado el dispositivo, el siguiente paso será, dentro del servidor proxy, acceder a las pestañas:
 

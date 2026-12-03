@@ -24,7 +24,7 @@ The steps of an authentication of this protocol that include information encrypt
 
 We are going to see each step and how we can exploit each one of them. If you want to read and know how Kerberos works before continuing with this post, check out the following article:
 
-- [Humble Attempt to Explain Kerberos](https://blog.deephacking.tech/en/posts/how-the-kerberos-protocol-works/)
+- [How the Kerberos Protocol Works](https://blog.deephacking.tech/en/posts/how-the-kerberos-protocol-works/)
 
 ## AS-REQroasting
 
@@ -345,7 +345,7 @@ What is truly interesting, is that we have cracked the account of a user who own
 
 What does this mean?
 
-You can look at a reminder of the KRB\_TGS\_REP step in [Humble Attempt to Explain Kerberos](https://blog.deephacking.tech/en/posts/how-the-kerberos-protocol-works/#krb_tgs_rep). But basically, we have the password that is used to encrypt the TGS (Service Ticket (ST)) that are always sent to grant a user access to the service in question. Therefore, we have the necessary key to impersonate any user in that service because we can create Service Tickets (ST/TGS). This is basically what is done when performing a [Silver Ticket](https://www.ired.team/offensive-security-experiments/active-directory-kerberos-abuse/kerberos-silver-tickets).
+You can look at a reminder of the KRB\_TGS\_REP step in [How the Kerberos Protocol Works](https://blog.deephacking.tech/en/posts/how-the-kerberos-protocol-works/#krb_tgs_rep). But basically, we have the password that is used to encrypt the TGS (Service Ticket (ST)) that are always sent to grant a user access to the service in question. Therefore, we have the necessary key to impersonate any user in that service because we can create Service Tickets (ST/TGS). This is basically what is done when performing a [Silver Ticket](https://www.ired.team/offensive-security-experiments/active-directory-kerberos-abuse/kerberos-silver-tickets).
 
 In a practical way, if for example, through Kerberoasting we manage to crack the password of a user running an email server, we will be able to generate TGS for any existing user in that service, in order to, in this specific case, read their emails.
 

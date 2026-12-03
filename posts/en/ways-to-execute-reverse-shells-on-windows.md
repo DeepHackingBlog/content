@@ -207,7 +207,7 @@ This way, we get a fully interactive shell on Windows.
 
 In privilege escalations on Windows, we have to be very careful about the architecture in which our shell process is working. On a 32-bit system, the only option is that our shell is 32-bit, which is fine.
 
-However, on a 64-bit system, our shell process can be either 32 or 64 bit. What happens is that enumerating and escalating privileges in a 32-bit process when the machine is 64-bit is not optimal, as it can give us many false positives or even prevent us from detecting the way to escalate privileges just because of this detail. This doesn't always happen, we may not have any impediment, but it can happen that we do. A good example is what happens in the article [Passwords - Privilege Escalation on Windows](https://blog.deephacking.tech/en/posts/privilege-escalation-through-passwords-in-windows/#registry).
+However, on a 64-bit system, our shell process can be either 32 or 64 bit. What happens is that enumerating and escalating privileges in a 32-bit process when the machine is 64-bit is not optimal, as it can give us many false positives or even prevent us from detecting the way to escalate privileges just because of this detail. This doesn't always happen, we may not have any impediment, but it can happen that we do. A good example is what happens in the article [Privilege Escalation through Passwords in Windows](https://blog.deephacking.tech/en/posts/privilege-escalation-through-passwords-in-windows/#registry).
 
 So it is always highly recommended when the machine is 64-bit, to check if our shell is also 64-bit, or if on the contrary, it is 32-bit. We can check this by reviewing the `%PROCESSOR_ARCHITECTURE%` environment variable. Example:
 

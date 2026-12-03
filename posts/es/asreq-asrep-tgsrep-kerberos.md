@@ -24,7 +24,7 @@ Los pasos de una autenticación de este protocolo que incluyen información cifr
 
 Vamos a ir viendo cada paso y como podemos explotar cada uno de ellos. Si quieres leer y saber como funciona kerberos antes de seguir con este post, mira el siguiente artículo:
 
-- [Humilde intento de explicar Kerberos](https://blog.deephacking.tech/es/posts/como-funciona-el-protocolo-kerberos/)
+- [Cómo funciona el protocolo Kerberos](https://blog.deephacking.tech/es/posts/como-funciona-el-protocolo-kerberos/)
 
 ## AS-REQroasting
 
@@ -345,7 +345,7 @@ Lo verdaderamente interesante, es que hemos crackeado la cuenta de un usuario pr
 
 - ¿Qué quiere decir esto?
 
-Puedes mirar un recordatorio al paso KRB\_TGS\_REP en [Humilde intento de explicar Kerberos](https://blog.deephacking.tech/es/posts/como-funciona-el-protocolo-kerberos/#krb_tgs_rep). Pero básicamente, tenemos la contraseña que se usa para cifrar los TGS (Service Ticket (ST)) que se envían siempre para otorgar acceso a un usuario al servicio en cuestión. Por tanto, tenemos la clave necesaria para impersonar a cualquier usuario en ese servicio porque podemos crear Service Tickets (ST/TGS). Esto es básicamente lo que se hace cuando se realiza un [Silver Ticket](https://www.ired.team/offensive-security-experiments/active-directory-kerberos-abuse/kerberos-silver-tickets).
+Puedes mirar un recordatorio al paso KRB\_TGS\_REP en [Cómo funciona el protocolo Kerberos](https://blog.deephacking.tech/es/posts/como-funciona-el-protocolo-kerberos/#krb_tgs_rep). Pero básicamente, tenemos la contraseña que se usa para cifrar los TGS (Service Ticket (ST)) que se envían siempre para otorgar acceso a un usuario al servicio en cuestión. Por tanto, tenemos la clave necesaria para impersonar a cualquier usuario en ese servicio porque podemos crear Service Tickets (ST/TGS). Esto es básicamente lo que se hace cuando se realiza un [Silver Ticket](https://www.ired.team/offensive-security-experiments/active-directory-kerberos-abuse/kerberos-silver-tickets).
 
 De forma práctica, si por ejemplo, a través de kerberoasting conseguimos crackear la contraseña de un usuario que ejecuta un servidor de correo. Podremos generar TGS para cualquier usuario existente en ese servicio, con el fin de, en este caso concreto, leer sus correos.
 

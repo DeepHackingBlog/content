@@ -15,7 +15,7 @@ lang: "es"
 
 Unconstrained Delegation es una característica existente en los entornos de Active Directory que permite por así decirlo "confiar" de manera ciega en un equipo del dominio (o usuario, aunque este último no es lo más normal). Cuando hablamos de "confiar" me estoy refiriendo a que, por ejemplo, yo permita que ese equipo o usuario, pueda llevar a cabo acciones en mi nombre.
 
-> Si no lo has leído, te recomiendo que antes de seguir leas [Humilde intento de explicar Kerberos](https://blog.deephacking.tech/es/posts/como-funciona-el-protocolo-kerberos/)
+> Si no lo has leído, te recomiendo que antes de seguir leas [Cómo funciona el protocolo Kerberos](https://blog.deephacking.tech/es/posts/como-funciona-el-protocolo-kerberos/)
 
 En Kerberos, la manera de poder decir "yo soy yo" es a través de un TGT, esta es la forma en la que demostramos quien somos en este tipo de entornos. Por lo que, para que un equipo o usuario pueda realizar acciones en mi nombre, necesitará mi TGT. Y esta es un poco la idea básica de la delegación.
 
