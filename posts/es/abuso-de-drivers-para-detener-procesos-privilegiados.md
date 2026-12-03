@@ -19,21 +19,21 @@ En este post, exploraremos cómo es posible aprovechar una vulnerabilidad en un 
 
 A lo largo de este artículo, aprenderás:
 
-- [¿Qué es un EDR y cómo se diferencia de un AV?](#que-es-un-edr-y-como-se-diferencia-de-un-av)
-    - [Análisis de comportamiento](#analisis-de-comportamiento)
+- [¿Qué es un EDR y cómo se diferencia de un AV?](#qué-es-un-edr-y-cómo-se-diferencia-de-un-av)
+    - [Análisis de comportamiento](#análisis-de-comportamiento)
     - [Sandboxes Internas](#sandboxes-internas)
-    - [Características de Machine Learning](#caracteristicas-de-machine-learning)
-    - [Telemetría Constante](#telemetria-constante)
-- [Técnicas comunes de manipulación de EDR](#tecnicas-comunes-de-manipulacion-de-edr)
-    - [Bloqueo de envío de telemetría](#bloqueo-de-envio-de-telemetria)
-    - [Inyección de código en procesos confiables](#inyeccion-de-codigo-en-procesos-confiables)
+    - [Características de Machine Learning](#características-de-machine-learning)
+    - [Telemetría Constante](#telemetría-constante)
+- [Técnicas comunes de manipulación de EDR](#técnicas-comunes-de-manipulación-de-edr)
+    - [Bloqueo de envío de telemetría](#bloqueo-de-envío-de-telemetría)
+    - [Inyección de código en procesos confiables](#inyección-de-código-en-procesos-confiables)
     - [Abuso de Drivers Vulnerables para Detener Procesos Privilegiados](#abuso-de-drivers-vulnerables-para-detener-procesos-privilegiados)
-- [¿Qué es un Driver?](#que-es-un-driver)
-    - [¿Qué es Ring 0, Ring 1, Ring 2 y Ring 3?](#que-es-ring-0-ring-1-ring-2-y-ring-3)
+- [¿Qué es un Driver?](#qué-es-un-driver)
+    - [¿Qué es Ring 0, Ring 1, Ring 2 y Ring 3?](#qué-es-ring-0-ring-1-ring-2-y-ring-3)
 - [Analizando y Abusando de un Driver Vulnerable](#analizando-y-abusando-de-un-driver-vulnerable)
-    - [Análisis estático de TrueSight.sys con IDA Pro](#analisis-estatico-de-truesight-sys-con-ida-pro)
-- [Creación de exploit en C++ y prueba de concepto](#creacion-de-exploit-en-c-y-prueba-de-concepto)
-- [Conclusión](#conclusion)
+    - [Análisis estático de TrueSight.sys con IDA Pro](#análisis-estático-de-truesightsys-con-ida-pro)
+- [Creación de exploit en C++ y prueba de concepto](#creación-de-exploit-en-c-y-prueba-de-concepto)
+- [Conclusión](#conclusión)
 - [Despedida](#despedida)
 
 ## ¿Qué es un EDR y cómo se diferencia de un AV?

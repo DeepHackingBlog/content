@@ -15,8 +15,8 @@ lang: "en"
 
 Hey everyone! In this post we'll be talking about what is, in my opinion, the best black-box web pentesting certification out there, the BSCP, better known as Burp Suite Practitioner.
 
-- [What is the BSCP?](#what-is-the-bscp?)
-- [Web Security Academy: the key to the BSCP](#web-security-academy:-the-key-to-the-bscp)
+- [What is the BSCP?](#what-is-the-bscp)
+- [Web Security Academy: the key to the BSCP](#web-security-academy-the-key-to-the-bscp)
 - [Mystery Labs](#mystery-labs)
 - [The exam](#the-exam)
 - [Tips](#tips)

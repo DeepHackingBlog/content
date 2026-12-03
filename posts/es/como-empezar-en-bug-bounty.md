@@ -24,7 +24,7 @@ Gracias a esta posibilidad, personas con cualquier tipo de experiencia en el sec
 - [Mejores plataformas para practicar Bug Bounty](#mejores-plataformas-para-practicar-bug-bounty)
 - [¿Qué son los Programas Privados?](#qué-son-los-programas-privados)
 - [Limitaciones en los Programas de Bug Bounty](#limitaciones-en-los-programas-de-bug-bounty)
-- [Cómo se reporta una Vulnerabilidad](#cómo-se-reporta-una-vulnerabilidad)
+- [Cómo se reporta una Vulnerabilidad](#como-se-reporta-una-vulnerabilidad)
 - [¿Cómo determino la Criticidad de una Vulnerabilidad?](#cómo-determino-la-criticidad-de-una-vulnerabilidad)
 - [¿Qué es un VPS? ¿Es importante para Bug Bounty?](#qué-es-un-vps-es-importante-para-bug-bounty)
 - [¿Dónde puedo conseguir un VPS?](#dónde-puedo-conseguir-un-vps)

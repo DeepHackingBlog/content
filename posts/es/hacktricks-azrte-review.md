@@ -27,7 +27,7 @@ Durante esta review, trataremos los siguientes puntos:
 - [Curso y Laboratorio](#curso-y-laboratorio)
 - [Examen AzRTE](#examen-azrte)
 - [Conclusiones](#conclusiones)
-- [AzRTA - AzRTE Lite](#azrta-azrte-lite)
+- [AzRTA - AzRTE Lite](#azrta---azrte-lite)
 - [Descuento](#descuento)
 
 ## Contexto

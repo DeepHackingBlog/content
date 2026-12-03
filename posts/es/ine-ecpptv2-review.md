@@ -26,7 +26,7 @@ Antes que nada, voy a seguir un poco la estructura que hice con la review del eJ
 - [¿Qué necesito saber?](#qué-necesito-saber)
 - [¿Cómo es el examen?](#cómo-es-el-examen)
 - [Tips](#tips)
-- [Cheatsheet para aprobar 100% seguro no fake](#cheatsheet)
+- [Cheatsheet para aprobar 100% seguro no fake](#cheatsheet-para-aprobar-100-seguro-no-fake)
 
 ## Contexto
 

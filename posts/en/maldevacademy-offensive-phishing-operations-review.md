@@ -23,12 +23,12 @@ However, the further you advance in a field and the more you search for speciali
 
 Offensive Phishing Operations is a course designed for those who want to learn about advanced phishing. It focuses on creating secure phishing infrastructures, evading modern detection mechanisms, and how to perfect offensive operations tactics.
 
-- [What does it offer?](#what-does-it-offer?)
+- [What does it offer?](#what-does-it-offer)
 - [Structure and Methodology](#structure-and-methodology)
-- [Who is this course for?](#who-is-this-course-for?)
+- [Who is this course for?](#who-is-this-course-for)
 - [Additional benefits](#additional-benefits)
-- [So, is it worth it?](#so-is-it-worth-it?)
-- [Exclusive discount 🔥](#exclusive-discount-🔥)
+- [So, is it worth it?](#so-is-it-worth-it)
+- [Exclusive discount 🔥](#exclusive-discount-)
 
 ## What does it offer?
 

@@ -21,7 +21,7 @@ NTLM (NT Lan Manager) consiste en una serie de protocolos de autenticación util
 - [Terminología](#terminología)
 - [¿Qué es Pass The Hash?](#qué-es-pass-the-hash)
 - [Hash LM](#hash-lm)
-- [NTLM (Aka. Hash NT)](#ntlm-aka-hash-nt)
+- [NTLM (Aka. Hash NT)](#ntlm-aka-nt-hash)
 - [Autenticación Net-NTLMv2](#autenticación-net-ntlmv2)
     - [Negotiation Request/Response](#negotiation-requestresponse)
     - [Session Setup Request (Message Type 1)](#session-setup-request-message-type-1)

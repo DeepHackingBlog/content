@@ -43,9 +43,9 @@ Aunque por experiencias de conocidos esta también funciona bien:
 
 Ahora sí, empecemos con el post : )
 
-- [¿Cómo surgió WPA?](#como-surgio-wpa)
-- [¿Qué es WPA y WPA-Enterprise?](#que-es-wpa-y-wpa-enterprise)
-- [¿Cómo vulnerar una red WPA-Enterprise?](#como-vulnerar-una-red-wpa-enterprise)
+- [¿Cómo surgió WPA?](#cómo-surgió-wpa)
+- [¿Qué es WPA y WPA-Enterprise?](#qué-es-wpa-y-wpa-enterprise)
+- [¿Cómo vulnerar una red WPA-Enterprise?](#cómo-vulnerar-una-red-wpa-enterprise)
 
 ## ¿Cómo surgió WPA?
 

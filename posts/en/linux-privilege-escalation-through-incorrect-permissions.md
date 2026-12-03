@@ -19,13 +19,13 @@ Table of Contents:
 
 - [Manual Enumeration](#manual-enumeration)
 - [Read Permissions](#read-permissions)
-    - [/etc/shadow](#read-shadow)
-    - [Other resources](#read-other-resources)
+    - [/etc/shadow](#etcshadow)
+    - [Other resources](#other-resources)
 - [Write Permissions](#write-permissions)
-    - [/etc/shadow](#write-shadow)
-    - [/etc/passwd](#write-passwd)
-    - [/etc/sudoers](#write-sudoers)
-    - [Other resources](#write-other-resources)
+    - [/etc/shadow](#etcshadow-1)
+    - [/etc/passwd](#etcpasswd)
+    - [/etc/sudoers](#etcsudoers)
+    - [Other resources](#other-resources-1)
 - [References](#references)
 
 ## Manual Enumeration

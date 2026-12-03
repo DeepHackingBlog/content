@@ -15,8 +15,8 @@ lang: "es"
 
 ¡Muy buenas a todos! En este post estaremos hablando de, para mí, la mejor certificación de pentesting web de caja negra que hay, el BSCP, mejor conocido como Burp Suite Practicioner.
 
-- [¿Qué es el BSCP?](#¿qué-es-el-bscp?)
-- [Web Security Academy: la clave para el BSCP](#web-security-academy:-la-clave-para-el-bscp)
+- [¿Qué es el BSCP?](#qué-es-el-bscp)
+- [Web Security Academy: la clave para el BSCP](#web-security-academy-la-clave-para-el-bscp)
 - [Mistery Labs](#mistery-labs)
 - [El examen](#el-examen)
 - [Consejos](#consejos)

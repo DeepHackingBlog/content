@@ -31,7 +31,7 @@ Throughout this article, you will learn:
 - [What is a Driver?](#what-is-a-driver)
     - [What are Ring 0, Ring 1, Ring 2, and Ring 3?](#what-are-ring-0-ring-1-ring-2-and-ring-3)
 - [Analyzing and Abusing a Vulnerable Driver](#analyzing-and-abusing-a-vulnerable-driver)
-    - [Static Analysis of TrueSight.sys with IDA Pro](#static-analysis-of-truesight-sys-with-ida-pro)
+    - [Static Analysis of TrueSight.sys with IDA Pro](#static-analysis-of-truesightsys-with-ida-pro)
 - [Creating an Exploit in C++ and Proof of Concept](#creating-an-exploit-in-c-and-proof-of-concept)
 - [Conclusion](#conclusion)
 - [Farewell](#farewell)

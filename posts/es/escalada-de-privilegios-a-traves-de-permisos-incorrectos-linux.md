@@ -19,13 +19,13 @@ Una de las formas más típicas de escalada de privilegios consiste en una mala 
 
 - [Enumeración Manual](#enumeración-manual)
 - [Permisos de Lectura](#permisos-de-lectura)
-    - [/etc/shadow](#lectura-shadow)
-    - [Otros recursos](#lectura-otros-recursos)
+    - [/etc/shadow](#etcshadow)
+    - [Otros recursos](#otros-recursos)
 - [Permisos de Escritura](#permisos-de-escritura)
-    - [/etc/shadow](#escritura-shadow)
-    - [/etc/passwd](#escritura-passwd)
-    - [/etc/sudoers](#escritura-sudoers)
-    - [Otros recursos](#escritura-otros-recursos)
+    - [/etc/shadow](#etcshadow-1)
+    - [/etc/passwd](#etcpasswd)
+    - [/etc/sudoers](#etcsudoers)
+    - [Otros recursos](#otros-recursos-1)
 - [Referencias](#referencias)
 
 ## Enumeración Manual
