@@ -11,7 +11,7 @@ export const CATEGORIES = {
   },
   windows: {
     id: 'windows',
-    color: 'bg-sky-600',
+    color: 'bg-sky-700',
     nameKey: 'categories.windows',
   },
   'active-directory': {
