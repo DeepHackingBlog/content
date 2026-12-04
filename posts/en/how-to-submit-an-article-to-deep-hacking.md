@@ -3,7 +3,7 @@ id: "como-subir-un-articulo-a-deep-hacking"
 title: "How to Submit an Article to Deep Hacking"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2026-02-26
-updatedDate: 2026-02-26
+updatedDate: 2026-12-04
 image: "https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-0.webp"
 description: "Learn how to propose and submit articles to Deep Hacking, from proposal approval to the Pull Request, with a Markdown format guide and author page instructions."
 categories:
@@ -21,12 +21,15 @@ The purpose of this article is to walk you through the process of proposing arti
 
 - [Can anyone submit articles?](#can-anyone-submit-articles)
 - [How do I propose an article?](#how-do-i-propose-an-article)
+- [Article preview](#article-preview)
 - [Markdown format](#markdown-format)
   - [Markdown styles](#markdown-styles)
   - [Conclusion on Markdown](#conclusion-on-markdown)
 - [Author page](#author-page)
 - [Submitting your article in English too](#submitting-your-article-in-english-too)
 - [Submission process](#submission-process)
+  - [From the preview (no Git)](#from-the-preview-no-git)
+  - [With Git](#with-git)
 - [Conclusion](#conclusion)
 
 ## Can anyone submit articles?
@@ -90,6 +93,23 @@ Once you send the email:
 3. If accepted, we'll coordinate the Pull Request and publication.
 
 > Don't worry if I don't reply immediately. After 8 hours working in front of the computer, I sometimes need to rest, haha.
+
+## Article preview
+
+Before getting into the format, let me introduce a tool that makes the whole process much easier. To see how your article will look, you don't need to run the blog locally or wait for the Pull Request: you can use the Deep Hacking article preview.
+
+- [Deep Hacking article preview](https://preview.deephacking.tech/en/)
+
+You write or paste your article in Markdown and, right next to it, you see it exactly as it will look on the blog: same format, same styles and same processing. Also:
+
+- It has a tab for each file: the Spanish article, the English article and the author page in each language. Each one can start from a template that already follows the format explained below.
+- Images are added by dragging them, pasting them into the editor or from the Images tab, and they are used with the `./images/name.png` path the repository expects.
+- It checks the article as you write: frontmatter errors, missing images or invalid image names, internal links that don't lead to any heading, code blocks without a language, links without descriptive text... Clicking a warning takes you to its line. If there are errors, the blog couldn't publish the article as it is, so try to get them down to zero.
+- When you're done, **Export for the PR** creates a `.zip` with all the files already placed in the repository folders, ready for the Pull Request (explained in [Submission process](#submission-process)).
+
+Everything is stored only in your browser: nothing is sent to any server. That said, if you clear your browser data, your drafts are lost, so export the `.zip` from time to time as a backup (you can open it again with the **Open** button).
+
+> Even if you use the preview, I recommend reading the rest of this article: it explains what each field is for and how the process works.
 
 ## Markdown format
 
@@ -297,7 +317,7 @@ You can run them with VS Code and Copilot, or whatever tool you prefer.
 
 ## Submission process
 
-After everything above, the submission process is relatively straightforward: it's just a matter of opening a Pull Request to the content repository. Below I'll walk you through the files you should submit and the exact steps to follow.
+After everything above, the submission process is relatively straightforward: it's just a matter of opening a Pull Request to the content repository. Below I'll walk you through the files you should submit and the two ways to do it: from the preview, without using Git, or with Git.
 
 If, for example, you're submitting an article in both Spanish and English, along with two author page files (Spanish and English), the files and paths you'll need to submit would be:
 
@@ -316,21 +336,32 @@ The article's images must be stored in a folder named `images` inside one of the
 
 Each Markdown file references images using relative paths (`./images/name.png`). The English version uses the exact same reference, even though the `images` folder physically only exists inside the Spanish version's folder; the system handles the rest.
 
-The steps to follow are:
-
-1. Fork the repository.
+Either way, the first step is to fork the repository:
 
 ![Fork button in the Deep Hacking content repository on GitHub](https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-1.avif)
 
-2. Once forked, clone it:
+### From the preview (no Git)
+
+If you wrote the article in the [article preview](https://preview.deephacking.tech/en/), you don't need to clone anything:
+
+1. Click **Export for the PR** and download the `.zip`. If the checks have errors, the dialog warns you first.
+2. Unzip the `.zip`. Inside you'll find the `posts` folder and, if you created the author page, the `authors` folder, with every file already in place.
+3. In your fork on GitHub, click **Add file → Upload files** and drag those folders as they are.
+4. Click **Commit changes** and then **Contribute → Open pull request**. For the description, you can paste the one the preview prepares for you with the **Copy description** button.
+
+### With Git
+
+If you prefer to work with Git, these are the steps:
+
+1. Once forked, clone it:
 
 ```bash
 git clone https://github.com/your-username/content/
 ```
 
-3. Add the Markdown files and the images folder.
+2. Add the Markdown files and the images folder. If you used the preview, just unzip the `.zip` at the root of the cloned repository.
 
-4. Run the following commands:
+3. Run the following commands:
 
 ```bash
 git add .
@@ -348,19 +379,19 @@ After running `git status`, the files that should appear as tracked are the foll
 /content/authors/en/author.md
 ```
 
-5. After verifying everything looks good, make the commit. I recommend using the article's title as the commit message:
+4. After verifying everything looks good, make the commit. I recommend using the article's title as the commit message:
 
 ```bash
 git commit -m "How to Submit an Article to Deep Hacking"
 ```
 
-6. Push the changes to your fork:
+5. Push the changes to your fork:
 
 ```bash
 git push -u origin main
 ```
 
-7. Finally, go to your fork on GitHub. You'll see a banner with a **"Compare & pull request"** button. Click it, write a brief description of what your PR includes, and submit it.
+6. Finally, go to your fork on GitHub. You'll see a banner with a **"Compare & pull request"** button. Click it, write a brief description of what your PR includes, and submit it.
 
 > From that point on, I'll review the Pull Request, leave comments if there's anything to adjust, and once everything looks correct, I'll merge it into the main branch and the article will be ready for publication.
 
@@ -369,11 +400,11 @@ git push -u origin main
 I hope this article has cleared up any doubts about how to contribute to the blog. The process, summarized, is as simple as this:
 
 1. **Propose your article** by email before you start writing.
-2. **Write it** following the Markdown format with its frontmatter.
+2. **Write it** following the Markdown format with its frontmatter, ideally in the [article preview](https://preview.deephacking.tech/en/): you'll see how it looks and what needs fixing.
 3. **Create your author page** if you want to appear in the Hall of Fame.
 4. **Translate it to English** if you want to reach more people.
-5. **Open the Pull Request** with all the files.
+5. **Open the Pull Request** with all the files; from the preview, by exporting the `.zip`.
 
-You don't need to be an expert in Git or Markdown to contribute. If you get stuck at any step, send me an email or drop by the Discord server and we'll sort it out together. Community comes first.
+You don't need to be an expert in Git or Markdown to contribute: with the preview, you don't even need to use Git. If you get stuck at any step, send me an email or drop by the Discord server and we'll sort it out together. Community comes first.
 
 And of course, if you think any step in this article is unclear or could be improved, let me know. I've internalized the entire process myself and have tried to explain it as clearly as possible for someone who isn't familiar with it.

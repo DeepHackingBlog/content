@@ -3,7 +3,7 @@ id: "como-subir-un-articulo-a-deep-hacking"
 title: "Cómo subir un artículo a Deep Hacking"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2026-02-26
-updatedDate: 2026-02-26
+updatedDate: 2026-12-04
 image: "https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-0.webp"
 description: "Aprende cómo proponer y subir artículos a Deep Hacking, desde la aprobación de la propuesta hasta el Pull Request, con guía de formato Markdown y página de autor."
 categories:
@@ -21,12 +21,15 @@ El propósito de este artículo es mostrar el proceso a seguir para proponer art
 
 - [¿Cualquier persona puede subir artículos?](#cualquier-persona-puede-subir-artículos)
 - [¿Cómo propongo un artículo?](#cómo-propongo-un-artículo)
+- [Vista previa de artículos](#vista-previa-de-artículos)
 - [Formato del Markdown](#formato-del-markdown)
   - [Estilos para el Markdown](#estilos-para-el-markdown)
   - [Conclusión sobre Markdown](#conclusión-sobre-markdown)
 - [Página de autor](#página-de-autor)
 - [Subir tu artículo también en inglés](#subir-tu-artículo-también-en-inglés)
 - [Proceso de subida](#proceso-de-subida)
+  - [Desde la vista previa (sin Git)](#desde-la-vista-previa-sin-git)
+  - [Con Git](#con-git)
 - [Conclusión](#conclusión)
 
 ## ¿Cualquier persona puede subir artículos?
@@ -90,6 +93,23 @@ Una vez que envíes el correo:
 3. Si se acepta, coordinaremos el Pull Request y la publicación.
 
 > No te preocupes si no te respondo inmediatamente, después de 8 horas trabajando delante del ordenador, a veces descanso jeje.
+
+## Vista previa de artículos
+
+Antes de entrar en el formato, os presento una herramienta que os va a facilitar muchísimo todo el proceso. Para ver cómo quedará vuestro artículo no hace falta montar el blog en local ni esperar al Pull Request: podéis usar la vista previa de artículos de Deep Hacking.
+
+- [Vista previa de artículos de Deep Hacking](https://preview.deephacking.tech/es/)
+
+Escribís o pegáis el artículo en Markdown y, al lado, lo veis tal y como se verá en el blog: con el mismo formato, los mismos estilos y el mismo procesado. Además:
+
+- Tiene una pestaña para cada archivo: el artículo en español, el artículo en inglés y la página de autor en cada idioma. Cada una puede empezar con una plantilla que ya sigue el formato que os explico más abajo.
+- Las imágenes se añaden arrastrándolas, pegándolas en el editor o desde la pestaña Imágenes, y se usan con la ruta `./images/nombre.png` que espera el repositorio.
+- Revisa el artículo mientras lo escribís: errores en el frontmatter, imágenes que faltan o con nombres no válidos, enlaces internos que no llevan a ningún encabezado, bloques de código sin lenguaje, enlaces sin texto descriptivo... Al hacer clic en un aviso, os lleva a su línea. Si hay errores, el blog no podría publicar el artículo tal cual, así que intentad dejarlos a cero.
+- Cuando terminéis, **Exportar para el PR** genera un `.zip` con todos los archivos ya colocados en las carpetas del repositorio, listo para el Pull Request (lo explico en [Proceso de subida](#proceso-de-subida)).
+
+Todo se guarda únicamente en vuestro navegador: no se envía nada a ningún servidor. Eso sí, si borráis los datos del navegador, los borradores se pierden, así que exportad el `.zip` de vez en cuando como copia de seguridad (se puede volver a abrir con el botón **Abrir**).
+
+> Aunque uséis la vista previa, os recomiendo leer el resto del artículo: explica para qué sirve cada campo y cómo funciona el proceso.
 
 ## Formato del Markdown
 
@@ -297,7 +317,7 @@ Podéis ejecutarlo con VSCode y Copilot o la herramienta que prefiráis.
 
 ## Proceso de subida
 
-Después de todo lo anterior, el proceso de subida es relativamente sencillo: se trata de hacer un Pull Request al repositorio de contenido. A continuación os explico los archivos que deberíais subir y los pasos exactos a seguir.
+Después de todo lo anterior, el proceso de subida es relativamente sencillo: se trata de hacer un Pull Request al repositorio de contenido. A continuación os explico los archivos que deberíais subir y las dos formas de hacerlo: desde la vista previa, sin usar Git, o con Git.
 
 Si, por ejemplo, vais a subir un artículo tanto en español como en inglés, junto a otros dos archivos de la página de autor (español e inglés), los archivos y rutas que deberéis subir serían los siguientes:
 
@@ -316,21 +336,32 @@ Las imágenes de los artículos deberán estar alojadas en una de las dos carpet
 
 Cada archivo Markdown hará referencia a las imágenes con rutas relativas (`./images/nombre.png`). Para la versión en inglés se usa exactamente la misma referencia, aunque la carpeta `images` físicamente solo exista dentro de la carpeta de la versión en español; el sistema se encarga del resto.
 
-Los pasos a seguir son los siguientes:
-
-1. Haz un fork del repositorio.
+En los dos casos, lo primero es hacer un fork del repositorio:
 
 ![Botón de Fork en el repositorio de contenido de Deep Hacking en GitHub](https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-1.avif)
 
-2. Una vez forkeado, clónalo:
+### Desde la vista previa (sin Git)
+
+Si habéis escrito el artículo en la [vista previa de artículos](https://preview.deephacking.tech/es/), no necesitáis clonar nada:
+
+1. Pulsa **Exportar para el PR** y descarga el `.zip`. Si las comprobaciones tienen errores, la propia ventana te avisa antes.
+2. Descomprime el `.zip`. Dentro están la carpeta `posts` y, si has creado la página de autor, la carpeta `authors`, con todos los archivos ya en su sitio.
+3. En tu fork, en GitHub, pulsa **Add file → Upload files** y arrastra esas carpetas tal cual.
+4. Pulsa **Commit changes** y después **Contribute → Open pull request**. Como descripción puedes pegar la que te prepara la vista previa con el botón **Copiar descripción**.
+
+### Con Git
+
+Si preferís trabajar con Git, los pasos son los siguientes:
+
+1. Una vez forkeado, clónalo:
 
 ```bash
 git clone https://github.com/tu-usuario/content/
 ```
 
-3. Añade los archivos Markdown y la carpeta de imágenes.
+2. Añade los archivos Markdown y la carpeta de imágenes. Si has usado la vista previa, basta con descomprimir el `.zip` en la raíz del repositorio clonado.
 
-4. Ejecuta los siguientes comandos:
+3. Ejecuta los siguientes comandos:
 
 ```bash
 git add .
@@ -348,19 +379,19 @@ Al hacer el `git status`, los archivos que deberán aparecer como rastreados ser
 /content/authors/en/author.md
 ```
 
-5. Después de verificar que todo esté bien, haz el commit. Recomiendo que el nombre sea el título del artículo:
+4. Después de verificar que todo esté bien, haz el commit. Recomiendo que el nombre sea el título del artículo:
 
 ```bash
 git commit -m "Como subir un articulo a Deep Hacking"
 ```
 
-6. Sube los cambios a tu fork:
+5. Sube los cambios a tu fork:
 
 ```bash
 git push -u origin main
 ```
 
-7. Por último, ve a tu fork en GitHub. Verás un banner con el botón **"Compare & pull request"**. Haz clic en él, escribe una breve descripción de qué incluye tu PR y envíalo.
+6. Por último, ve a tu fork en GitHub. Verás un banner con el botón **"Compare & pull request"**. Haz clic en él, escribe una breve descripción de qué incluye tu PR y envíalo.
 
 > Desde ese momento revisaré el Pull Request, te dejaré comentarios si hay algo que ajustar y, una vez todo esté correcto, lo fusionaré con la rama principal y el artículo quedará preparado para publicarse.
 
@@ -369,11 +400,11 @@ git push -u origin main
 Espero que este artículo haya despejado todas las dudas sobre cómo contribuir al blog. El proceso, resumido, es tan sencillo como esto:
 
 1. **Propón tu artículo** por correo antes de ponerte a escribir.
-2. **Redáctalo** siguiendo el formato Markdown con su frontmatter.
+2. **Redáctalo** siguiendo el formato Markdown con su frontmatter, mejor en la [vista previa de artículos](https://preview.deephacking.tech/es/): verás cómo queda y qué hay que corregir.
 3. **Crea tu página de autor** si quieres aparecer en el Salón de la Fama.
 4. **Tradúcelo al inglés** si quieres llegar a más gente.
-5. **Haz el Pull Request** con todos los archivos.
+5. **Haz el Pull Request** con todos los archivos; desde la vista previa, exportando el `.zip`.
 
-No hace falta ser un experto en Git ni en Markdown para contribuir. Si en algún paso te atascas, escríbeme por correo o pasa por el servidor de Discord y lo resolvemos juntos. La comunidad es lo primero.
+No hace falta ser un experto en Git ni en Markdown para contribuir: con la vista previa, ni siquiera hace falta usar Git. Si en algún paso te atascas, escríbeme por correo o pasa por el servidor de Discord y lo resolvemos juntos. La comunidad es lo primero.
 
 Y por supuesto, si crees que algún paso de este artículo es poco claro o mejorable, comentamelo. Al final yo tengo asumido el proceso completo y he intentado explicarlo lo mejor posible para alguien que no está familiarizado.
