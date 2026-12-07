@@ -19,6 +19,8 @@ Desde la última y mayor actualización de Deep Hacking, todos los artículos es
 
 El propósito de este artículo es mostrar el proceso a seguir para proponer artículos y, además, proporcionar algún consejo. Vamos por partes :)
 
+> **Novedad:** ya podéis escribir vuestro artículo y ver al momento cómo quedará en el blog con la [vista previa de artículos](https://preview.deephacking.tech/es/). Además, revisa los errores más habituales y prepara los archivos para el Pull Request. Os lo explico en la sección [Vista previa de artículos](#vista-previa-de-artículos).
+
 - [¿Cualquier persona puede subir artículos?](#cualquier-persona-puede-subir-artículos)
 - [¿Cómo propongo un artículo?](#cómo-propongo-un-artículo)
 - [Vista previa de artículos](#vista-previa-de-artículos)
@@ -100,12 +102,20 @@ Antes de entrar en el formato, os presento una herramienta que os va a facilitar
 
 - [Vista previa de artículos de Deep Hacking](https://preview.deephacking.tech/es/)
 
-Escribís o pegáis el artículo en Markdown y, al lado, lo veis tal y como se verá en el blog: con el mismo formato, los mismos estilos y el mismo procesado. Además:
+Escribís o pegáis el artículo en Markdown y, al lado, lo veis tal y como se verá en el blog: con el mismo formato, los mismos estilos y el mismo procesado.
+
+![Editor de la vista previa de artículos de Deep Hacking: el Markdown del artículo a la izquierda y, a la derecha, el artículo tal y como se verá en el blog](https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-2.avif)
+
+Además:
 
 - Tiene una pestaña para cada archivo: el artículo en español, el artículo en inglés y la página de autor en cada idioma. Cada una puede empezar con una plantilla que ya sigue el formato que os explico más abajo.
 - Las imágenes se añaden arrastrándolas, pegándolas en el editor o desde la pestaña Imágenes, y se usan con la ruta `./images/nombre.png` que espera el repositorio.
 - Revisa el artículo mientras lo escribís: errores en el frontmatter, imágenes que faltan o con nombres no válidos, enlaces internos que no llevan a ningún encabezado, bloques de código sin lenguaje, enlaces sin texto descriptivo... Al hacer clic en un aviso, os lleva a su línea. Si hay errores, el blog no podría publicar el artículo tal cual, así que intentad dejarlos a cero.
 - Cuando terminéis, **Exportar para el PR** genera un `.zip` con todos los archivos ya colocados en las carpetas del repositorio, listo para el Pull Request (lo explico en [Proceso de subida](#proceso-de-subida)).
+
+Así se ven las comprobaciones: cada aviso indica su línea y, al hacer clic, el editor salta a ella.
+
+![Panel de comprobaciones de la vista previa con un enlace interno roto, un bloque de código sin lenguaje y un enlace sin texto descriptivo](https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-3.avif)
 
 Todo se guarda únicamente en vuestro navegador: no se envía nada a ningún servidor. Eso sí, si borráis los datos del navegador, los borradores se pierden, así que exportad el `.zip` de vez en cuando como copia de seguridad (se puede volver a abrir con el botón **Abrir**).
 
@@ -345,6 +355,9 @@ En los dos casos, lo primero es hacer un fork del repositorio:
 Si habéis escrito el artículo en la [vista previa de artículos](https://preview.deephacking.tech/es/), no necesitáis clonar nada:
 
 1. Pulsa **Exportar para el PR** y descarga el `.zip`. Si las comprobaciones tienen errores, la propia ventana te avisa antes.
+
+![Ventana Exportar para el PR de la vista previa con el contenido del paquete, los pasos para subirlo y la descripción del Pull Request](https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-4.avif)
+
 2. Descomprime el `.zip`. Dentro están la carpeta `posts` y, si has creado la página de autor, la carpeta `authors`, con todos los archivos ya en su sitio.
 3. En tu fork, en GitHub, pulsa **Add file → Upload files** y arrastra esas carpetas tal cual.
 4. Pulsa **Commit changes** y después **Contribute → Open pull request**. Como descripción puedes pegar la que te prepara la vista previa con el botón **Copiar descripción**.

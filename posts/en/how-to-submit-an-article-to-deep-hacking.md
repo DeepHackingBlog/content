@@ -19,6 +19,8 @@ Since the last and biggest update to Deep Hacking, all articles are in Markdown 
 
 The purpose of this article is to walk you through the process of proposing articles and to share some tips along the way. Let's go step by step :)
 
+> **New:** you can now write your article and instantly see how it will look on the blog with the [article preview](https://preview.deephacking.tech/en/). It also checks for the most common mistakes and prepares the files for the Pull Request. I explain it in the [Article preview](#article-preview) section.
+
 - [Can anyone submit articles?](#can-anyone-submit-articles)
 - [How do I propose an article?](#how-do-i-propose-an-article)
 - [Article preview](#article-preview)
@@ -100,12 +102,20 @@ Before getting into the format, let me introduce a tool that makes the whole pro
 
 - [Deep Hacking article preview](https://preview.deephacking.tech/en/)
 
-You write or paste your article in Markdown and, right next to it, you see it exactly as it will look on the blog: same format, same styles and same processing. Also:
+You write or paste your article in Markdown and, right next to it, you see it exactly as it will look on the blog: same format, same styles and same processing.
+
+![Deep Hacking article preview editor: the article's Markdown on the left and, on the right, the article exactly as it will look on the blog](https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-5.avif)
+
+Also:
 
 - It has a tab for each file: the Spanish article, the English article and the author page in each language. Each one can start from a template that already follows the format explained below.
 - Images are added by dragging them, pasting them into the editor or from the Images tab, and they are used with the `./images/name.png` path the repository expects.
 - It checks the article as you write: frontmatter errors, missing images or invalid image names, internal links that don't lead to any heading, code blocks without a language, links without descriptive text... Clicking a warning takes you to its line. If there are errors, the blog couldn't publish the article as it is, so try to get them down to zero.
 - When you're done, **Export for the PR** creates a `.zip` with all the files already placed in the repository folders, ready for the Pull Request (explained in [Submission process](#submission-process)).
+
+This is what the checks look like: each warning shows its line and, when you click it, the editor jumps there.
+
+![Preview checks panel with a broken internal link, a code block without a language and a link without descriptive text](https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-6.avif)
 
 Everything is stored only in your browser: nothing is sent to any server. That said, if you clear your browser data, your drafts are lost, so export the `.zip` from time to time as a backup (you can open it again with the **Open** button).
 
@@ -345,6 +355,9 @@ Either way, the first step is to fork the repository:
 If you wrote the article in the [article preview](https://preview.deephacking.tech/en/), you don't need to clone anything:
 
 1. Click **Export for the PR** and download the `.zip`. If the checks have errors, the dialog warns you first.
+
+![Export for the PR dialog of the preview with the package contents, the steps to submit it and the Pull Request description](https://cdn.deephacking.tech/i/posts/como-subir-un-articulo-a-deep-hacking/como-subir-un-articulo-a-deep-hacking-7.avif)
+
 2. Unzip the `.zip`. Inside you'll find the `posts` folder and, if you created the author page, the `authors` folder, with every file already in place.
 3. In your fork on GitHub, click **Add file → Upload files** and drag those folders as they are.
 4. Click **Commit changes** and then **Contribute → Open pull request**. For the description, you can paste the one the preview prepares for you with the **Copy description** button.
