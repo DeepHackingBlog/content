@@ -1,11 +1,11 @@
 ---
 id: "como-cuando-y-a-quien-se-aplican-las-gpo"
-title: "How, When, and to Whom GPOs Are Applied"
+title: "How GPOs Are Applied: LSDOU Order, Inheritance and Filtering"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2026-02-14
 updatedDate: 2026-02-14
 image: "https://cdn.deephacking.tech/i/posts/como-cuando-y-a-quien-se-aplican-las-gpo/como-cuando-y-a-quien-se-aplican-las-gpo-0.webp"
-description: "Discover how Group Policy Objects (GPO) work in Active Directory: LSDOU processing order, inheritance, security filtering, preferences, and execution context."
+description: "In what order GPOs are applied (LSDOU), how enforced links and blocked inheritance change precedence, security and WMI filtering, and when each policy runs."
 categories:
   - "active-directory"
 draft: false

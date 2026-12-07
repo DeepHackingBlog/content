@@ -1,11 +1,11 @@
 ---
 id: "cai-ia-ciberseguridad"
-title: "CAI, el futuro de la IA en ciberseguridad"
+title: "CAI (Cybersecurity AI): IA open source para pentesting"
 author: "luis-javier-navarrete"
 publishedDate: 2025-05-12
 updatedDate: 2025-05-12
 image: "https://cdn.deephacking.tech/i/posts/cai-ia-ciberseguridad/cai-ia-ciberseguridad-0.webp"
-description: "Descubre CAI, el framework open-source de IA para pentesting automatizado: resultados reales en HTB, PortSwigger y bug bounties, capacidades ofensivas y defensivas revolucionarias."
+description: "Qué es CAI, el framework open source de agentes de IA para pentesting y bug bounty: cómo funciona, qué puede hacer y sus resultados reales en HTB y PortSwigger."
 categories:
   - "miscellaneous"
 draft: false

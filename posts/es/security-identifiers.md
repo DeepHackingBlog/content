@@ -1,11 +1,11 @@
 ---
 id: "security-identifiers"
-title: "Qué son los Security Identifiers (SIDs)"
+title: "Los SID de Windows: estructura, RID y SID conocidos"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2024-11-19
 updatedDate: 2024-11-19
 image: "https://cdn.deephacking.tech/i/posts/security-identifiers/security-identifiers-0.webp"
-description: "Descubre qué son los Security Identifiers (SIDs) en Windows, su estructura, tipos y cómo se utilizan en el sistema de seguridad para identificar usuarios, grupos y sesiones."
+description: "Qué son los Security Identifiers (SID) de Windows, cómo se forma un SID S-1-5-21, qué son los RID y los SID conocidos como S-1-5-18 (SYSTEM)."
 categories:
   - "active-directory"
   - "windows"

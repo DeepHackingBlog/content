@@ -1,11 +1,11 @@
 ---
 id: "htb-cpts-review"
-title: "CPTS Review - HackTheBox Certified Penetration Testing Specialist 2025"
+title: "Review de HTB CPTS: examen, precio, path y consejos"
 author: "oliver-felix-giovanardi"
 publishedDate: 2025-10-13
 updatedDate: 2025-10-13
 image: "https://cdn.deephacking.tech/i/posts/htb-cpts-review/htb-cpts-review-0.webp"
-description: "Review completa de la certificación CPTS de HackTheBox: preparación, examen, comparación con OSCP, consejos y opinión final."
+description: "Review de la Certified Penetration Testing Specialist (CPTS) de HackTheBox: qué cubre, precio, path, el examen de 10 días, comparación con OSCP y consejos."
 categories:
   - "certifications"
 draft: false

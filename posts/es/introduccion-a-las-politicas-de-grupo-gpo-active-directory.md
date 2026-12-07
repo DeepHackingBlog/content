@@ -1,11 +1,11 @@
 ---
 id: "introduccion-a-las-politicas-de-grupo-gpo-active-directory"
-title: "Introducción a las Políticas de Grupo (GPO) en Active Directory"
+title: "Qué son las GPO (Políticas de Grupo) en Active Directory"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2026-01-19
 updatedDate: 2026-01-19
 image: "https://cdn.deephacking.tech/i/posts/introduccion-a-las-politicas-de-grupo-gpo-active-directory/introduccion-a-las-politicas-de-grupo-gpo-active-directory-0.webp"
-description: "Descubre qué son las Políticas de Grupo en Active Directory, cómo funcionan los GPO, sus componentes (GPC y GPT), y cómo permiten gestionar configuraciones de usuarios y equipos de forma centralizada."
+description: "Qué son las GPO y cómo funcionan en Active Directory: directivas locales y de dominio, sus componentes GPC y GPT, y cómo gestionan usuarios y equipos."
 categories:
   - "active-directory"
 draft: false

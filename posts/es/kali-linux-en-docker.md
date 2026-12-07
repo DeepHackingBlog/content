@@ -1,11 +1,11 @@
 ---
 id: "kali-linux-en-docker"
-title: "Kali Linux en Docker"
+title: "Cómo usar Kali Linux en Docker (Docker Desktop y WSL2)"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2023-06-05
 updatedDate: 2023-06-05
 image: "https://cdn.deephacking.tech/i/posts/kali-linux-en-docker/kali-linux-en-docker-0.webp"
-description: "Guía completa para instalar y administrar Kali Linux en Docker. Aprende a configurar el entorno, tunelizar tráfico por Burp Suite y gestionar contenedores."
+description: "Guía paso a paso para usar Kali Linux en un contenedor de Docker con Docker Desktop en Windows, pasar su tráfico por Burp Suite y gestionar el contenedor."
 categories:
   - "linux"
   - "windows"

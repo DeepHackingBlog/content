@@ -1,11 +1,11 @@
 ---
 id: "introduccion-a-las-politicas-de-grupo-gpo-active-directory"
-title: "Introduction to Group Policy Objects (GPO) in Active Directory"
+title: "What Are Group Policy Objects (GPOs) in Active Directory?"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2026-01-19
 updatedDate: 2026-01-19
 image: "https://cdn.deephacking.tech/i/posts/introduccion-a-las-politicas-de-grupo-gpo-active-directory/introduccion-a-las-politicas-de-grupo-gpo-active-directory-0.webp"
-description: "Discover what Group Policies are in Active Directory, how GPOs work, their components (GPC and GPT), and how they enable centralized management of user and computer configurations."
+description: "What GPOs are and how they work in Active Directory: local vs domain policies, the GPC and GPT components, and how they centrally manage users and computers."
 categories:
   - "active-directory"
 draft: false

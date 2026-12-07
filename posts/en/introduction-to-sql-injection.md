@@ -171,7 +171,7 @@ I hope this last explanation was understood 🥺. In any case, we'll see it agai
 
 Finally, SQL also supports comments, these can be declared in two different ways:
 
-- #
+- `#`
 - `--` (two dashes followed by a space, it's usually always put as `-- -` so that the space is noticeable)
 
 With this, anything we place after any of these symbols will be ignored, since it will be interpreted as a comment. Example:

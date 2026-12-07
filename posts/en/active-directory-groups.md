@@ -1,11 +1,11 @@
 ---
 id: "grupos-active-directory"
-title: "Types of Groups in Active Directory"
+title: "Active Directory Groups: Types, Scopes and Built-in Groups"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2024-12-10
 updatedDate: 2024-12-10
 image: "https://cdn.deephacking.tech/i/posts/grupos-active-directory/grupos-active-directory-0.webp"
-description: "Discover the different types of groups in Active Directory, their scopes, differences with OUs, and the most important groups for domain security."
+description: "Security and distribution groups, domain local, global and universal scopes, groups vs OUs, and the built-in AD groups that matter most for domain security."
 categories:
   - "active-directory"
 draft: false

@@ -1,11 +1,11 @@
 ---
 id: "como-cuando-y-a-quien-se-aplican-las-gpo"
-title: "Cómo, cuándo y a quién se aplican las GPO"
+title: "Cómo se aplican las GPO: orden LSDOU, herencia y filtrado"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2026-02-14
 updatedDate: 2026-02-14
 image: "https://cdn.deephacking.tech/i/posts/como-cuando-y-a-quien-se-aplican-las-gpo/como-cuando-y-a-quien-se-aplican-las-gpo-0.webp"
-description: "Descubre cómo funcionan las políticas de grupo (GPO) en Active Directory: orden de procesamiento LSDOU, herencia, filtrado de seguridad, preferencias y contexto de ejecución."
+description: "Orden en que se aplican las GPO (LSDOU), cómo cambian la prioridad los vínculos forzados y la herencia bloqueada, y el filtrado de seguridad y WMI."
 categories:
   - "active-directory"
 draft: false

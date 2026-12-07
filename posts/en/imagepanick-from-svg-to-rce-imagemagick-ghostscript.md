@@ -1,11 +1,11 @@
 ---
 id: "imagepanick-svg-rce-imagemagick-ghostscript"
-title: "ImagePanick: From SVG to RCE Chaining Weak Policies and Bugs in ImageMagick and Ghostscript"
+title: "ImagePanick: From SVG to RCE in ImageMagick and Ghostscript"
 author: "eric-labrador"
 publishedDate: 2026-04-20
 updatedDate: 2026-04-20
 image: "https://cdn.deephacking.tech/i/posts/imagepanick-svg-rce-imagemagick-ghostscript/imagepanick-svg-rce-imagemagick-ghostscript-0.webp"
-description: "How a single SVG file can achieve arbitrary file write (and RCE) by chaining weak default policies in ImageMagick with vulnerabilities in Ghostscript 10.06.0, completely bypassing GS SAFER mode."
+description: "A single SVG gets arbitrary file write and RCE by chaining weak ImageMagick default policies with Ghostscript 10.06.0 bugs, bypassing GS SAFER mode."
 categories:
   - "web"
 draft: false

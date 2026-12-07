@@ -1,11 +1,11 @@
 ---
 id: "anatomia-del-formato-portable-executable"
-title: "Anatomy of the Portable Executable (PE) Format"
+title: "PE Format Explained: DOS Header, NT Headers and Sections"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2024-10-29
 updatedDate: 2024-10-29
 image: "https://cdn.deephacking.tech/i/posts/anatomia-del-formato-portable-executable/anatomia-del-formato-portable-executable-0.webp"
-description: "Discover the internal structure of the Windows PE format: DOS headers, NT Headers, sections and data directories for malware development and analysis."
+description: "How a Windows Portable Executable (PE) file is built: DOS header and stub, Rich header, NT headers, sections and RVAs, for malware analysis and development."
 categories:
   - "windows"
 draft: false

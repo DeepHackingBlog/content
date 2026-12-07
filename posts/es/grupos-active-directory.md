@@ -1,11 +1,11 @@
 ---
 id: "grupos-active-directory"
-title: "Tipos de Grupos en Active Directory"
+title: "Grupos de Active Directory: tipos, ámbitos y grupos clave"
 author: "juan-antonio-gonzalez-mena"
 publishedDate: 2024-12-10
 updatedDate: 2024-12-10
 image: "https://cdn.deephacking.tech/i/posts/grupos-active-directory/grupos-active-directory-0.webp"
-description: "Descubre los diferentes tipos de grupos en Active Directory, sus alcances, diferencias con las OUs y los grupos más importantes para la seguridad del dominio."
+description: "Grupos de seguridad y de distribución, ámbitos local de dominio, global y universal, grupos frente a OU y los grupos de AD más importantes para la seguridad."
 categories:
   - "active-directory"
 draft: false
