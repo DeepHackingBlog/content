@@ -542,6 +542,18 @@ def process_article_group(group: ArticleGroup) -> tuple[ProcessingResult, dict[P
                     "single image (animated GIF?)"
                 )
                 continue
+            # Sin codificador AVIF, ImageMagick avisa, sale con 0 y escribe la imagen en su
+            # formato original: así se publicaron PNG y JPEG con extensión .avif.
+            try:
+                produced = detect_image_format(optimized)
+            except ProcessingError:
+                produced = "unknown"
+            if produced != ext:
+                result.errors.append(
+                    f"failed to optimize {img.resolved_path.name}: ImageMagick wrote {produced}, not "
+                    f"{ext} (is libheif-plugin-aomenc installed?)"
+                )
+                continue
 
             cdn_key = f"posts/{article_id}/{article_id}-{img.assigned_id}.{ext}"
             if upload_to_cdn(optimized, cdn_key):

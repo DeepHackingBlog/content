@@ -68,10 +68,14 @@ class FakeCDN:
         self.server.server_close()
 
 
+AVIF = b"\x00\x00\x00\x1cftypavif" + b"\x00" * 32
+WEBP = b"RIFF\x00\x00\x00\x00WEBPVP8 " + b"\x00" * 32
+
+
 def fake_magick(args):
-    """Simula ImageMagick: escribe un fichero en la ruta de salida (último argumento)."""
-    out = args[-1].split(":", 1)[1]
-    Path(out).write_bytes(b"optimized")
+    """Simula ImageMagick: escribe en la salida (último argumento) la firma del formato pedido."""
+    coder, out = args[-1].split(":", 1)
+    Path(out).write_bytes(AVIF if coder == "avif" else WEBP)
 
 
 def article(article_id=ID, image='"./images/portada.png"', body="", lang="es"):
@@ -350,6 +354,18 @@ class ProcessImagesTest(unittest.TestCase):
         with mock.patch.object(pi, "run_magick", multi_frame):
             code, out = self.run_main(es)
         self.assert_failed_untouched(code, out, es, original)
+
+    def test_output_in_the_wrong_format_is_an_error(self):
+        """Sin codificador AVIF, ImageMagick escribe la imagen en su formato original."""
+        def no_avif_encoder(args):
+            Path(args[-1].split(":", 1)[1]).write_bytes(PNG)
+        self.image("a.png")
+        original = article(image='""', body="![A](./images/a.png)")
+        es = self.write(self.es / f"{ID}.md", original)
+        with mock.patch.object(pi, "run_magick", no_avif_encoder):
+            code, out = self.run_main(es)
+        self.assert_failed_untouched(code, out, es, original)
+        self.assertIn("libheif-plugin-aomenc", out)
 
     def test_imagemagick_does_not_see_the_token(self):
         with mock.patch.dict(os.environ, {"CDN_UPLOAD_TOKEN": "SECRETO"}), \

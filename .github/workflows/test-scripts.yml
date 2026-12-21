@@ -32,7 +32,8 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y imagemagick
+          # libheif-plugin-aomenc: sin él ImageMagick no sabe escribir AVIF
+          sudo apt-get install -y imagemagick libheif-plugin-aomenc
           pip install -r .github/scripts/requirements.txt
 
       - name: Run tests

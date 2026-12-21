@@ -58,7 +58,8 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y imagemagick
+          # libheif-plugin-aomenc: sin él ImageMagick no sabe escribir AVIF
+          sudo apt-get install -y imagemagick libheif-plugin-aomenc
           pip install -r "$RUNNER_TEMP/base-scripts/requirements.txt"
 
       - name: Check changed files
@@ -119,7 +120,8 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y imagemagick
+          # libheif-plugin-aomenc: sin él ImageMagick no sabe escribir AVIF
+          sudo apt-get install -y imagemagick libheif-plugin-aomenc
           pip install -r "$RUNNER_TEMP/trusted/requirements.txt"
 
       - name: Fetch the labeled commit of the PR
