@@ -1,0 +1,40 @@
+name: Test workflow scripts
+
+# Tests de los scripts del workflow de imágenes con ImageMagick real (en local se simula).
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/**'
+      - '.github/workflows/**'
+  pull_request:
+    paths:
+      - '.github/scripts/**'
+      - '.github/workflows/**'
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick
+          pip install -r .github/scripts/requirements.txt
+
+      - name: Run tests
+        working-directory: .github/scripts
+        run: python3 -m unittest -v test_process_images test_pr_files

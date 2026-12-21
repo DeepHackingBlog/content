@@ -1,172 +1,197 @@
 name: Process Article Images
 
+# Flujo: el autor abre una PR con su artículo (validate la comprueba sin secretos); el
+# propietario la revisa y le pone la etiqueta "approved" (process sube las imágenes al CDN,
+# commitea el artículo en main y cierra la PR).
+#
+# Modelo de seguridad de process (pull_request_target: tiene secretos y escribe en main):
+# - solo ejecuta código de main: los scripts se copian fuera del espacio de trabajo antes
+#   de traer nada de la PR y se ejecutan con python3 -I (sin el directorio del script ni el
+#   actual en sys.path);
+# - de la PR solo trae los ficheros que pr_files.py acepta, y exactamente del commit que se
+#   etiquetó: si la PR cambia después, falla;
+# - los datos de la PR (título, autor, nombres de fichero) entran por variables de entorno
+#   o ficheros separados por NUL, nunca con ${{ }} dentro de un script;
+# - el token de escritura solo lo reciben los pasos de push y de cerrar la PR.
+
 on:
   pull_request:
     types: [opened, synchronize, reopened]
     paths:
-      - 'posts/**/*.md'
-      - 'posts/**/images/**'
+      - 'posts/**'
+      - 'authors/**'
   pull_request_target:
     types: [labeled]
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 jobs:
   validate:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    
+    permissions:
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v6
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Setup Python
         uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
-      - name: Install ImageMagick
+      - name: Use the scripts from the base branch
+        # Los mismos que usará process: la rama de la PR puede ser antigua y no tenerlos.
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git fetch --no-tags origin "$BASE_REF"
+          mkdir -p "$RUNNER_TEMP/base-scripts"
+          for f in pr_files.py process_images.py requirements.txt; do
+            git show "origin/$BASE_REF:.github/scripts/$f" > "$RUNNER_TEMP/base-scripts/$f"
+          done
+
+      - name: Install dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y imagemagick
+          pip install -r "$RUNNER_TEMP/base-scripts/requirements.txt"
 
-      - name: Install Python dependencies
+      - name: Check changed files
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
-          pip install pyyaml requests
-
-      - name: Detect changed markdown files
-        id: changed-files
-        run: |
-          git fetch origin ${{ github.base_ref }} --depth=1
-          CHANGED_FILES=$(git diff --name-only --diff-filter=ACMR origin/${{ github.base_ref }}...${{ github.event.pull_request.head.sha }} -- 'posts/**/*.md' | tr '\n' ' ')
-          echo "files=$CHANGED_FILES" >> $GITHUB_OUTPUT
-          echo "Changed markdown files: $CHANGED_FILES"
+          python3 -I "$RUNNER_TEMP/base-scripts/pr_files.py" --main "origin/$BASE_REF" --head "$HEAD_SHA" --out "$RUNNER_TEMP/pr"
 
       - name: Validate articles (dry-run)
         env:
           DRY_RUN: "true"
         run: |
-          if [ -z "${{ steps.changed-files.outputs.files }}" ]; then
-            echo "No changed markdown files detected — skipping validation"
+          if [ -s "$RUNNER_TEMP/pr/markdown.z" ]; then
+            xargs -0 python3 -I "$RUNNER_TEMP/base-scripts/process_images.py" < "$RUNNER_TEMP/pr/markdown.z"
           else
-            python .github/scripts/process_images.py ${{ steps.changed-files.outputs.files }}
+            echo "La PR no trae artículos que validar"
           fi
 
   process:
-    if: github.event_name == 'pull_request_target' && github.event.label.name == 'approved'
+    if: >-
+      github.event_name == 'pull_request_target' &&
+      github.event.label.name == 'approved' &&
+      github.event.pull_request.state == 'open' &&
+      github.event.pull_request.base.ref == 'main'
     runs-on: ubuntu-latest
-    
+    permissions:
+      contents: write
+      pull-requests: write
+    # Una sola cola: dos PR del mismo artículo a la vez elegirían los mismos números de
+    # imagen en el CDN. GitHub solo deja un run en espera por cola: si apruebas varias PR
+    # seguidas y alguna aparece cancelada, quita la etiqueta y vuelve a ponerla.
+    concurrency:
+      group: process-images
+      cancel-in-progress: false
+    env:
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
     steps:
-      - name: Checkout base repo (secure)
+      - name: Checkout main (código de confianza)
         uses: actions/checkout@v6
         with:
-          ref: ${{ github.event.repository.default_branch }}
+          ref: main
           fetch-depth: 0
-          token: ${{ secrets.GITHUB_TOKEN }}
+          persist-credentials: false
 
-      - name: Preserve trusted script from main
+      - name: Copy trusted scripts out of the workspace
         run: |
-          cp .github/scripts/process_images.py /tmp/process_images.py
-
-      - name: Fetch PR content
-        run: |
-          git fetch origin pull/${{ github.event.pull_request.number }}/head:pr-branch
-          git checkout pr-branch
-
-      - name: Restore trusted script
-        run: |
-          cp /tmp/process_images.py .github/scripts/process_images.py
+          mkdir -p "$RUNNER_TEMP/trusted"
+          cp .github/scripts/pr_files.py .github/scripts/process_images.py \
+             .github/scripts/requirements.txt "$RUNNER_TEMP/trusted/"
 
       - name: Setup Python
         uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
-      - name: Install ImageMagick
+      - name: Install dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y imagemagick
+          pip install -r "$RUNNER_TEMP/trusted/requirements.txt"
 
-      - name: Install Python dependencies
+      - name: Fetch the labeled commit of the PR
         run: |
-          pip install pyyaml requests
+          git fetch --no-tags origin "+refs/pull/${PR_NUMBER}/head:refs/remotes/pr/head"
+          if [ "$(git rev-parse refs/remotes/pr/head)" != "$PR_HEAD_SHA" ]; then
+            echo "::error::La PR ha recibido commits después de ponerle la etiqueta approved. Revísalos, quita la etiqueta y vuelve a ponerla."
+            exit 1
+          fi
 
-      - name: Detect changed markdown files
-        id: changed-files
+      - name: Check changed files and bring them onto main
         run: |
-          CHANGED_FILES=$(git diff --name-only --diff-filter=ACMR ${{ github.event.pull_request.base.sha }} ${{ github.event.pull_request.head.sha }} -- 'posts/**/*.md' | tr '\n' ' ')
-          echo "files=$CHANGED_FILES" >> $GITHUB_OUTPUT
-          echo "Changed markdown files: $CHANGED_FILES"
+          python3 -I "$RUNNER_TEMP/trusted/pr_files.py" --main origin/main --head "$PR_HEAD_SHA" --out "$RUNNER_TEMP/pr"
+          git --literal-pathspecs checkout "$PR_HEAD_SHA" \
+            --pathspec-from-file="$RUNNER_TEMP/pr/all.z" --pathspec-file-nul
+          git reset -q
 
-      - name: Process articles
+      - name: Process images and upload them to the CDN
         env:
           CDN_UPLOAD_TOKEN: ${{ secrets.CDN_UPLOAD_TOKEN }}
           CDN_BASE_URL: "https://cdn.deephacking.tech"
           DRY_RUN: "false"
         run: |
-          if [ -z "${{ steps.changed-files.outputs.files }}" ]; then
-            echo "No changed markdown files detected — skipping processing"
-          else
-            python .github/scripts/process_images.py ${{ steps.changed-files.outputs.files }}
+          if [ -s "$RUNNER_TEMP/pr/markdown.z" ]; then
+            xargs -0 python3 -I "$RUNNER_TEMP/trusted/process_images.py" < "$RUNNER_TEMP/pr/markdown.z"
           fi
 
-      - name: Check for changes
-        id: check-changes
-        run: |
-          if [[ -n $(git status --porcelain) ]]; then
-            echo "has_changes=true" >> $GITHUB_OUTPUT
-          else
-            echo "has_changes=false" >> $GITHUB_OUTPUT
-          fi
-
-      - name: Commit processed changes to main
-        if: steps.check-changes.outputs.has_changes == 'true'
+      - name: Commit the article
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR_AUTHOR_ID: ${{ github.event.pull_request.user.id }}
         run: |
-          # Save processed markdown files and authors to temp
-          mkdir -p /tmp/processed
-          find posts -name "*.md" -exec cp --parents {} /tmp/processed/ \;
-          if [ -d "authors" ]; then
-            cp -r authors /tmp/processed/
+          git --literal-pathspecs add \
+            --pathspec-from-file="$RUNNER_TEMP/pr/commit.z" --pathspec-file-nul
+          if git diff --cached --quiet; then
+            echo "::error::La PR no trae cambios que commitear"
+            exit 1
           fi
-          
-          # Discard local changes and switch to main
-          git checkout -- .
-          git checkout main
-          git pull origin main
-          
-          # Copy processed files back
-          cp -r /tmp/processed/posts/* posts/
-          if [ -d "/tmp/processed/authors" ]; then
-            cp -r /tmp/processed/authors/* authors/
-          fi
-          
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          
-          # Add markdown files and authors
-          git add posts/**/*.md
-          git add authors/
-          git commit -m "Add post: ${{ github.event.pull_request.title }}
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          printf 'Add post: %s\n\n- Images uploaded to CDN\n- PR #%s by @%s\n\nCo-authored-by: %s <%s+%s@users.noreply.github.com>\n' \
+            "$PR_TITLE" "$PR_NUMBER" "$PR_AUTHOR" "$PR_AUTHOR" "$PR_AUTHOR_ID" "$PR_AUTHOR" \
+            > "$RUNNER_TEMP/commit-message.txt"
+          git commit -q -F "$RUNNER_TEMP/commit-message.txt"
+          git show --stat --format='%h %s' HEAD
 
-          - Images uploaded to CDN
-          - PR #${{ github.event.pull_request.number }} by @${{ github.event.pull_request.user.login }}"
-          
-          git push origin main
-          
-          # Close the PR since we applied changes directly
-          gh pr close ${{ github.event.pull_request.number }} --comment "✅ **Artículo procesado correctamente**
-          
-          Gracias @${{ github.event.pull_request.user.login }} por tu contribución 🎉
-          
+      - name: Push to main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for attempt in 1 2 3; do
+            if git push "$remote" HEAD:main; then
+              exit 0
+            fi
+            echo "main ha avanzado: se rebasa y se reintenta (intento $attempt)"
+            git pull --rebase "$remote" main
+          done
+          exit 1
+
+      - name: Close the PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          gh pr close "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --comment "✅ **Artículo procesado correctamente**
+
+          Gracias @${PR_AUTHOR} por tu contribución 🎉
+
           - ✅ Imágenes optimizadas y subidas al CDN
-          - ✅ Markdown actualizado con URLs del CDN
+          - ✅ Markdown actualizado con las URLs del CDN
           - ✅ Artículo añadido a la rama main
-          
+
           El PR se cierra automáticamente porque los cambios se aplicaron directamente."
