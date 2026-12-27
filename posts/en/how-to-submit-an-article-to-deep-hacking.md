@@ -51,6 +51,8 @@ If you want to write for the blog, the best approach is to send an email explain
 
 - [juanantonio.gonzalezmena@deephacking.tech](mailto:juanantonio.gonzalezmena@deephacking.tech)
 
+> **Important:** for now, we accept articles from individuals and collaborations with cybersecurity academies or platforms, like the one we did with [MalDev Academy](https://blog.deephacking.tech/en/posts/maldevacademy-malware-development-course-review/). What we don't accept is spam or marketing: articles that are paid for or written in exchange for links, links added to already published articles, or content meant to promote a product, a service, or a website. Emails of that kind won't get a reply.
+
 To make the review easier, you can use this template as a starting point:
 
 ```text

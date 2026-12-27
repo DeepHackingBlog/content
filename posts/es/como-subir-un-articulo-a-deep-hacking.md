@@ -51,6 +51,8 @@ Si quieres escribir en el blog, lo mejor es que envíes un correo explicando tu 
 
 - [juanantonio.gonzalezmena@deephacking.tech](mailto:juanantonio.gonzalezmena@deephacking.tech)
 
+> **Importante:** por ahora aceptamos artículos de particulares y colaboraciones con academias o plataformas de ciberseguridad, como la que hicimos con [MalDev Academy](https://blog.deephacking.tech/es/posts/maldevacademy-malware-development-course-review/). Lo que no aceptamos es spam ni marketing: artículos pagados o a cambio de enlaces, enlaces en artículos ya publicados o contenido para promocionar un producto, un servicio o una web. Los correos de ese tipo no recibirán respuesta.
+
 Para facilitar la revisión, puedes usar esta plantilla como base:
 
 ```text
