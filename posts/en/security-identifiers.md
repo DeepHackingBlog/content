@@ -16,15 +16,6 @@ lang: "en"
 
 In today's article, we're going to explore a concept that comes up frequently when you read about Windows. Are you reading about _Security Descriptors_? The SID is probably mentioned. Are you reading about _Access Tokens_? The same likely occurs. Therefore, we're going to see what this is all about in today's article.
 
-- [Security identifiers](#security-identifiers)
-- [Structure of a SID](#structure-of-a-sid)
-- [Well-known SIDs](#well-known-sids)
-- [Relative Identifiers (RIDs)](#relative-identifiers-rids)
-- [Logon SIDs](#logon-sids)
-- [Conversion between names and SIDs](#conversion-between-names-and-sids)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Security identifiers
 
 Security Identifiers (SIDs) are unique security identifiers that the Windows operating system uses to identify any [security principal (_Security Principal_)](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-principals) or security group (_Security Group_). A security principal can represent any entity authenticated by the operating system, such as a user account, a computer account, or even a thread or process running in the security context of an account.

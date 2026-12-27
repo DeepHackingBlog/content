@@ -16,13 +16,6 @@ lang: "es"
 
 Hacer pivoting mediante SSH es una de las formas más cómodas. Si se tiene la oportunidad de realizar port forwarding con este protocolo es una de las mejores opciones.
 
-Índice:
-
-- [Introducción](#introducción)
-- [Local Port Forwarding](#local-port-forwarding)
-- [Remote Port Forwarding](#remote-port-forwarding)
-- [Dynamic Port Forwarding](#dynamic-port-forwarding)
-
 ## Introducción
 
 SSH nos permite 3 modos de port forwarding (reenvío de puertos):

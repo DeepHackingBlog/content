@@ -19,14 +19,6 @@ We all know [Hacktricks](https://book.hacktricks.xyz/) in this field, right? Ear
 
 If you’ve never had the chance to touch a cloud environment and you want to test yourself to expand your knowledge, you’ve got two options: put your credit card into AWS, Azure, or GCP and set up a vulnerable environment for testing… or buy a certification. I genuinely think the second option is more optimal, but keep the “entry level” in mind, since some of them (like this one) require you to have a certain breadth of knowledge before taking it on.
 
-- [Context](#context)
-- [Course and Lab](#course-and-lab)
-- [ARTE Exam](#arte-exam)
-- [Exam Tips](#exam-tips)
-- [Conclusions](#conclusions)
-- [Notes / FAQ](#notes--faq)
-- [Discount!](#discount)
-
 ## Context
 
 Context is relative, and you don’t have to follow the same pace. Beyond some general concepts in offensive security, when it comes to cloud I had a few prior certifications that helped me understand more complex concepts in ARTE. Some of them are the [CARTP](https://www.alteredsecurity.com/azureadlab), which we already discussed [in another post](https://blog.deephacking.tech/en/posts/alteredsecurity-cartp-review/), and the [CHMRTS](https://cyberwarfare.live/product/hybrid-multi-cloud-red-team-specialist-chmrts/), which combines the three most in-demand cloud environments on the market.

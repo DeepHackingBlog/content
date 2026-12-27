@@ -30,34 +30,6 @@ Antes de empezar el artículo recomiendo encarecidamente que tengáis conocimien
 
 Dicho esto, me gustaría deciros que me callo, pero no me gusta mentir :|.
 
-- [Enunciado del ejercicio](#enunciado-del-ejercicio)
-- [Método de trabajo](#método-de-trabajo)
-    - [Comprensión del entorno](#comprensión-del-entorno)
-    - [Ejemplo de traducción](#ejemplo-de-traducción)
-- [Análisis Estático](#análisis-estático)
-    - [SCAS/SCASB](#scasscasb)
-        - [Funcionamiento SCASB:](#funcionamiento-scasb)
-        - [Discusión de Recursos](#discusión-de-recursos)
-        - [Relación de ESI y ECX con la Instrucción SCASB](#relación-de-esi-y-ecx-con-la-instrucción-scasb)
-    - [REPNE](#repne)
-        - [Funcionamiento REPNE](#funcionamiento-repne)
-        - [Discusión de Recursos](#discusión-de-recursos-1)
-        - [Rol de REPNE y SCASB en ECX y Status Flags](#rol-de-repne-y-scasb-en-ecx-y-status-flags)
-    - [Segunda parte de la función](#segunda-parte-de-la-función)
-    - [STOS/STOSB](#stosstosb)
-        - [Funcionamiento STOSB](#funcionamiento-stosb)
-        - [Discusión de recursos](#discusión-de-recursos-2)
-    - [REP](#rep)
-        - [Funcionamiento de REP](#funcionamiento-de-rep)
-        - [Discusión de recursos](#discusión-de-recursos-3)
-    - [Resumen de la teoría](#resumen-de-la-teoría)
-- [Pseudocódigo en C](#pseudocódigo-en-c)
-- [Análisis Dinámico](#análisis-dinámico)
-    - [Debugging con GDB](#debugging-con-gdb)
-    - [Resumen del depurado](#resumen-del-depurado)
-- [Solución](#solución)
-- [Despedida](#despedida)
-
 ## Enunciado del ejercicio
 
 > _Esta función utiliza una combinación [SCAS](https://tizee.github.io/x86_ref_book_web/instruction/scas_scasb_scasw_scasd.html) y [STOS](https://tizee.github.io/x86_ref_book_web/instruction/stos_stosb_stosw_stosd.html) para realizar su trabajo. Primero, explique cuál es el tipo de \[EBP+8\] y \[EBP+C\] en las líneas 1 y 8, respectivamente. A continuación, explica qué hace este fragmento de código._

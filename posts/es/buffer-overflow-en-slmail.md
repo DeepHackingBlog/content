@@ -23,14 +23,6 @@ Antes que nada, es recomendable haber leído el post de [Fundamentos para Stack 
 
 Vamos a estar trabajando con nuestro Kali y un Windows 7 de 32 bits.
 
-- [Introducción](#introducción)
-- [Fuzzing](#fuzzing)
-- [Tomando el control del EIP](#tomando-el-control-del-eip)
-- [Averiguando badchars](#averiguando-badchars)
-- [Crear payload con msfvenom](#crear-payload-con-msfvenom)
-- [Buscando dirección con opcode JMP ESP](#buscando-dirección-con-opcode-jmp-esp)
-- [Exploit final](#exploit-final)
-
 ## Introducción
 
 Lo primero de todo es descargar e instalar el servicio "SLMail" en el Windows 7, previo a esto tenemos que asegurarnos que nuestro Windows 7 tiene desactivado el DEP y que el firewall no nos bloquee, al menos los puertos 25 y 110.

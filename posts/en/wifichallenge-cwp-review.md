@@ -25,13 +25,6 @@ Now that's right. Let's talk about the [Certified WiFiChallenge Professional](ht
 
 > **Note (December 2026):** the WiFiChallenge academy, where the CWP is taught, has rebranded and is now called [SecurityPaths](https://academy.securitypaths.com/?ref=DEEPHACKING). The certification keeps its name (Certified WiFiChallenge Professional) and the lab is still available at [lab.wifichallenge.com](https://lab.wifichallenge.com/). The links in this article already point to the new website.
 
-- [What is the CWP?](#what-is-the-cwp)
-- [Syllabus](#syllabus)
-- [Course Format](#course-format)
-- [Comparison with OffSec's OSWP](#comparison-with-offsecs-oswp)
-- [Exam](#exam)
-- [Conclusion](#conclusion)
-
 ## What is the CWP?
 
 The [CWP](https://academy.securitypaths.com/courses/certified-wifichallenge-professional-cwp?ref=DEEPHACKING) is a certification born from the WiFiChallenge Lab project. For those who don't know it, it's a completely virtual wifi hacking lab, meaning the access points are totally virtualized and you don't need to buy a network card. In other words: _"you have a virtual machine with many wifi networks available inside"_.

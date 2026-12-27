@@ -15,10 +15,6 @@ lang: "en"
 
 Netsh is a Windows utility that allows us to do Port Forwarding in a very simple way. Additionally, the advantage is that it comes installed by default on Windows, although the disadvantage is that administrator privileges are necessary to use it (at least for Port Forwarding and firewall control).
 
-- [Introduction](#introduction)
-- [Port Forwarding with netsh](#port-forwarding-with-netsh)
-- [Firewall Control with netsh](#firewall-control-with-netsh)
-
 ## Introduction
 
 The 3 commands we are going to use are the following:

@@ -14,25 +14,6 @@ lang: "en"
 
 Hey everyone, today we'll look at how to patch kernel structures at runtime so that Sysmon attributes all your activity to another process. Before diving into the technique, we'll cover the foundational concepts you need to understand if you haven't worked with the Windows kernel before.
 
-- [Background](#background)
-  - [What is a kernel read/write primitive?](#what-is-a-kernel-readwrite-primitive)
-  - [What is BYOVD?](#what-is-byovd)
-  - [How do I find a vulnerable driver? LOLDrivers](#how-do-i-find-a-vulnerable-driver-loldrivers)
-- [The technique: PID Mutation](#the-technique-pid-mutation)
-  - [How Windows tracks process identity](#how-windows-tracks-process-identity)
-  - [The attack](#the-attack)
-- [Implementation](#implementation)
-  - [Step 1: Resolve offsets dynamically](#step-1-resolve-offsets-dynamically)
-  - [Step 2: Find your EPROCESS](#step-2-find-your-eprocess)
-  - [Step 3: Patch EPROCESS.UniqueProcessId](#step-3-patch-eprocessuniqueprocessid)
-  - [Step 4: Patch all ETHREAD.Cid.UniqueProcess](#step-4-patch-all-ethreadciduniqueprocess)
-  - [Step 5: Restore the PID before exit](#step-5-restore-the-pid-before-exit)
-- [Proof of Concept, Sysmon](#proof-of-concept-sysmon)
-- [Why it works](#why-it-works)
-- [Remaining IoCs](#remaining-iocs)
-- [Limitations](#limitations)
-- [Conclusion](#conclusion)
-
 ---
 
 ## Background

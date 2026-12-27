@@ -20,10 +20,6 @@ Pues aunque no lo parezca incluso en una situación así es posible ejecutar Kal
 
 Hoy vamos a ver como hacerlo 🤭
 
-- [Kali Linux con Qemu](#kali-linux-con-qemu)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## Kali Linux con Qemu
 
 Para quien no lo conozca, [Qemu](https://www.qemu.org/) es una herramienta de código abierto que permite emular diferentes arquitecturas de hardware y ejecutar sistemas operativos en entornos virtualizados. La gran ventaja de Qemu es que, al ser un emulador y no un hipervisor, no requiere privilegios de administrador para funcionar. Esto se debe a que emula completamente el hardware necesario para ejecutar el sistema operativo, en lugar de interactuar directamente con los componentes de la máquina host, como lo haría un hipervisor (por ejemplo, VMWare o VirtualBox).

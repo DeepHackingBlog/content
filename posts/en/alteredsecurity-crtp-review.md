@@ -17,14 +17,7 @@ What a month of May I had 😵🥴. A month ago I started Pentester Academy's "[
 
 ![AlteredSecurity CRTP Certificate](https://cdn.deephacking.tech/i/posts/alteredsecurity-crtp-review/alteredsecurity-crtp-review-1.avif)
 
-So I am going to talk a bit about how everything went, the classes, the lab, my opinion, experience, comparisons, and more:
-
-- [Context](#context)
-- [Bootcamp](#bootcamp)
-- [Exam (CRTP)](#exam-crtp)
-- [Is it worth it?](#is-it-worth-it)
-- [Notes](#notes)
-- [Tips](#tips)
+So I am going to talk a bit about how everything went, the classes, the lab, my opinion, experience, comparisons, and more.
 
 ## Context
 

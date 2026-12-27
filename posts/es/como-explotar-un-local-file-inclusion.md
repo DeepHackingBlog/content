@@ -15,19 +15,6 @@ lang: "es"
 
 Un Local File Inclusion (LFI) es una vulnerabilidad web que permite la lectura de archivos locales. Esta vulnerabilidad ocurre cuando un servidor web usa la ruta del archivo como input. Además, puede derivar en una ejecución remota de comandos si se cumplen ciertos requisitos.
 
-- [LFI Básico](#lfi-básico)
-- [Directory Path Traversal](#directory-path-traversal)
-- [Null Byte](#null-byte)
-- [Path Truncation](#path-truncation)
-- [LFI a RCE](#lfi-a-rce)
-    - [Log Poisoning](#log-poisoning)
-    - [Mail PHP Execution](#mail-php-execution)
-    - [/proc/self/environ](#procselfenviron)
-    - [/proc/self/fd ó /dev/fd](#procselffd-ó-devfd)
-    - [PHP Sessions](#php-sessions)
-- [Conclusión LFI a RCE](#conclusión-lfi-a-rce)
-- [Referencias](#referencias)
-
 ## LFI Básico
 
 Como se ha dicho al principio, el LFI ocurre cuando mediante un campo de entrada se está llamando a la ruta de un archivo local. Típicamente, esta situación la veremos en variables de PHP, pero no hay que limitar la vulnerabilidad a esto porque sería erróneo.

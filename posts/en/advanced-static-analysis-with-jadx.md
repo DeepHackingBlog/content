@@ -27,14 +27,6 @@ The reason for choosing this application is that it has just the right amount of
 
 With that said, let's get to it.
 
-- [The Logic of Analysis: Where to Start with an APK](#the-logic-of-analysis-where-to-start-with-an-apk)
-- [Xrefs: Following the Trail Instead of Reading Code](#xrefs-following-the-trail-instead-of-reading-code)
-- [Deobfuscation and Renaming: Building Your Own Map](#deobfuscation-and-renaming-building-your-own-map)
-- [When Jadx Falls Short: Reading Smali](#when-jadx-falls-short-reading-smali)
-- [Exporting the Project: When It Makes Sense and When It Does Not](#exporting-the-project-when-it-makes-sense-and-when-it-does-not)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## The Logic of Analysis: Where to Start with an APK
 
 Before touching a single class, it is worth being clear about a concept that many beginners overlook: **static analysis is not about reading code from top to bottom**. A medium-sized application can have hundreds or thousands of classes, and if you start reading them one by one you will go crazy and still not find anything. Static analysis is about **following the data**: identifying where the information we control comes in and chasing it until we see where it ends up and what is done with it along the way.

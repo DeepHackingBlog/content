@@ -14,25 +14,6 @@ lang: "es"
 
 Buenas a todos, hoy veremos cómo parchear estructuras del kernel en tiempo de ejecución para que Sysmon atribuya toda tu actividad a otro proceso. Antes de entrar en la técnica, vamos a cubrir los conceptos base que necesitas entender si no has trabajado antes con el kernel de Windows.
 
-- [Conceptos previos](#conceptos-previos)
-  - [¿Qué es un primitivo de lectura/escritura en kernel?](#qué-es-un-primitivo-de-lecturaescritura-en-kernel)
-  - [¿Qué es BYOVD?](#qué-es-byovd)
-  - [¿Cómo encuentro un driver vulnerable? LOLDrivers](#cómo-encuentro-un-driver-vulnerable-loldrivers)
-- [La técnica: PID Mutation](#la-técnica-pid-mutation)
-  - [Cómo Windows trackea la identidad de un proceso](#cómo-windows-trackea-la-identidad-de-un-proceso)
-  - [El ataque](#el-ataque)
-- [Implementación](#implementación)
-  - [Paso 1: Resolver offsets dinámicamente](#paso-1-resolver-offsets-dinámicamente)
-  - [Paso 2: Encontrar tu EPROCESS](#paso-2-encontrar-tu-eprocess)
-  - [Paso 3: Parchear EPROCESS.UniqueProcessId](#paso-3-parchear-eprocessuniqueprocessid)
-  - [Paso 4: Parchear todos los ETHREAD.Cid.UniqueProcess](#paso-4-parchear-todos-los-ethreadciduniqueprocess)
-  - [Paso 5: Restaurar el PID antes de salir](#paso-5-restaurar-el-pid-antes-de-salir)
-- [Proof of Concept, Sysmon](#proof-of-concept-sysmon)
-- [Por qué funciona](#por-qué-funciona)
-- [IoCs restantes](#iocs-restantes)
-- [Limitaciones](#limitaciones)
-- [Conclusión](#conclusión)
-
 ---
 
 ## Conceptos previos

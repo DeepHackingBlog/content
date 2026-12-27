@@ -15,19 +15,6 @@ lang: "en"
 
 One of the most typical forms of privilege escalation consists of misconfiguring file or directory permissions. For this reason, in this post we'll explore how to enumerate resources with permissions that interest us, and exploit the most common ones.
 
-Table of Contents:
-
-- [Manual Enumeration](#manual-enumeration)
-- [Read Permissions](#read-permissions)
-    - [/etc/shadow](#etcshadow)
-    - [Other resources](#other-resources)
-- [Write Permissions](#write-permissions)
-    - [/etc/shadow](#etcshadow-1)
-    - [/etc/passwd](#etcpasswd)
-    - [/etc/sudoers](#etcsudoers)
-    - [Other resources](#other-resources-1)
-- [References](#references)
-
 ## Manual Enumeration
 
 Each machine's filesystem is different, not counting the base structures of the operating system itself. For this reason, although we'll verify some typical files that we'll see later, it's important to know how to perform a global enumeration of files that have specific permissions. To do this, we can use various commands:

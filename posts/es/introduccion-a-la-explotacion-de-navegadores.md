@@ -23,15 +23,6 @@ Pues principalmente porque es el navegador más utilizado del mundo (entorno al 
 
 En este artículo se va a introducir esta tecnología con el objetivo de brindar una base de conocimiento para que puedan investigar posteriormente por su cuenta. Para no realizar un artículo excesivamente largo, se van a referenciar diversos enlaces; se recomienda encarecidamente su lectura.
 
-- [JavaScript para dummies](#javascript-para-dummies)
-- [Funcionamiento del motor de JavaScript](#funcionamiento-del-motor-de-javascript)
-    - [Problemas de compatibilidad](#problemas-de-compatibilidad)
-- [Seguridad en Chrome](#seguridad-en-chrome)
-    - [Arquitectura multiproceso y Sandboxing](#arquitectura-multiproceso-y-sandboxing)
-- [Vulnerabilidades comunes](#vulnerabilidades-comunes)
-- [Conclusión](#conclusión)
-- [Otras referencias interesantes](#otras-referencias-interesantes)
-
 ## JavaScript para dummies
 
 Empecemos por lo básico, JavaScript es un lenguaje de tipado dinámico, lo que implica que los tipos de datos se determinan en tiempo de ejecución, a diferencia de lenguajes como C++ donde los tipos se definen en tiempo de compilación. Esto permite que cualquier objeto en JavaScript pueda modificar sus propiedades de manera flexible durante la ejecución del programa. Este concepto lo explica muy bien [Jhalon](https://jhalon.github.io/) en su blog. Además, es uno de los recursos donde he aprendido más sobre este tema.

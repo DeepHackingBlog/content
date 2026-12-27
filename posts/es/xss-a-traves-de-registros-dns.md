@@ -15,14 +15,6 @@ lang: "es"
 
 En este post vamos a estar explicando como se puede ejecutar un XSS alojando el payload en diferentes registros DNS.
 
-- [Configuración Inicial](#configuración-inicial)
-- [Registro MX](#registro-mx)
-- [Registro NS](#registro-ns)
-- [Registro CNAME](#registro-cname)
-- [Registro TXT](#registro-txt)
-- [Referencias](#referencias)
-- [Researchers](#researchers)
-
 ## Configuración Inicial
 
 Lo primero de todo es obtener un dominio. En este caso se va a utilizar [GoDaddy](https://www.godaddy.com/es-es) como proveedor. El siguiente paso es obtener un VPS. En este VPS es donde se podrá "linkar" (conectar) el dominio con la IP del VPS. De esa forma, todo lo que se configure en el VPS será accesible desde el dominio:

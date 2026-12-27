@@ -19,9 +19,6 @@ El otro día, mientras me programaba un par de cosas, mi hermana fue a ver unos 
 
 Cuando me la enseñó dije, oye, pues estaría guay sacar la ubicación exacta. Y de esto trata básicamente este artículo : )
 
-- [Referencias](#referencias)
-- [Edit 02/01/2024 - GeoSpy AI](#edit-02012024---geospy-ai)
-
 Lo primero que hice fue hacerle una foto con el móvil (sí, lo ideal sería escanearla, pero tampoco soy tan rico como para tener una impresora):
 
 ![Fotografía de la postal antigua con el móvil](https://cdn.deephacking.tech/i/posts/de-postal-antigua-a-ubicacion-exacta/de-postal-antigua-a-ubicacion-exacta-2.avif)

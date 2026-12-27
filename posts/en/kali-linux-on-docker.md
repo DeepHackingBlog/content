@@ -16,13 +16,6 @@ lang: "en"
 
 Everyone knows VMWare or VirtualBox, they are the most common options for setting up virtual machines, and more specifically, setting up Kali. However, although both options are good, they are not the only ones. In this post, we're going to see how to install and manage Kali on Docker and some reasons why I've recently chosen this option instead of using a virtual machine.
 
-- [Downloading and Installing Kali and Docker Desktop](#downloading-and-installing-kali-and-docker-desktop)
-- [WSL2 vs Docker based on WSL2](#wsl2-vs-docker-based-on-wsl2)
-- [Tunneling all container traffic through Burp Suite](#tunneling-all-container-traffic-through-burp-suite)
-- [Commands to manage the container](#commands-to-manage-the-container)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Downloading and Installing Kali and Docker Desktop
 
 The first thing we need to do is download and install [Docker Desktop](https://www.docker.com/products/docker-desktop/) on our computer:

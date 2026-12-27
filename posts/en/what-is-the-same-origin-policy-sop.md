@@ -17,27 +17,6 @@ The Same Origin Policy is a web application security policy (pardon the redundan
 
 I know that stated like this, it may not be fully understood. But we're going to look at different points little by little in order to have a complete vision and thus be able to understand what it is and how this policy affects us.
 
-Table of Contents:
-
-- [What is the Origin?](#what-is-the-origin)
-- [What does SOP allow and what does it block?](#what-does-sop-allow-and-what-does-it-block)
-- [SOP Exceptions](#sop-exceptions)
-    - [window.location](#windowlocation)
-    - [document.domain](#documentdomain)
-    - [Cross Window Messaging](#cross-window-messaging)
-- [Testing Lab](#testing-lab)
-    - [Example 1 - Same Origin](#example-1---same-origin)
-    - [Example 2 - Different Origin](#example-2---different-origin)
-- [What if... SOP didn't exist?](#what-if-sop-didnt-exist)
-- [Let's see if it's clear](#lets-see-if-its-clear)
-    - [Exercise 1](#exercise-1)
-    - [Exercise 2](#exercise-2)
-    - [Exercise 3](#exercise-3)
-    - [Exercise 4](#exercise-4)
-    - [Solutions UwU](#solutions-uwu)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 Mini recommendation: To better understand this post, it's best to have a basic understanding of the DOM and JavaScript. If not, well, simply if you see that you don't understand something, google it to see what it's for or join the [Discord server](https://discord.gg/ZpYQn55DJV) and ask ^^.
 
 ## What is the Origin?

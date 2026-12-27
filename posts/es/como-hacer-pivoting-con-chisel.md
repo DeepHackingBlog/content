@@ -16,13 +16,6 @@ lang: "es"
 
 Chisel es una herramienta super útil para usar tanto en máquinas Windows como Linux. Nos permite de forma muy cómoda prácticamente obtener las mismas funciones que SSH (en el aspecto de Port Forwarding).
 
-Índice
-
-- [Introducción](#introducción)
-- [Local Port Forwarding](#local-port-forwarding)
-- [Remote Port Forwarding](#remote-port-forwarding)
-- [Dynamic Port Forwarding](#dynamic-port-forwarding)
-
 ## Introducción
 
 Se puede descargar desde su [repositorio oficial de Chisel en GitHub](https://github.com/jpillora/chisel). Ahí podemos encontrar los diferentes paquetes para los distintos sistemas, tanto Windows como Linux:

@@ -18,16 +18,7 @@ Bueno, por fin ha llegado la hora de que hablemos en este blog sobre, sin lugar 
 
 El _**O ES CI PI**_ ó **_O ESE C PE_**.
 
-Sé que hay mil reviews de esta certificación que podéis encontrar, pero no en todas la compararán con otras certificaciones, y es donde creo que estará lo más especial de este artículo. Pero antes de llegar a eso, vamos a ver algunas cositas:
-
-- [Contexto](#contexto)
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-- [¿Qué necesito saber?](#qué-necesito-saber)
-- [Comparación a otras certificaciones](#comparación-a-otras-certificaciones)
-- [¿Vale la pena?](#vale-la-pena)
-- [¿Cómo prepararse?](#cómo-prepararse)
-- [Guías Oficiales](#guías-oficiales)
-- [Conclusión](#conclusión)
+Sé que hay mil reviews de esta certificación que podéis encontrar, pero no en todas la compararán con otras certificaciones, y es donde creo que estará lo más especial de este artículo. Pero antes de llegar a eso, vamos a ver algunas cositas.
 
 ## Contexto
 

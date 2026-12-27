@@ -21,14 +21,6 @@ Pero antes, mirad y apreciad qué bonito es este trozo de papel digital (AKA fot
 
 ---
 
-- [Contexto](#contexto)
-- [eCPPTv2 vs eCPPTv3](#ecpptv2-vs-ecpptv3)
-- [El curso de INE](#el-curso-de-ine)
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-- [Consejos](#consejos)
-- [¿Vale la pena?](#vale-la-pena)
-- [Cheatsheet para aprobar 100% seguro no fake v2](#cheatsheet-para-aprobar-100-seguro-no-fake-v2)
-
 ## Contexto
 
 Antes de nada, daré un poco de contexto acerca de mí y de cómo llegaba de preparado a este examen, por si a alguien le sirve de referencia.

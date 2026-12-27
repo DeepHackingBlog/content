@@ -18,13 +18,6 @@ Secure Shell (SSH) es un protocolo de red que permite la comunicación segura en
 
 Después de esta definición que está sacada de Wikipedia (aka. ChatGPT en 2024) vamos a comenzar con el artículo de hoy. Vamos a ver una funcionalidad existente en SSH llamada SSH Agent y como un atacante puede aprovecharse de ella para realizar movimientos laterales en una red.
 
-- [¿Qué es ssh-agent?](#qué-es-ssh-agent)
-- [Configuración de ssh-agent](#configuración-de-ssh-agent)
-    - [Verificación de claves cargadas en ssh-agent](#verificación-de-claves-cargadas-en-ssh-agent)
-- [SSH Agent Hijacking](#ssh-agent-hijacking)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## ¿Qué es ssh-agent?
 
 ssh-agent es un programa incluido en OpenSSH que permite gestionar claves privadas de manera segura, manteniendo una copia descifrada de estas en la memoria. Funciona como un proceso en segundo plano (demonio) que se ejecuta en nuestro equipo local, donde carga la clave privada descifrada tras ingresar la passphrase (en caso de que tenga). Esto permite que los clientes SSH no tengan necesidad de volver a introducir la contraseña de la clave privada cada vez que quieran autenticar.

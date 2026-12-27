@@ -26,21 +26,6 @@ Un ataque de este tipo puede derivar en cosas como:
 
 Y si, todo a partir de la inyección de código SQL.
 
-Índice:
-
-- [Fundamentos](#fundamentos)
-- [SQL en Aplicaciones Web](#sql-en-aplicaciones-web)
-- [Concepto de SQL Injection](#concepto-de-sql-injection)
-- [In-band SQL Injection](#in-band-sql-injection)
-    - [Union-based](#union-based)
-    - [Error-based](#error-based)
-- [Blind SQL Injection](#blind-sql-injection)
-    - [Boolean-based](#boolean-based)
-    - [Time-based](#time-based)
-- [Out-of-Band](#out-of-band)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## Fundamentos
 
 Antes de ver las diferentes técnicas de inyección SQL, debemos entender lo más básico, el propio SQL.

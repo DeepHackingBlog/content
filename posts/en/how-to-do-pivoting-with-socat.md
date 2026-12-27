@@ -16,9 +16,6 @@ lang: "en"
 
 Socat is a tool that allows us to create bidirectional communications. It's known as netcat on steroids, as it's such a complete tool that it's almost impossible to see it all, so we're going to focus on the most useful points for pivoting.
 
-- [Introduction](#introduction)
-- [Redirections](#redirections)
-
 ## Introduction
 
 Socat is a tool for Linux systems, although it also has certain binaries for Windows, but they are not very common. Either way, to download both binaries, the links are as follows:

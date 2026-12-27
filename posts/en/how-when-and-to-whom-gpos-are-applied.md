@@ -28,22 +28,6 @@ Today we're going to dive a bit deeper and answer some important questions, such
 
 Let's get into it, grab a coffee for what's coming.
 
-- [Group Policy Application Flow](#group-policy-application-flow)
-  - [Group Policy Inheritance](#group-policy-inheritance)
-    - [Multiple GPOs in the Same Container](#multiple-gpos-in-the-same-container)
-    - [Blocking or Enforcing Inheritance](#blocking-or-enforcing-inheritance)
-  - [Group Policy Filtering](#group-policy-filtering)
-    - [Security Filtering](#security-filtering)
-    - [WMI Filtering](#wmi-filtering)
-    - [GPO Application Order](#gpo-application-order)
-  - [Group Policy Preferences (GPP)](#group-policy-preferences-gpp)
-  - [When and How GPOs Are Processed](#when-and-how-gpos-are-processed)
-    - [Foreground - Initial Processing](#foreground---initial-processing)
-    - [Background - Periodic Refresh](#background---periodic-refresh)
-    - [Execution Context (Client-Side)](#execution-context-client-side)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Group Policy Application Flow
 
 Let's start by discussing the flow that occurs when a GPO is applied. When you configure a GPO, it's as simple as setting the configuration you want, specifying who you want to apply it to, and forgetting about it; the rest of the process happens automatically. When a computer or user affected by the GPO we just created connects to the network, it will automatically receive this new configuration and apply it.

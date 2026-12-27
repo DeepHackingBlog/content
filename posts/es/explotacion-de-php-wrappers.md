@@ -19,15 +19,6 @@ Esta característica de PHP es muy útil en ataques como el LFI y el XXE, gracia
 
 El concepto de wrapper quedará más claro cuando lo veamos ahora.
 
-Índice:
-
-- [php://filter](#phpfilter)
-- [zip://](#zip)
-- [data://](#data)
-- [php://input](#phpinput)
-- [expect://](#expect)
-- [Referencias](#referencias)
-
 ## php://filter
 
 El Wrapper filter nos permite encodear el archivo que le especifiquemos, esto es muy útil, ya que nos permite poder leer archivos PHP que en otro caso, el navegador simplemente interpretaría directamente.

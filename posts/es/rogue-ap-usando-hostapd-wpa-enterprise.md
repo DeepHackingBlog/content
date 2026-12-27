@@ -43,10 +43,6 @@ Aunque por experiencias de conocidos esta también funciona bien:
 
 Ahora sí, empecemos con el post : )
 
-- [¿Cómo surgió WPA?](#cómo-surgió-wpa)
-- [¿Qué es WPA y WPA-Enterprise?](#qué-es-wpa-y-wpa-enterprise)
-- [¿Cómo vulnerar una red WPA-Enterprise?](#cómo-vulnerar-una-red-wpa-enterprise)
-
 ## ¿Cómo surgió WPA?
 
 WPA nació de la necesidad de aumentar la seguridad del cifrado de contraseñas visto en el protocolo WEP, ya que el método que utiliza WEP es muy inseguro (se puede obtener la contraseña sin el uso de un diccionario). En el caso de WPA el ataque se complica, porque la contraseña se obtiene en formato de hash, por lo que es necesario crackearla.

@@ -18,15 +18,6 @@ La semana pasada estuve peleándome con la certificación de web más dura de eL
 
 Por lo que vamos a ir viendo un poco que temas trata, y sobre todo que me ha parecido...
 
-- [Contexto](#contexto)
-- [¿Qué tan difícil es?](#qué-tan-difícil-es)
-- [¿Qué necesito saber?](#qué-necesito-saber)
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-- [Mi opinión](#mi-opinión)
-- [¿Vale la pena?](#vale-la-pena)
-- [Tips](#tips)
-- [Conclusión](#conclusión)
-
 ## Contexto
 
 El eWPTXv2 o eLearnSecurity Web application Penetration Tester eXtreme es la continuación del eWPT de eLearnSecurity. Es una certificación de hacking web 100% práctica que, según eLearnSecurity, abarca los siguientes temas:

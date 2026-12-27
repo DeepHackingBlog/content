@@ -17,14 +17,6 @@ Hey there! How's everything going? I'm **eldeim**, that's my hacker name, but my
 
 ![eMAPT certification cover](https://cdn.deephacking.tech/i/posts/ine-emapt-review/ine-emapt-review-1.avif)
 
-- [Context](#context)
-- [How was my preparation?](#how-was-my-preparation)
-- [Tips](#tips)
-- [Reinforcing knowledge](#reinforcing-knowledge)
-- [What is the exam like?](#what-is-the-exam-like)
-- [Is it worth it?](#is-it-worth-it)
-- [Conclusion](#conclusion)
-
 ## Context
 
 I know this certification is not very popular in the pentesting sector, as people don't usually work much with mobile hacking/APK CTFs since it's quite a niche topic. But then, why did I decide to take it? And why am I bringing you this review?

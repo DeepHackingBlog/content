@@ -17,25 +17,6 @@ En el ámbito de la ciberseguridad, las soluciones de protección como los EDR *
 
 En este post, exploraremos cómo es posible aprovechar una vulnerabilidad en un driver de Windows para detener procesos privilegiados, incluyendo aquellos asociados a soluciones de seguridad como EDR y AV. Para ello, analizaremos y explotaremos una vulnerabilidad en un driver conocido llamado **TrueSight.sys**, que es un driver de un anti-malware denominado Rogue. A través de este análisis, demostraremos cómo es posible abusar de la función **ZwTerminateProcess** para finalizar procesos protegidos, comprometiendo así la integridad de las soluciones de seguridad implementadas en el sistema.
 
-A lo largo de este artículo, aprenderás:
-
-- [¿Qué es un EDR y cómo se diferencia de un AV?](#qué-es-un-edr-y-cómo-se-diferencia-de-un-av)
-    - [Análisis de comportamiento](#análisis-de-comportamiento)
-    - [Sandboxes Internas](#sandboxes-internas)
-    - [Características de Machine Learning](#características-de-machine-learning)
-    - [Telemetría Constante](#telemetría-constante)
-- [Técnicas comunes de manipulación de EDR](#técnicas-comunes-de-manipulación-de-edr)
-    - [Bloqueo de envío de telemetría](#bloqueo-de-envío-de-telemetría)
-    - [Inyección de código en procesos confiables](#inyección-de-código-en-procesos-confiables)
-    - [Abuso de Drivers Vulnerables para Detener Procesos Privilegiados](#abuso-de-drivers-vulnerables-para-detener-procesos-privilegiados)
-- [¿Qué es un Driver?](#qué-es-un-driver)
-    - [¿Qué es Ring 0, Ring 1, Ring 2 y Ring 3?](#qué-es-ring-0-ring-1-ring-2-y-ring-3)
-- [Analizando y Abusando de un Driver Vulnerable](#analizando-y-abusando-de-un-driver-vulnerable)
-    - [Análisis estático de TrueSight.sys con IDA Pro](#análisis-estático-de-truesightsys-con-ida-pro)
-- [Creación de exploit en C++ y prueba de concepto](#creación-de-exploit-en-c-y-prueba-de-concepto)
-- [Conclusión](#conclusión)
-- [Despedida](#despedida)
-
 ## ¿Qué es un EDR y cómo se diferencia de un AV?
 
 EDR significa **Endpoint Detection and Response** (Detección y Respuesta en Endpoints). Se trata de una solución avanzada de seguridad que no solo detecta amenazas en tiempo real, sino que también es capaz de proporcionar capacidades para investigar y responder a incidentes de seguridad de manera efectiva.

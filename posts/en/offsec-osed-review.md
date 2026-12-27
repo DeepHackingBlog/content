@@ -17,13 +17,6 @@ Welcome everyone! In this post, I'll be talking about my experience with the OSE
 
 ![OSED Certificate from Offensive Security](https://cdn.deephacking.tech/i/posts/offsec-osed-review/offsec-osed-review-1.avif)
 
-- [What is the OSED?](#what-is-the-osed)
-- [Prerequisites](#prerequisites)
-- [How to approach the course](#how-to-approach-the-course)
-- [Exercises and Labs](#exercises-and-labs)
-- [Exam](#exam)
-- [Additional Resources](#additional-resources)
-
 ## What is the OSED?
 
 OSED stands for [Offensive Security Exploit Developer](https://www.offsec.com/courses/exp-301/), and it's a certification focused on exploit development in Windows systems. It's required along with [OSEP](https://blog.deephacking.tech/en/posts/offsec-osep-review/) and [OSWE](https://blog.deephacking.tech/en/posts/offsec-oswe-review/) for those who want to obtain the [OSCE³](https://www.offsec.com/certificates/osce3/).

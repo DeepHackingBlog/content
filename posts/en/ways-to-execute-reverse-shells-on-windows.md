@@ -13,13 +13,6 @@ featured: false
 lang: "en"
 ---
 
-- [Nc.exe](#ncexe)
-- [Msfvenom](#msfvenom)
-- [Powershell Reverse Shell One-Liner](#powershell-reverse-shell-one-liner)
-- [Nishang](#nishang)
-- [ConPtyShell](#conptyshell)
-- [Checking if Our Process is 32 or 64 Bit](#checking-if-our-process-is-32-or-64-bit)
-
 ## Nc.exe
 
 Just like we have netcat in Linux and its respective binaries for that system, there are respective binaries for Windows, both 32-bit (`nc.exe`) and 64-bit (`nc64.exe`), which can be downloaded from the [int0x33/nc.exe repository on GitHub](https://github.com/int0x33/nc.exe/).

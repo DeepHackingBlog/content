@@ -15,17 +15,7 @@ lang: "es"
 
 Otra de las formas típicas de escalar privilegios en Windows es a través de las contraseñas. Ya sea porque algún usuario las reutiliza o porque las encontramos en texto plano en algún archivo o documento.
 
-Windows es bastante susceptible de ser vulnerable a esto, ya que contiene muchas características las cuales almacenan información de forma no muy segura. Vamos a ver en que tipo de sitios y como nos podemos encontrar información sensible:
-
-Índice:
-
-- [Registro](#registro)
-- [WinPEAS](#winpeas)
-- [PowerSploit](#powersploit)
-- [Save Creds](#save-creds)
-- [Archivos de Configuración](#archivos-de-configuración)
-- [SAM y SYSTEM](#sam-y-system)
-- [Referencias](#referencias)
+Windows es bastante susceptible de ser vulnerable a esto, ya que contiene muchas características las cuales almacenan información de forma no muy segura. Vamos a ver en que tipo de sitios y como nos podemos encontrar información sensible.
 
 El entorno usado en el post se ha montado usando el script [Windows-PrivEsc-Setup](https://github.com/Tib3rius/Windows-PrivEsc-Setup) de Tib3rius.
 

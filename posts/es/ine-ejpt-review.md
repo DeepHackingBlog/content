@@ -26,20 +26,6 @@ Hace 2 semanas me presenté al eJPT y pude sacarlo con éxito, quería hablar so
 
 Voy a intentar resolver todas estas dudas para los que tengan pensado o se estén pensando en hacer la certificación ^^
 
-- [Contexto](#contexto)
-
-- [¿Vale la pena?](#vale-la-pena)
-
-- [¿Qué tan difícil es?](#qué-tan-difícil-es)
-
-- [¿Qué necesito saber?](#qué-necesito-saber)
-
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-
-- [Tips](#tips)
-
-- [Conclusión](#conclusión)
-
 ## Contexto
 
 Antes de nada, pongámonos en contexto. El **eJPT** ó **eLearnSecurity Junior Penetration Tester**, es una certificación de eLearnSecurity pensada para personas que quieran empezar una nueva carrera en el campo de la ciberseguridad, enfocado al Pentesting. Es una certificación 100% práctica que segun eLearnSecurity aborda los siguientes temas:

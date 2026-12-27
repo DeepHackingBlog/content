@@ -15,15 +15,6 @@ lang: "es"
 
 Todo el mundo conoce los clásicos permisos de Linux, read (r), write (w) y execute (x). Sin embargo, existen otros permisos especiales que son de los que vamos a estar hablando hoy. También vamos a estar viendo detalles importantes a conocer de los permisos en general y de como los posibles comportamientos del User ID o Group ID pueden afectarnos.
 
-Índice:
-
-- [Mini-fundamentos de Permisos en Linux](#mini-fundamentos-de-permisos-en-linux)
-- [Permiso SGID](#permiso-sgid)
-- [Permiso SUID](#permiso-suid)
-- [Sticky Bit](#sticky-bit)
-- [Comportamientos de UID y GID](#comportamientos-de-uid-y-gid)
-- [Referencias](#referencias)
-
 ## Mini-fundamentos de Permisos en Linux
 
 Aunque parezcan que los permisos son muy sencillos, sí que es cierto que tienen detallitos que hay que conocer para su completo entendimiento. Lo primero de todo es su estructura:

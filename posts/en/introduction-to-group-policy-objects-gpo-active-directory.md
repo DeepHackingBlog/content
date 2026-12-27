@@ -15,19 +15,6 @@ lang: "en"
 
 GPOs, that Active Directory feature we always mention when there's some configuration or policy we don't understand and we say: "it must be a GPO". In today's article, we're going to see what they are and how they work.
 
-- [What are Group Policies (GP)?](#what-are-group-policies-gp)
-- [Active Directory Policy VS Local Policy](#active-directory-policy-vs-local-policy)
-  - [Local Group Policy](#local-group-policy)
-  - [Active Directory Group Policy](#active-directory-group-policy)
-- [Group Policy Objects (GPO)](#group-policy-objects-gpo)
-  - [Components of a GPO](#components-of-a-gpo)
-    - [Group Policy Container (GPC)](#group-policy-container-gpc)
-    - [Group Policy Template (GPT)](#group-policy-template-gpt)
-    - [GPO, GPC and GPT](#gpo-gpc-and-gpt)
-  - [Attributes of a GPO](#attributes-of-a-gpo)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## What are Group Policies (GP)?
 
 Group Policies are a set of tools that allow administrators to centrally manage the configurations of **user accounts** and **computer accounts** in an Active Directory domain. Their greatest potential is achieved in Active Directory, but Windows computers also have local group policies that use the same processing engine.

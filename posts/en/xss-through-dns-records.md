@@ -15,14 +15,6 @@ lang: "en"
 
 In this post we will be explaining how to execute XSS by hosting the payload in different DNS records.
 
-- [Initial Setup](#initial-setup)
-- [MX Record](#mx-record)
-- [NS Record](#ns-record)
-- [CNAME Record](#cname-record)
-- [TXT Record](#txt-record)
-- [References](#references)
-- [Researchers](#researchers)
-
 ## Initial Setup
 
 First of all, you need to get a domain. In this case, we will use [GoDaddy](https://www.godaddy.com/es-es) as the provider. The next step is to get a VPS. In this VPS is where you will be able to "link" (connect) the domain with the VPS IP. This way, everything configured on the VPS will be accessible from the domain:

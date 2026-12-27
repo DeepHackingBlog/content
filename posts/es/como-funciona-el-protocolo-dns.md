@@ -15,11 +15,6 @@ lang: "es"
 
 Conocer como funciona el protocolo DNS es de vital importancia para entender cómo funciona internet. Pero no solo eso, sino que es realmente útil y necesario de cara a cuando se realiza un reconocimiento de los activos de una compañía. Por ello, en este post vamos a ver cómo funciona el protocolo con ejemplos prácticos de reconocimiento.
 
-- [Introducción](#introducción)
-- [Registros DNS más comunes](#registros-dns-más-comunes)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## Introducción
 
 El protocolo DNS (Domain Name System) de forma sencilla, traduce un dominio a una IP, como si de una agenda de contactos se tratase, por ejemplo, en tu móvil puedes guardar el contacto de "El Pizzero" y asociarle un número de teléfono para que cuando lo llames, no tengas que saber su número de teléfono. Pues el protocolo DNS hace lo mismo, es mucho más sencillo recordar un dominio como puede ser **deephacking.tech** que recordar su IP: 51.255.26.63.

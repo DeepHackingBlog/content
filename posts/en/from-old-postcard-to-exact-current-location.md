@@ -19,9 +19,6 @@ The other day, while I was programming a couple of things, my sister went to see
 
 When she showed it to me I said, hey, it would be cool to find the exact location. And that's basically what this article is about : )
 
-- [References](#references)
-- [Edit 01/02/2024 - GeoSpy AI](#edit-01022024---geospy-ai)
-
 The first thing I did was take a photo with my phone (yes, ideally I should scan it, but I'm not rich enough to have a printer):
 
 ![Photograph of the old postcard with the phone](https://cdn.deephacking.tech/i/posts/de-postal-antigua-a-ubicacion-exacta/de-postal-antigua-a-ubicacion-exacta-2.avif)

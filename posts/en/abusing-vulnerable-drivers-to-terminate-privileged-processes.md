@@ -17,25 +17,6 @@ In the field of cybersecurity, protection solutions such as EDR **(Endpoint Dete
 
 In this post, we will explore how it is possible to leverage a vulnerability in a Windows driver to terminate privileged processes, including those associated with security solutions such as EDR and AV. To do this, we will analyze and exploit a vulnerability in a well-known driver called **TrueSight.sys**, which is a driver from an anti-malware named Rogue. Through this analysis, we will demonstrate how it is possible to abuse the **ZwTerminateProcess** function to terminate protected processes, thus compromising the integrity of the security solutions implemented in the system.
 
-Throughout this article, you will learn:
-
-- [What is an EDR and how does it differ from an AV?](#what-is-an-edr-and-how-does-it-differ-from-an-av)
-    - [Behavior Analysis](#behavior-analysis)
-    - [Internal Sandboxes](#internal-sandboxes)
-    - [Machine Learning Features](#machine-learning-features)
-    - [Constant Telemetry](#constant-telemetry)
-- [Common EDR Manipulation Techniques](#common-edr-manipulation-techniques)
-    - [Blocking Telemetry Transmission](#blocking-telemetry-transmission)
-    - [Code Injection in Trusted Processes](#code-injection-in-trusted-processes)
-    - [Abusing Vulnerable Drivers to Terminate Privileged Processes](#abusing-vulnerable-drivers-to-terminate-privileged-processes)
-- [What is a Driver?](#what-is-a-driver)
-    - [What are Ring 0, Ring 1, Ring 2, and Ring 3?](#what-are-ring-0-ring-1-ring-2-and-ring-3)
-- [Analyzing and Abusing a Vulnerable Driver](#analyzing-and-abusing-a-vulnerable-driver)
-    - [Static Analysis of TrueSight.sys with IDA Pro](#static-analysis-of-truesightsys-with-ida-pro)
-- [Creating an Exploit in C++ and Proof of Concept](#creating-an-exploit-in-c-and-proof-of-concept)
-- [Conclusion](#conclusion)
-- [Farewell](#farewell)
-
 ## What is an EDR and how does it differ from an AV?
 
 EDR stands for **Endpoint Detection and Response**. It is an advanced security solution that not only detects threats in real-time but is also capable of providing capabilities to investigate and respond to security incidents effectively.

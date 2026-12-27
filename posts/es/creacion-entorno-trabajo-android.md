@@ -15,11 +15,6 @@ lang: "es"
 
 El objetivo de este post es aprender a crear un entorno de trabajo virtualizado con el que poder comenzar a realizar auditorías a aplicaciones Android. Comenzaremos seleccionando nuestro emulador de dispositivos para posteriormente mostrar las distintas opciones de creación de smartphones y finalizar con la descarga de alguna herramienta necesaria para nuestro trabajo.
 
-- [Android Studio como emulador del entorno](#android-studio-como-emulador-del-entorno)
-- [Instalación y primeros pasos con Android Studio](#instalación-y-primeros-pasos-con-android-studio)
-- [Instalación y ejecución de Android Debug Bridge (ADB)](#instalación-y-ejecución-de-android-debug-bridge-adb)
-- [Referencias](#referencias)
-
 ## Android Studio como emulador del entorno
 
 Existen muchos emuladores de Android gratuitos que podemos emplear para nuestro entorno de pruebas, pero bien es cierto que algunos de ellos destacan por encima de los demás. Después de trabajar con varios de ellos, personalmente Android Studio es el que más me gusta (básicamente, porque es el que menos problemas me ha dado a la hora de realizar auditorías). Reconozco que consume más recursos que otros emuladores y puede ser más lento, pero tiene muchas más utilidades y es más robusto. Podéis descargar Android Studio a través del siguiente enlace:

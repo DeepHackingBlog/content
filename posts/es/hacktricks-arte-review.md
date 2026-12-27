@@ -18,14 +18,6 @@ Todos los profesionales dentro de este mundillo conocemos [Hacktricks](https://b
 
 Si nunca has tenido la oportunidad de tocar un entorno cloud y quieres _probarte_ para ampliar conocimientos, tienes dos opciones: meter la tarjeta en AWS, Azure o GCP y preparar el entorno vulnerable para hacer pruebas… o compras una certificación. Sinceramente creo que la segunda opción es la mas óptima, pero hay que tener en cuenta el “_entry level_”, ya que alguna de ellas (como esta) requiere que cuentes con cierto abanico de conocimientos antes de plantarle cara.
 
-- [Contexto](#contexto)
-- [Curso y Laboratorio](#curso-y-laboratorio)
-- [Examen ARTE](#examen-arte)
-- [Tips para el examen](#tips-para-el-examen)
-- [Conclusiones](#conclusiones)
-- [Puntualizaciones / FAQ](#puntualizaciones--faq)
-- [¡Descuento!](#descuento)
-
 ## Contexto
 
 Bueno, el contexto es relativo y tampoco hace falta que sigáis el mismo ritmo. Descontando ciertos conceptos generales en seguridad ofensiva, si especificamos en la nube dispongo con alguna certificación previa que me facilitó comprender conceptos más complejos en ARTE. Alguno de ellos son el [CARTP](https://www.alteredsecurity.com/azureadlab), del que ya comentamos [en nuestra review de CARTP (Certified Azure Red Team Professional)](https://blog.deephacking.tech/es/posts/alteredsecurity-cartp-review/) o el [CHMRTS](https://cyberwarfare.live/product/hybrid-multi-cloud-red-team-specialist-chmrts/) que combina los tres entornos cloud mas cotizados del mercado.

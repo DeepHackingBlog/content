@@ -17,14 +17,6 @@ lang: "es"
 
 ![Portada certificación eMAPT](https://cdn.deephacking.tech/i/posts/ine-emapt-review/ine-emapt-review-1.avif)
 
-- [Contexto](#contexto)
-- [¿Cómo fue mi preparación?](#cómo-fue-mi-preparación)
-- [Consejos](#consejos)
-- [Reforzar el conocimiento](#reforzar-el-conocimiento)
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-- [¿Vale la pena?](#vale-la-pena)
-- [Conclusión](#conclusión)
-
 ## Contexto
 
 Sé que esta certificación no es tan popular en el sector del pentesting, ya que no se suele trabajar mucho con CTFs de hacking móvil/APK por ser un tema bastante de nicho. Pero entonces… ¿por qué decidí hacerla? ¿Y por qué os traigo esta review?

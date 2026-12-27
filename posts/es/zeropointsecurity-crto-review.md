@@ -17,12 +17,6 @@ Buenas tardes a todos. Como es de buen saber, mis posts son directos, concisos p
 
 El maravilloso día de hoy vamos a hablar de la Certified Red Team Operator (A.K.A CRTO). Sin duda alguna una de las certificaciones de Red Teaming más reconocidas en el sector.
 
-- [¿De qué trata?](#de-qué-trata)
-- [Parte Práctica](#parte-práctica)
-- [¿Merece la pena?](#merece-la-pena)
-- [Examen](#examen)
-- [Recomendaciones para la certificación](#recomendaciones-para-la-certificación)
-
 ## ¿De qué trata?
 
 Según el temario oficial, estos son los temas que se tratarán durante el curso:

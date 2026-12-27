@@ -17,10 +17,6 @@ Normalmente, estamos acostumbrados a escalar privilegios desde la consola de com
 
 Vamos a ver un ejemplo usando el entorno vulnerable que te prepara el script de "tib3rius" y que podéis encontrar en su [repositorio de Windows PrivEsc Setup](https://github.com/Tib3rius/Windows-PrivEsc-Setup).
 
-- [Ejemplo de Explotación](#ejemplo-de-explotación)
-- [Ejemplo real de esta explotación](#ejemplo-real-de-esta-explotación)
-- [Referencias](#referencias)
-
 ## Ejemplo de Explotación
 
 En este caso, en este entorno, el programa que al ejecutarlo, se ejecuta como el usuario administrador es el paint:

@@ -17,27 +17,6 @@ La tecnología RFID puede o no que os suene, pero lo que está claro es que est�
 
 En este artículo vamos a ver de manera práctica el funcionamiento de este tipo de tecnología desde un marco teórico.
 
-- [¿Qué es la tecnología RFID?](#qué-es-la-tecnología-rfid)
-- [Etiquetas RFID](#etiquetas-rfid)
-    - [Tipos de frecuencia](#tipos-de-frecuencia)
-    - [Etiquetas de baja frecuencia - 125 KHz a 134 KHz](#etiquetas-de-baja-frecuencia---125-khz-a-134-khz)
-        - [Protocolos populares de baja frecuencia](#protocolos-populares-de-baja-frecuencia)
-    - [Etiquetas de alta frecuencia - 13.56 MHz](#etiquetas-de-alta-frecuencia---1356-mhz)
-        - [Ejemplos de aplicaciones de etiquetas de alta frecuencia (NFC, MIFARE, y EMV)](#ejemplos-de-aplicaciones-de-etiquetas-de-alta-frecuencia-nfc-mifare-y-emv)
-            - [NFC (Near Field Communication)](#nfc-near-field-communication)
-            - [Mifare Ultralight](#mifare-ultralight)
-            - [Tarjetas bancarias EMV (PayPass, payWave, Apple Pay, Google Pay)](#tarjetas-bancarias-emv-paypass-paywave-apple-pay-google-pay)
-    - [Como identificar la frecuencia de las etiquetas](#como-identificar-la-frecuencia-de-las-etiquetas)
-    - [Factores que afectan al alcance de las etiquetas](#factores-que-afectan-al-alcance-de-las-etiquetas)
-        - [Frecuencia y Longitud de Onda](#frecuencia-y-longitud-de-onda)
-        - [Modo de Comunicación](#modo-de-comunicación)
-        - [Potencia del Lector y Sensibilidad de la Antena](#potencia-del-lector-y-sensibilidad-de-la-antena)
-- [Fase de enumeración](#fase-de-enumeración)
-    - [Enumeración de baja frecuencia](#enumeración-de-baja-frecuencia)
-    - [Enumeración de alta frecuencia](#enumeración-de-alta-frecuencia)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## ¿Qué es la tecnología RFID?
 
 La tecnología RFID (Identificación por Radiofrecuencia, por sus siglas en inglés) es un método de comunicación inalámbrica que permite la transferencia de datos entre un lector y una etiqueta o chip que contiene información. Esta tecnología utiliza ondas de radio para identificar y rastrear automáticamente objetos, personas o animales que llevan estas etiquetas.

@@ -31,13 +31,6 @@ You can find most of the topics scattered across blog posts and random tutorials
 
 ---
 
-- [Electronics (my experience)](#electronics-my-experience)
-- [Equipment: optional, but I'd recommend it](#equipment-optional-but-id-recommend-it)
-- [The fun part: extracting and inspecting firmware](#the-fun-part-extracting-and-inspecting-firmware)
-- [Exam format (important!)](#exam-format-important)
-- [Difficulty/prerequisites](#difficultyprerequisites)
-- [My overall take](#my-overall-take)
-
 ## Electronics (my experience)
 
 The electronics fundamentals are aimed at people with little or no electronics background. I’m an electrical engineer, so this part was mostly revision for me, but honestly, revisiting fundamentals once in a while doesn’t hurt.

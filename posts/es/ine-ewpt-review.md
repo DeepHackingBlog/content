@@ -19,15 +19,6 @@ Este finde pasado dije, me apetece entretenerme un rato, e hice el eWPT. Nah, en
 
 Por lo que voy a hacer una review sobre que me ha parecido.
 
-- [Contexto](#contexto)
-- [¿Vale la pena?](#vale-la-pena)
-- [¿Qué tan difícil es?](#qué-tan-difícil-es)
-- [¿Qué necesito saber?](#qué-necesito-saber)
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-- [¿Cómo es el Curso de Preparación?](#cómo-es-el-curso-de-preparación)
-- [Tips](#tips)
-- [Conclusión](#conclusión)
-
 ## Contexto
 
 El eWPT o eLearnSecurity Web Application Penetration Tester es una certificación 100% práctica, que pone a prueba tus habilidades de pentesting web. Según eLearnSecurity, abarca los siguientes temas:

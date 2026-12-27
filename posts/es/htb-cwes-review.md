@@ -19,13 +19,6 @@ Hoy os traigo una review bastante jugosa sobre cómo me preparé y aprobé la ce
 
 ![Portada certificación CWES](https://cdn.deephacking.tech/i/posts/htb-cwes-review/htb-cwes-review-1.avif)
 
-- [Contexto](#contexto)
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-- [Mi experiencia](#mi-experiencia)
-- [Tips](#tips)
-- [Comparación con otras certificaciones](#comparación-con-otras-certificaciones)
-- [Conclusión](#conclusión)
-
 ## Contexto
 
 La [CWES (Web Exploitation Specialist)](https://academy.hackthebox.com/preview/certifications/htb-certified-web-exploitation-specialist), anteriormente llamada CBBH (Bug Bounty Hunter) es una certificación práctica orientada a hacking/pentesting de aplicaciones web para profesionales. Últimamente muy reconocida en el sector por los 20 temas/módulos que abarca:

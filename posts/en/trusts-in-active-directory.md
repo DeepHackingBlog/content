@@ -19,15 +19,6 @@ These trust relationships are represented in Active Directory through **Trusted 
 
 That said, let's see how this feature works in Active Directory.
 
-- [Trust direction](#trust-direction)
-- [Trust transitivity](#trust-transitivity)
-- [Trust types](#trust-types)
-- [Trust key](#trust-key)
-- [trustAttributes attribute of Trust Domain Objects (TDO)](#trustattributes-attribute-of-trust-domain-objects-tdo)
-- [Trust enumeration](#trust-enumeration)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Trust direction
 
 When a trust is created between two domains, there is always the trusting side and the trusted side. For example, if I create a trust from the sevenkingdoms.local domain to the essos.local domain, sevenkingdoms.local would be the trusting side in this case, and essos.local the trusted side, because sevenkingdoms is the one trusting essos.

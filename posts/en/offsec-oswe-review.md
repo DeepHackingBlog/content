@@ -14,15 +14,6 @@ lang: "en"
 
 Hello everyone! In this post I’ll be talking about the OSWE, which is perhaps the certification I was most excited to obtain. I’ll share my personal experience, tips and advice on how to tackle it, and I’ll answer questions I asked myself at the time that I think can be useful for anyone planning to take the certification in the future.
 
-- [What is OSWE?](#what-is-oswe)
-- [Prerequisites](#prerequisites)
-- [Course opinion](#course-opinion)
-- [Labs](#labs)
-- [The exam](#the-exam)
-- [Exam tips](#exam-tips)
-- [Questions and answers](#questions-and-answers)
-- [Additional resources](#additional-resources)
-
 ## What is OSWE?
 
 OSWE stands for [Offensive Security Web Expert](https://www.offensive-security.com/courses/web-300/), and it is Offensive Security’s most advanced web pentesting certification. It is one of the three certifications required to aim for OSCE3, alongside OSEP and OSED.

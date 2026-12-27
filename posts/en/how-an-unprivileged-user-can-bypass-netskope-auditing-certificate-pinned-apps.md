@@ -19,13 +19,6 @@ The uncomfortable question is: what if it isn't true? What if there are entire p
 
 In this article, I'll walk through how to identify this type of vulnerable configuration during a `pentesting` engagement: where to look, what to find, how to document it for the report, and what to recommend to the client. The technique revolves around a specific component of the agent, `Certificate Pinned Apps`, and, above all, around what happens when that feature is deployed without the proper precautions.
 
-- [What Is Netskope?](#what-is-netskope)
-- [Steering Exceptions and Certificate Pinned Applications](#steering-exceptions-and-certificate-pinned-applications)
-- [Reconnaissance Phase: Extracting the Configuration](#reconnaissance-phase-extracting-the-configuration)
-- [Analysis Phase: Vulnerable Certificate Pinned Apps](#analysis-phase-vulnerable-certificate-pinned-apps)
-- [Exploitation Phase - Proof of Concept](#exploitation-phase---proof-of-concept)
-- [The Vendor's Response to This Finding](#the-vendors-response-to-this-finding)
-
 ---
 
 ## What Is Netskope?

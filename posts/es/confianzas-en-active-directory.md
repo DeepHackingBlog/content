@@ -19,15 +19,6 @@ Estas relaciones de confianza se representan en Active Directory mediante **Trus
 
 Dicho esto, vamos a ver cómo funciona esta característica en Active Directory.
 
-- [Dirección de la confianza (trust direction)](#dirección-de-la-confianza-trust-direction)
-- [Transitividad de la confianza (trust transitivity)](#transitividad-de-la-confianza-trust-transitivity)
-- [Tipos de confianzas (trust types)](#tipos-de-confianzas-trust-types)
-- [Clave de confianza (trust key)](#clave-de-confianza-trust-key)
-- [Atributo trustAttributes de los Trust Domain Object (TDO)](#atributo-trustattributes-de-los-trust-domain-object-tdo)
-- [Enumeración de confianzas](#enumeración-de-confianzas)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## Dirección de la confianza (trust direction)
 
 Cuando se crea una confianza entre dos dominios siempre existe la parte que confía (trusting side) y la parte que es de confianza (trusted side). Por ejemplo, si creo una confianza del dominio sevenkingdoms.local al dominio essos.local, sevenkingdoms.local sería en este caso el trusting side, y essos.local el trusted side, porque es sevenkingdoms quien está confiando en essos.

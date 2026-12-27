@@ -17,27 +17,6 @@ RFID technology may or may not sound familiar to you, but what's clear is that i
 
 In this article, we will explore how this type of technology works in a practical way from a theoretical framework.
 
-- [What is RFID Technology?](#what-is-rfid-technology)
-- [RFID Tags](#rfid-tags)
-    - [Frequency Types](#frequency-types)
-    - [Low Frequency Tags - 125 KHz to 134 KHz](#low-frequency-tags---125-khz-to-134-khz)
-        - [Popular Low Frequency Protocols](#popular-low-frequency-protocols)
-    - [High Frequency Tags - 13.56 MHz](#high-frequency-tags---1356-mhz)
-        - [Examples of High Frequency Tag Applications (NFC, MIFARE, and EMV)](#examples-of-high-frequency-tag-applications-nfc-mifare-and-emv)
-            - [NFC (Near Field Communication)](#nfc-near-field-communication)
-            - [Mifare Ultralight](#mifare-ultralight)
-            - [EMV Bank Cards (PayPass, payWave, Apple Pay, Google Pay)](#emv-bank-cards-paypass-paywave-apple-pay-google-pay)
-    - [How to Identify Tag Frequency](#how-to-identify-tag-frequency)
-    - [Factors Affecting Tag Range](#factors-affecting-tag-range)
-        - [Frequency and Wavelength](#frequency-and-wavelength)
-        - [Communication Mode](#communication-mode)
-        - [Reader Power and Antenna Sensitivity](#reader-power-and-antenna-sensitivity)
-- [Enumeration Phase](#enumeration-phase)
-    - [Low Frequency Enumeration](#low-frequency-enumeration)
-    - [High Frequency Enumeration](#high-frequency-enumeration)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## What is RFID Technology?
 
 RFID (Radio Frequency Identification) technology is a wireless communication method that allows data transfer between a reader and a tag or chip containing information. This technology uses radio waves to automatically identify and track objects, people, or animals carrying these tags.

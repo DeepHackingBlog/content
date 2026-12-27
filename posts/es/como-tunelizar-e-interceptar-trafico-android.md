@@ -15,12 +15,6 @@ lang: "es"
 
 El objetivo de este post es aprender a configurar nuestro entorno para poder interceptar el tráfico de red generado por el dispositivo Android y poder analizarlo y modificarlo. Para ello necesitaremos emplear un servidor proxy HTTP que sirva de intermediario entre el smartphone y un servidor web. En nuestro caso vamos a emplear uno de los software más conocidos en el sector del pentesting: _Burp Suite_.
 
-- [Burp Suite y Certificados en Android](#burp-suite-y-certificados-en-android)
-- [Instalación del certificado en el sistema](#instalación-del-certificado-en-el-sistema)
-- [Configuración del proxy Android - Burp Suite](#configuración-del-proxy-android---burp-suite)
-- [Posibles errores al configurar las particiones Android en modo escritura](#posibles-errores-al-configurar-las-particiones-android-en-modo-escritura)
-- [Referencias](#referencias)
-
 ## Burp Suite y Certificados en Android
 
 Creo que no necesita presentación, pero por si acaso, _Burp Suite_ es una herramienta empleada para las pruebas de seguridad de las aplicaciones web. Intercepta las peticiones HTTP realizadas por un servidor web o aplicación para poder analizarlas, modificarlas, aceptarlas, rechazarlas y tantas otras opciones.

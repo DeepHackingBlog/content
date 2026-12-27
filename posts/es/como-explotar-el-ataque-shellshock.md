@@ -15,13 +15,6 @@ lang: "es"
 
 Shellshock es una vulnerabilidad asociada al CVE-2014-6271 que salió el 24 de septiembre de 2014 y afecta a la shell de Linux "Bash" hasta la versión 4.3. Esta vulnerabilidad permite una ejecución arbitraria de comandos.
 
-Índice:
-
-- [Origen de Shellshock](#origen-de-shellshock)
-- [Shellshock Remoto](#shellshock-remoto)
-- [Ejemplo de Explotación Remota](#ejemplo-de-explotación-remota)
-- [Referencias](#referencias)
-
 ## Origen de Shellshock
 
 La vulnerabilidad se originaba porque antes, a la hora de asignar una variable de entorno, bash te daba la posibilidad de asignar una función. Lo que ocurría cuando asignabas una función en el valor de una variable de entorno es que bash no se detenía en la propia definición, sino que continuaba y ejecutaba los comandos que se pusieran después de la definición de la función.

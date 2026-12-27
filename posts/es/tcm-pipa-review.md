@@ -33,13 +33,6 @@ El curso completo está disponible en YouTube aquí:
 
 ---
 
-- [Electrónica (mi experiencia)](#electrónica-mi-experiencia)
-- [Equipamiento: opcional, pero lo recomiendo](#equipamiento-opcional-pero-lo-recomiendo)
-- [La parte divertida: extraer e inspeccionar el firmware](#la-parte-divertida-extraer-e-inspeccionar-el-firmware)
-- [Formato del examen (¡importante!)](#formato-del-examen-importante)
-- [Dificultad y requisitos previos](#dificultad-y-requisitos-previos)
-- [Mi valoración general](#mi-valoración-general)
-
 ## Electrónica (mi experiencia)
 
 La parte de fundamentos de electrónica está pensada para gente que parte de cero o casi de cero. En mi caso, al venir de una formación técnica, esta sección me sirvió más como repaso que como contenido nuevo, pero aun así no está de más volver a los conceptos básicos de vez en cuando.

@@ -17,15 +17,6 @@ In the first post about mobile audits, we explained the creation and configurati
 
 If you've taken a look at my latest post about [configuring physical devices using Magisk](https://blog.deephacking.tech/en/posts/physical-device-configuration-android-pentesting/), you'll have seen how comfortable and manageable it is to have our Android set up with that structure for work. Therefore, on this occasion, we're going to merge both parts to obtain an Android emulator for conducting pentesting tests with the convenience that Magisk provides us.
 
-- [About Android Studio](#about-android-studio)
-- [Creation and Configuration of the Emulated Device](#creation-and-configuration-of-the-emulated-device)
-- [Before Starting: Adding adb Tool to Path](#before-starting-adding-adb-tool-to-path)
-- [Tool for Installing Magisk: rootAVD](#tool-for-installing-magisk-rootavd)
-- [Installing Burp Suite Certificate Through Magisk](#installing-burp-suite-certificate-through-magisk)
-- [Frida Through Magisk](#frida-through-magisk)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## About Android Studio
 
 I imagine if you're here, it's because you already have Android Studio software installed and configured on your computer, but if not, [you can find the complete explanation here](https://blog.deephacking.tech/en/posts/creating-android-work-environment/). If you already have it installed, I'm going to recommend that you update it to the latest version as follows:

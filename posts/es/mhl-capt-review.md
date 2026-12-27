@@ -21,16 +21,6 @@ Daré mi opinión sincera sobre ambas y cosas a tener en cuenta al estudiar esta
 
 ![Portada certificación CAPT de Mobile Hacking Lab](https://cdn.deephacking.tech/i/posts/mhl-capt-review/mhl-capt-review-1.avif)
 
-- [Contexto](#contexto)
-- [¿Cómo fue mi preparación?](#cómo-fue-mi-preparación)
-- [TIPS](#tips)
-- [Reforzar el conocimiento](#reforzar-el-conocimiento)
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-- [Mi experiencia](#mi-experiencia)
-- [Comparación con otras certificaciones (CAPT vs eMAPT)](#comparación-con-otras-certificaciones-capt-vs-emapt)
-- [¿Vale la pena?](#vale-la-pena)
-- [Conclusión](#conclusión)
-
 ## Contexto
 
 La [**CAPT (Certified Android Penetration Tester)** de Mobile Hacking Lab](https://www.mobilehackinglab.com/courses/capt-certification) es una certificación práctica orientada al pentesting de aplicaciones Android.

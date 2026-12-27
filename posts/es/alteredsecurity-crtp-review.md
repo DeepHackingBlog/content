@@ -16,14 +16,7 @@ Vaya mesesito de mayo he tenido 😵🥴. Hace un mes empecé el bootcamp "[Atta
 
 ![Certificado AlteredSecurity CRTP](https://cdn.deephacking.tech/i/posts/alteredsecurity-crtp-review/alteredsecurity-crtp-review-1.avif)
 
-Por lo que, voy a hablar un poquito de como fue todo, clases, laboratorio, opinión, experiencia, comparaciones, y demás:
-
-- [Contexto](#contexto)
-- [Bootcamp](#bootcamp)
-- [Examen (CRTP)](#examen-crtp)
-- [¿Vale la pena?](#vale-la-pena)
-- [Puntualizaciones](#puntualizaciones)
-- [Tips](#tips)
+Por lo que, voy a hablar un poquito de como fue todo, clases, laboratorio, opinión, experiencia, comparaciones, y demás.
 
 ## Contexto
 

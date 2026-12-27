@@ -23,14 +23,6 @@ Two weeks ago I sat the eJPT and passed. I wanted to share what I thought of the
 
 I'll try to answer all these questions for those who are planning to take the certification or are still deciding.
 
-- [Context](#context)
-- [Is it worth it?](#is-it-worth-it)
-- [How hard is it?](#how-hard-is-it)
-- [What do I need to know?](#what-do-i-need-to-know)
-- [What's the exam like?](#whats-the-exam-like)
-- [Tips](#tips)
-- [Conclusion](#conclusion)
-
 ## Context
 
 Before anything else, some context. The **eJPT**, or **eLearnSecurity Junior Penetration Tester**, is an eLearnSecurity certification aimed at people who want to start a career in cybersecurity focused on penetration testing. It's a 100% hands-on certification that, according to eLearnSecurity, covers the following topics:

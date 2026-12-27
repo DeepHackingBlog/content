@@ -26,27 +26,6 @@ In any case, the true purpose of this article is to obtain sufficient foundation
 > - [How the Kerberos Protocol Works](/en/posts/how-the-kerberos-protocol-works/)
 > - [Unconstrained Delegation – Kerberos](/en/posts/unconstrained-delegation-kerberos/)
 
-- [Constrained Delegation](#constrained-delegation)
-- [Resource-Based Constrained Delegation (RBCD)](#resource-based-constrained-delegation-rbcd)
-- [Extensions - S4U2Proxy and S4U2Self](#extensions---s4u2proxy-and-s4u2self)
-- [S4U2Proxy](#s4u2proxy)
-- [S4U2Self](#s4u2self)
-- [Bypassing msDS-AllowedToDelegateTo?](#bypassing-msds-allowedtodelegateto)
-- [Enumeration](#enumeration)
-    - [Enumeration from Linux](#enumeration-from-linux)
-    - [Enumeration from Windows](#enumeration-from-windows)
-- [Important Details for Exploitation](#important-details-for-exploitation)
-    - [Impacket Versions](#impacket-versions)
-    - [Service Types](#service-types)
-    - [Kerberos Principal Name](#kerberos-principal-name)
-- [Exploitation Time :)](#exploitation-time-)
-    - [Constrained Delegation](#constrained-delegation-1)
-        - [Without Protocol Transition](#without-protocol-transition)
-        - [With Protocol Transition](#with-protocol-transition)
-    - [Resource-Based Constrained Delegation](#resource-based-constrained-delegation)
-- [Interesting Articles (but not better than this one, obviously)](#interesting-articles-but-not-better-than-this-one-obviously)
-- [References](#references)
-
 ## Constrained Delegation
 
 Constrained Delegation limits which services an account can be delegated to. It's configured through the msds-allowedtodelegateto property that can be found in the attributes of a service account object.

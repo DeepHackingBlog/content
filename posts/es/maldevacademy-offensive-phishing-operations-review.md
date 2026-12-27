@@ -23,13 +23,6 @@ Sin embargo, cuanto más avances en un sector y más busques sobre temas especia
 
 Offensive Phishing Operations es un curso diseñado para aquellas personas que quieren aprender sobre phishing avanzado. Está centrado en la creación de infraestructuras de phishing seguras, la evasión de mecanismos de detección modernos y en cómo perfeccionar las tácticas de operaciones ofensivas.
 
-- [¿Qué ofrece?](#qué-ofrece)
-- [Estructura y Metodología](#estructura-y-metodología)
-- [¿Para quién es este curso?](#para-quién-es-este-curso)
-- [Beneficios adicionales](#beneficios-adicionales)
-- [Entonces, ¿vale la pena?](#entonces-vale-la-pena)
-- [Descuento exclusivo 🔥](#descuento-exclusivo-)
-
 ## ¿Qué ofrece?
 
 El curso se estructura en módulos que abarcan desde los fundamentos hasta técnicas avanzadas, lo que permite que cada uno progrese a su propio ritmo. Entre los temas clave que se exploran, se destacan:

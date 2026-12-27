@@ -18,16 +18,7 @@ Well, it is finally time to talk on this blog about, without a doubt, the most w
 
 The O S C P.
 
-I know there are a thousand reviews of this certification out there, but not all of them compare it to other certifications, and that is where I think this post will be a bit different. Before we get there, let’s cover a few basics:
-
-- [Context](#context)
-- [What is the exam like?](#what-is-the-exam-like)
-- [What do I need to know?](#what-do-i-need-to-know)
-- [Comparison with other certifications](#comparison-with-other-certifications)
-- [Is it worth it?](#is-it-worth-it)
-- [How to prepare](#how-to-prepare)
-- [Official guides](#official-guides)
-- [Conclusion](#conclusion)
+I know there are a thousand reviews of this certification out there, but not all of them compare it to other certifications, and that is where I think this post will be a bit different. Before we get there, let’s cover a few basics.
 
 ## Context
 

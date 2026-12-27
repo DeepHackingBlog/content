@@ -20,13 +20,6 @@ When a service starts, Windows searches for the corresponding executable so that
 
 In the first case, the system knows exactly where the executable is, however, in the second case, if throughout the entire executable path there are folders in between that have names with spaces, Windows performs a process that we might be able to exploit.
 
-Index:
-
-- [Introduction](#introduction)
-- [Enumeration](#enumeration)
-- [Exploitation Example](#exploitation-example)
-- [References](#references)
-
 Note: before continuing, I recommend reading the post: [What is a Windows Service](https://blog.deephacking.tech/en/posts/what-is-a-windows-service/)
 
 ## Introduction

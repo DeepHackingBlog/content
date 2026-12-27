@@ -17,20 +17,6 @@ En este post voy a estar explicando cómo adentrarse en el mundo del bug bounty.
 
 Gracias a esta posibilidad, personas con cualquier tipo de experiencia en el sector pueden practicar hacking en la vida real en vez de en un laboratorio ya vulnerable.
 
-Índice:
-
-- [Diferencia entre un CTF y un Bug Bounty](#diferencia-entre-un-ctf-y-un-bug-bounty)
-- [¿Las Empresas pagan en Bug Bounty?](#las-empresas-pagan-en-bug-bounty)
-- [Mejores plataformas para practicar Bug Bounty](#mejores-plataformas-para-practicar-bug-bounty)
-- [¿Qué son los Programas Privados?](#qué-son-los-programas-privados)
-- [Limitaciones en los Programas de Bug Bounty](#limitaciones-en-los-programas-de-bug-bounty)
-- [Cómo se reporta una Vulnerabilidad](#como-se-reporta-una-vulnerabilidad)
-- [¿Cómo determino la Criticidad de una Vulnerabilidad?](#cómo-determino-la-criticidad-de-una-vulnerabilidad)
-- [¿Qué es un VPS? ¿Es importante para Bug Bounty?](#qué-es-un-vps-es-importante-para-bug-bounty)
-- [¿Dónde puedo conseguir un VPS?](#dónde-puedo-conseguir-un-vps)
-- [¿Dónde puedo practicar Hacking?](#dónde-puedo-practicar-hacking)
-- [Tips básicos para obtener mejores resultados](#tips-básicos-para-obtener-mejores-resultados)
-
 ## Diferencia entre un CTF y un Bug Bounty
 
 En bug bounty un hacker se enfrenta a sistemas los cuales técnicamente no deberían de ser vulnerables porque están en producción, por tanto, no sabes realmente si lo que estás auditando es vulnerable o no. Sin embargo, en un CTF sabes por adelantado que hay vulnerabilidades intencionadamente puestas para poder explotarlas.

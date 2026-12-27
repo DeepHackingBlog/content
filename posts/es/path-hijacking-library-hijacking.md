@@ -15,12 +15,6 @@ lang: "es"
 
 El Path Hijacking y el Library Hijacking son dos técnicas básicas de escalada de privilegios, las cuales si se juntan con por ejemplo, privilegio SUID o sudo, puede llegar a ser peligroso desde el punto de vista de la seguridad.
 
-Índice:
-
-- [¿Qué es el PATH?](#qué-es-el-path)
-- [Path Hijacking](#path-hijacking)
-- [Library Hijacking](#library-hijacking)
-
 ## ¿Qué es el PATH?
 
 Cuando ejecutamos un comando en una terminal o un cmd, como sabe la shell que esa palabra que hemos escrito corresponde a un comando con X función. ¿Qué decide que un comando sea detectado y otro no?:

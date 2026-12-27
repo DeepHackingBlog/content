@@ -18,15 +18,7 @@ I have been a bit absent these last few days because I was taking the eCPPTv2. Y
 
 Passed! So now I can share a review of this certification.
 
-Before anything else, I will follow a structure similar to my eJPT review:
-
-- [Context](#context)
-- [Is it worth it?](#is-it-worth-it)
-- [How hard is it?](#how-hard-is-it)
-- [What do I need to know?](#what-do-i-need-to-know)
-- [What's the exam like?](#whats-the-exam-like)
-- [Tips](#tips)
-- [Cheatsheet, 100% guaranteed, not fake](#cheatsheet-100-guaranteed-not-fake)
+Before anything else, I will follow a structure similar to my eJPT review.
 
 ## Context
 

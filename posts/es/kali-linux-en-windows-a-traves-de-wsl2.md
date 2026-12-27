@@ -15,16 +15,6 @@ lang: "es"
 
 Todo el mundo conoce VMWare o VirtualBox, además, en [otro artículo sobre Kali Linux en Docker](https://blog.deephacking.tech/es/posts/kali-linux-en-docker/) vimos también Docker. Sin embargo, estas no son las únicas alternativas para tener y ejecutar Linux. Hoy vamos a ver como se puede instalar Kali Linux con interfaz gráfica en Windows gracias a WSL (Windows Subsystem for Linux).
 
-- [Instalación de Kali Linux](#instalación-de-kali-linux)
-- [Seamless Mode](#seamless-mode)
-- [Enhanced Session Mode](#enhanced-session-mode)
-- [Windows Mode](#windows-mode)
-- [Acceso directo desde Windows Terminal](#acceso-directo-desde-windows-terminal)
-- [Acceder al sistema de archivos de Kali desde Windows](#acceder-al-sistema-de-archivos-de-kali-desde-windows)
-- [Acceder al sistema de archivos de Windows desde Kali](#acceder-al-sistema-de-archivos-de-windows-desde-kali)
-- [Redirección de puertos - De Windows a Kali](#redirección-de-puertos---de-windows-a-kali)
-- [Referencias](#referencias)
-
 ## Instalación de Kali Linux
 
 Primero de todo nos dirigimos a la Microsoft Store y buscamos el sistema operativo Linux que queramos instalar, en nuestro caso Kali. Una vez lo encontremos, lo instalamos:

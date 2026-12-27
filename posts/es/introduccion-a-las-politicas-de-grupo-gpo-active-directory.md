@@ -15,19 +15,6 @@ lang: "es"
 
 Las GPO, esa característica del Directorio Activo que siempre mencionamos cuando hay alguna configuración o política que no entendemos y decimos: "será una GPO". En el artículo de hoy vamos a ver qué son y cómo funcionan.
 
-- [¿Qué son las políticas de grupo (GP)?](#qué-son-las-políticas-de-grupo-gp)
-- [Política de directorio activo VS Política local](#política-de-directorio-activo-vs-política-local)
-  - [Política de grupo local](#política-de-grupo-local)
-  - [Política de grupo de directorio activo](#política-de-grupo-de-directorio-activo)
-- [Objetos de Política de Grupo (GPO)](#objetos-de-política-de-grupo-gpo)
-  - [Componentes de una GPO](#componentes-de-una-gpo)
-    - [Group Policy Container (GPC)](#group-policy-container-gpc)
-    - [Group Policy Template (GPT)](#group-policy-template-gpt)
-    - [GPO, GPC y GPT](#gpo-gpc-y-gpt)
-  - [Atributos de una GPO](#atributos-de-una-gpo)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## ¿Qué son las políticas de grupo (GP)?
 
 Las Políticas de Grupo (_Group Policy_) son un conjunto de herramientas que permiten a los administradores gestionar de manera centralizada las configuraciones de **cuentas de usuario** y **cuentas de ordenador** de un dominio de directorio activo. Su mayor potencial se alcanza en un directorio activo, pero los equipos Windows también disponen de políticas de grupo locales que usan el mismo motor de procesamiento.

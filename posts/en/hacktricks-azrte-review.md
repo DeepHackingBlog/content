@@ -21,15 +21,6 @@ This reason led me in 2024 to start my offensive Cloud training with HackTricks 
 
 After completing AzRTE, I now hold all cloud certifications available from HackTricks (AzRTE, GRTE, and ARTE), so I hope this review serves as a reference for all those who are thinking about taking their first steps in Azure or want to expand their knowledge for executing Cloud Red Team exercises.
 
-During this review, we will cover the following points:
-
-- [Context](#context)
-- [Course and Laboratory](#course-and-laboratory)
-- [AzRTE Exam](#azrte-exam)
-- [Conclusions](#conclusions)
-- [AzRTA - AzRTE Lite](#azrta---azrte-lite)
-- [Discount](#discount)
-
 ## Context
 
 The question we all usually ask ourselves before starting a certification is:

@@ -28,22 +28,6 @@ Hoy vamos a profundizar un poco más y resolver algunas dudas importantes, como 
 
 Vamos al lío, prepárate un colacaíto para lo que se viene.
 
-- [Flujo de aplicación de las políticas de grupo](#flujo-de-aplicación-de-las-políticas-de-grupo)
-  - [Herencia de las políticas de grupo](#herencia-de-las-políticas-de-grupo)
-    - [Múltiples GPO en el mismo contenedor](#múltiples-gpo-en-el-mismo-contenedor)
-    - [Romper o forzar la herencia](#romper-o-forzar-la-herencia)
-  - [Filtrado de las políticas de grupo](#filtrado-de-las-políticas-de-grupo)
-    - [Filtrado de seguridad (Security Filtering)](#filtrado-de-seguridad-security-filtering)
-    - [Filtrado WMI (WMI Filtering)](#filtrado-wmi-wmi-filtering)
-    - [Orden de aplicación de una GPO](#orden-de-aplicación-de-una-gpo)
-  - [Preferencias de directiva de grupo (GPP)](#preferencias-de-directiva-de-grupo-gpp)
-  - [Cuándo y cómo se procesan las GPO](#cuándo-y-cómo-se-procesan-las-gpo)
-    - [Foreground - Procesamiento inicial](#foreground---procesamiento-inicial)
-    - [Background - Refresco periódico](#background---refresco-periódico)
-    - [Contexto de ejecución (client-side)](#contexto-de-ejecución-client-side)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## Flujo de aplicación de las políticas de grupo
 
 Vamos a comenzar hablando del flujo que se sigue cuando una GPO se aplica. Cuando se configura una GPO, es tan simple como nosotros establecer la configuración que queremos, decir a quién queremos aplicarla y olvidarnos; el resto del proceso se hace automáticamente. Cuando un ordenador o un usuario que está afectado por la GPO que acabamos de crear se conecta a la red, automáticamente recibirá esta nueva configuración y la aplicará.

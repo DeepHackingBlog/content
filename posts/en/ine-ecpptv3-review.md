@@ -21,14 +21,6 @@ But first, look at and appreciate how beautiful this piece of digital paper is (
 
 ---
 
-- [Context](#context)
-- [eCPPTv2 vs eCPPTv3](#ecpptv2-vs-ecpptv3)
-- [The INE Course](#the-ine-course)
-- [What Is the Exam Like?](#what-is-the-exam-like)
-- [Tips](#tips)
-- [Is It Worth It?](#is-it-worth-it)
-- [Cheatsheet to Pass 100% Guaranteed Not Fake v2](#cheatsheet-to-pass-100-guaranteed-not-fake-v2)
-
 ## Context
 
 First of all, I'm going to give a bit of context about myself and how prepared I was when I went into this exam, in case it helps someone as a reference.

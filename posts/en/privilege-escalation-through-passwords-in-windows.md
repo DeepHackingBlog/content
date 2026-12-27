@@ -15,17 +15,7 @@ lang: "en"
 
 Another typical way to escalate privileges in Windows is through passwords. Either because a user reuses them or because we find them in plain text in some file or document.
 
-Windows is quite susceptible to being vulnerable to this, as it contains many features which store information in a not very secure way. Let's see what kind of places and how we can find sensitive information:
-
-Table of Contents:
-
-- [Registry](#registry)
-- [WinPEAS](#winpeas)
-- [PowerSploit](#powersploit)
-- [Save Creds](#save-creds)
-- [Configuration Files](#configuration-files)
-- [SAM and SYSTEM](#sam-and-system)
-- [References](#references)
+Windows is quite susceptible to being vulnerable to this, as it contains many features which store information in a not very secure way. Let's see what kind of places and how we can find sensitive information.
 
 The environment used in this post has been set up using the [Windows-PrivEsc-Setup](https://github.com/Tib3rius/Windows-PrivEsc-Setup) script by Tib3rius.
 

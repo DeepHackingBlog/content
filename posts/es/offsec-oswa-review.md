@@ -27,16 +27,6 @@ De antemano pido disculpas si existe algún error ortográfico o de redacción. 
 
 ---
 
-* [Contexto](#contexto)
-* [¿Por qué esta certificación y no otra?](#por-qué-esta-certificación-y-no-otra)
-* [Preparación (Curso y laboratorios)](#preparación-curso-y-laboratorios)
-* [Día del examen](#día-del-examen)
-* [Informe](#informe)
-* [Opinión personal](#opinión-personal)
-* [Consejos](#consejos)
-* [Referencias](#referencias)
-
-
 ## Contexto
 De manera general, la certificación «**OffSec Web Assessor**» es ofrecida por [OffSec](https://www.offsec.com) la cual se centra exclusivamente en los fundamentos de la seguridad de aplicaciones web y la explotación de vulnerabilidades tales como: XSS, CSRF, SQLi, SSRF, XXE, CORS, SSTI y algunas otras.
 

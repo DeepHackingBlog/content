@@ -15,11 +15,6 @@ lang: "es"
 
 En este artículo estaremos viendo el concepto de AMSI, su funcionamiento y como se puede evadir parcheando una de sus funciones.
 
-- [Introducción a AMSI](#introducción-a-amsi)
-- [Funciones de amsi.dll](#funciones-de-amsidll)
-- [Ofuscación](#ofuscación)
-- [Parcheando la función AmsiScanBuffer() de amsi.dll](#parcheando-la-función-amsiscanbuffer-de-amsidll)
-
 ## Introducción a AMSI
 
 Con el lanzamiento de Windows 10, Microsoft introdujo AMSI, una interfaz de programación de aplicaciones (API) que permite la detección de malware en una amplia variedad de lenguajes de programación, incluyendo PowerShell. AMSI actúa como un puente que conecta las aplicaciones con el software antivirus. Cada comando, macro o script que se ejecute en PowerShell, o en cualquier otro lenguaje de programación compatible con AMSI, es enviado al software antivirus a través de AMSI para su análisis.

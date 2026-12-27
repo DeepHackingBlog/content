@@ -25,19 +25,6 @@ Sí, yo tampoco me lo creía hasta que lo encontré.
 
 Esta es la historia de cómo encadené **políticas por defecto débiles en ImageMagick** con **vulnerabilidades en Ghostscript 10.06.0** para pasar de un inocente `magick input.svg output.png` a **escritura arbitraria de archivos**, que escala trivialmente a **Ejecución Remota de Código (RCE)**.
 
-- [TL;DR para los impacientes](#tldr-para-los-impacientes)
-- [El punto de partida: una peculiaridad en el parser SVG](#el-punto-de-partida-una-peculiaridad-en-el-parser-svg)
-- [Política débil 1: Inyección de Carriage Return en SVG → Inyección de comandos MVG](#política-débil-1-inyección-de-carriage-return-en-svg--inyección-de-comandos-mvg)
-- [Política débil 2: El msl: que falta en la blacklist de ImageMagick](#política-débil-2-el-msl-que-falta-en-la-blacklist-de-imagemagick)
-- [Vuln 1: El .tempfile de Ghostscript SAFER es demasiado generoso](#vuln-1-el-tempfile-de-ghostscript-safer-es-demasiado-generoso)
-- [Vuln 2: Nombres de archivo predecibles con renamefile](#vuln-2-nombres-de-archivo-predecibles-con-renamefile)
-- [Vuln 3: El SAFER moderno se olvida de cerrar con llave](#vuln-3-el-safer-moderno-se-olvida-de-cerrar-con-llave)
-- [Juntando todo: la cadena completa](#juntando-todo-la-cadena-completa)
-- [Prueba de Concepto y Laboratorio Docker](#prueba-de-concepto-y-laboratorio-docker)
-- [Impacto: ¿A quién le debería importar?](#impacto-a-quién-le-debería-importar)
-- [Mitigaciones](#mitigaciones)
-- [Reflexiones finales](#reflexiones-finales)
-
 ## TL;DR para los impacientes
 
 Un archivo SVG autocontenido encadena políticas por defecto débiles en ImageMagick (sanitización SVG insuficiente + _blacklist_ de protocolos incompleta) con vulnerabilidades de bypass de Ghostscript SAFER (`.tempfile` + `renamefile`) para conseguir **escritura arbitraria de archivos en disco**. Un solo comando desencadena todo: `magick input.svg output.png`. Sin interacción del usuario, sin _flags_ especiales, sin configuración rara. Solo los valores por defecto.

@@ -15,16 +15,6 @@ lang: "es"
 
 Antes de la explotación del Buffer Overflow tenemos que entender que ocurre cuando ejecutamos este tipo de ataque, para ello vamos a empezar desde lo más básico.
 
-Índice:
-
-- [Introducción](#introducción)
-- [Registros](#registros)
-- [Proceso en la memoria](#proceso-en-la-memoria)
-- [Stack](#stack)
-- [Funciones](#funciones)
-- [Endianness](#endianness)
-- [NOPS - No Operation Instruction](#nops---no-operation-instruction)
-
 ## Introducción
 
 La CPU (Unidad Central de Procesamiento), es la parte de nuestro ordenador que se encarga de ejecutar el "código máquina". El código máquina es una serie de instrucciones que la CPU procesa. Siendo estas instrucciones, cada una de ellas un comando básico que ejecuta una operación específica, como mover datos, cambiar el flujo de ejecución del programa, hacer operaciones aritméticas, operaciones lógicas, etc.

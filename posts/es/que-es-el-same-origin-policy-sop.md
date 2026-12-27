@@ -17,27 +17,6 @@ El Same Origin Policy es una política (valga la redundancia) de seguridad de ap
 
 Sé que así dicho, puede no llegar a entenderse. Pero vamos a ir viendo diferentes puntos poco a poco de cara a tener una visión completa y así poder entender que es y como nos afecta esta política.
 
-Índice:
-
-- [¿Qué es el Origen?](#qué-es-el-origen)
-- [¿Qué permite y qué bloquea el SOP?](#qué-permite-y-qué-bloquea-el-sop)
-- [Excepciones del SOP](#excepciones-del-sop)
-    - [window.location](#windowlocation)
-    - [document.domain](#documentdomain)
-    - [Cross Window Messaging](#cross-window-messaging)
-- [Laboratorio de Pruebas](#laboratorio-de-pruebas)
-    - [Ejemplo 1 - Mismo Origen](#ejemplo-1---mismo-origen)
-    - [Ejemplo 2 - Distinto Origen](#ejemplo-2---distinto-origen)
-- [¿Y sí... no existiera el SOP?](#y-sí-no-existiera-el-sop)
-- [Vamos a ver si ha quedado claro](#vamos-a-ver-si-ha-quedado-claro)
-    - [Ejercicio 1](#ejercicio-1)
-    - [Ejercicio 2](#ejercicio-2)
-    - [Ejercicio 3](#ejercicio-3)
-    - [Ejercicio 4](#ejercicio-4)
-    - [Soluciones UwU](#soluciones-uwu)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 Mini recomendación: Para entender mejor este post, lo suyo es tener una mini base del DOM y Javascript. Si no, pues simplemente si ves que no entiendes algo, googléalo para ver para qué sirve o únete al [servidor de Discord](https://discord.gg/ZpYQn55DJV) y pregunta ^^.
 
 ## ¿Qué es el Origen?

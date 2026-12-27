@@ -17,10 +17,6 @@ Normally, we are used to escalating privileges from the command console, and in 
 
 Let's see an example using the vulnerable environment prepared by the "tib3rius" script, which you can find in his [Windows PrivEsc Setup repository](https://github.com/Tib3rius/Windows-PrivEsc-Setup).
 
-- [Exploitation Example](#exploitation-example)
-- [Real-world Example of this Exploitation](#real-world-example-of-this-exploitation)
-- [References](#references)
-
 ## Exploitation Example
 
 In this case, in this environment, the program that when executed runs as the administrator user is Paint:

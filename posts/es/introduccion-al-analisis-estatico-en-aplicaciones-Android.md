@@ -15,14 +15,6 @@ lang: "es"
 
 ¡Hola de nuevo! ¿Qué tal estáis? ¡Cuánto tiempo sin vernos! Volvemos a la carga con este post para dar nuestros primeros pasos en el análisis estático de las aplicaciones Android. Si recordáis, en el artículo sobre la evasión del SSL pinning ya adelantamos que el análisis dinámico y el estático son dos caras de la misma moneda y que se complementan entre sí. Pues bien, ha llegado el momento de hablar de esta segunda parte. En este artículo vamos a explicar en qué consiste este tipo de análisis, por qué es tan importante y qué cosas debemos tener en cuenta antes de ponernos manos a la obra. Para ello, vamos a ver las herramientas indispensables que utilizaremos para llevarlo a cabo.
 
-- [Qué es el análisis estático de una aplicación](#qué-es-el-análisis-estático-de-una-aplicación)
-- [Qué es un fichero APK y de qué está compuesto](#qué-es-un-fichero-apk-y-de-qué-está-compuesto)
-- [Sobre la ofuscación y descompilación](#sobre-la-ofuscación-y-descompilación)
-- [Entorno de trabajo para el análisis estático](#entorno-de-trabajo-para-el-análisis-estático)
-- [Herramientas principales en el análisis estático](#herramientas-principales-en-el-análisis-estático)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## Qué es el análisis estático de una aplicación
 
 El análisis estático de una aplicación móvil consiste en el estudio de dicha aplicación **sin necesidad de ejecutarla** (de ahí su nombre, claro). A diferencia del análisis dinámico, donde observábamos el comportamiento de la aplicación en tiempo de ejecución, aquí lo que hacemos es "diseccionar" el fichero de la aplicación para inspeccionar su interior: su código, sus recursos, sus permisos, sus ficheros de configuración y todo aquello que la compone y que no se ve.

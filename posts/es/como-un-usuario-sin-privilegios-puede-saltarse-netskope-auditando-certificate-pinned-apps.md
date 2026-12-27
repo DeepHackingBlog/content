@@ -19,13 +19,6 @@ La pregunta incómoda es: ¿y si no es cierto? ¿Y si hay procesos enteros cuyo 
 
 En este artículo voy a recorrer cómo identificar esta clase de configuración vulnerable durante un ejercicio de `pentesting`: dónde mirar, qué buscar, cómo evidenciarlo para el informe y qué recomendar al cliente. La técnica gira en torno a un componente concreto del agente, las `Certificate Pinned Apps` y, sobre todo, en torno a lo que ocurre cuando esa funcionalidad se despliega sin las precauciones adecuadas.
 
-- [¿Qué es Netskope?](#qué-es-netskope)
-- [Steering Exceptions y Certificate Pinned Applications](#steering-exceptions-y-certificate-pinned-applications)
-- [Fase de reconocimiento: Extracción de la configuración](#fase-de-reconocimiento-extracción-de-la-configuración)
-- [Fase de análisis: Certificate Pinned Apps vulnerables](#fase-de-análisis-certificate-pinned-apps-vulnerables)
-- [Fase de explotación - Prueba de concepto](#fase-de-explotación---prueba-de-concepto)
-- [La respuesta del fabricante ante este fallo](#la-respuesta-del-fabricante-ante-este-fallo)
-
 ---
 
 ## ¿Qué es Netskope?

@@ -18,15 +18,6 @@ This past weekend I said to myself, I feel like keeping busy for a bit, so I too
 
 So here is a review with my take on it.
 
-- [Context](#context)
-- [Is it worth it?](#is-it-worth-it)
-- [How hard is it?](#how-hard-is-it)
-- [What do I need to know?](#what-do-i-need-to-know)
-- [What is the exam like?](#what-is-the-exam-like)
-- [What is the preparation course like?](#what-is-the-preparation-course-like)
-- [Tips](#tips)
-- [Conclusion](#conclusion)
-
 ## Context
 
 The eWPT, eLearnSecurity Web Application Penetration Tester, is a 100% practical certification that tests your web pentesting skills. According to eLearnSecurity, it covers the following topics:

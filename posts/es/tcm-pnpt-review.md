@@ -18,15 +18,6 @@ Esta última semana estuve presentándome a la famosa certificación de [CyberMe
 
 Por lo que en este post vamos a estar hablando un poco de que me ha parecido y detalles de ella.
 
-- [Contexto](#contexto)
-- [Examen](#examen)
-- [Cursos de Preparación](#cursos-de-preparación)
-- [¿Vale la pena?](#vale-la-pena)
-- [¿Qué tan difícil es?](#qué-tan-difícil-es)
-- [¿Qué necesito saber?](#qué-necesito-saber)
-- [Tip](#tip)
-- [Conclusión](#conclusión)
-
 ## Contexto
 
 Según la propia web oficial, el [PNPT o Practical Network Penetration Tester](https://certifications.tcm-sec.com/pnpt/), es un examen que evalúa la capacidad para realizar una prueba de penetración de red externa e interna a nivel profesional. Los estudiantes tendrán cinco (5) días completos para completar la evaluación y dos (2) días adicionales para escribir un informe.

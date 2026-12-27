@@ -31,26 +31,6 @@ Vamos a hablar en detalle de cada uno de estos encabezados. Si por ejemplo, abri
 
 Dicho esto, vamos a comenzar viendo algunos conceptos importantes y posteriormente veremos uno por uno cada parte del formato PE.
 
-- [Glosario de términos](#glosario-de-términos)
-- [Loader y Linker](#loader-y-linker)
-- [Relative Virtual Address (RVA)](#relative-virtual-address-rva)
-- [Sections](#sections)
-- [winnth](#winnth)
-- [DOS Header](#dos-header)
-- [DOS Stub](#dos-stub)
-- [Rich Header](#rich-header)
-- [Diferencia de flujo de ejecución entre un sistema Windows y un MS-DOS](#diferencia-de-flujo-de-ejecución-entre-un-sistema-windows-y-un-ms-dos)
-- [NT Headers (IMAGE_NT_HEADERS)](#nt-headers-image_nt_headers)
-    - [PE Signature](#pe-signature)
-    - [File Header (IMAGE_FILE_HEADER)](#file-header-image_file_header)
-    - [Optional Header (IMAGE_OPTIONAL_HEADER)](#optional-header-image_optional_header)
-        - [Data Directories (IMAGE_DATA_DIRECTORY)](#data-directories-image_data_directory)
-            - [Export Directory](#export-directory)
-            - [Import Address Table (IAT)](#import-address-table-iat)
-- [Section Headers](#section-headers)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## Glosario de términos
 
 A lo largo del artículo vamos a ver muchos términos que quizás conviene conocer de antes. De todas maneras, cuando se haga uso de estos términos se recordará de que tratan, pero al menos así lo tenemos de manera centralizada:

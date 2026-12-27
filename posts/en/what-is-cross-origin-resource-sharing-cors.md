@@ -15,13 +15,6 @@ lang: "en"
 
 CORS (Cross-Origin Resource Sharing) is an extension of the SOP (Same Origin Policy). If you don't know what the latter is, [you have a post here on the blog that explains it](https://blog.deephacking.tech/en/posts/what-is-the-same-origin-policy-sop/), it's better to read it before continuing with this one.
 
-Table of Contents:
-
-- [Understanding CORS](#understanding-cors)
-- [Potential vulnerabilities](#potential-vulnerabilities)
-- [Coexistence between CORS and SOP](#coexistence-between-cors-and-sop)
-- [References](#references)
-
 ## Understanding CORS
 
 Now, if you already know how SOP works, you'll know that it's a quite restrictive security mechanism, and that's why CORS was created, a functionality that allows extending this limitation when establishing communication between two entities from different origins.

@@ -15,15 +15,6 @@ lang: "en"
 
 Everyone knows the classic Linux permissions: read (r), write (w), and execute (x). However, there are other special permissions that we're going to be talking about today. We're also going to be looking at important details about permissions in general and how the possible behaviors of User ID or Group ID can affect us.
 
-Table of Contents:
-
-- [Mini-fundamentals of Linux Permissions](#mini-fundamentals-of-linux-permissions)
-- [SGID Permission](#sgid-permission)
-- [SUID Permission](#suid-permission)
-- [Sticky Bit](#sticky-bit)
-- [UID and GID Behaviors](#uid-and-gid-behaviors)
-- [References](#references)
-
 ## Mini-fundamentals of Linux Permissions
 
 Although permissions may seem very simple, it's true that they have little details that need to be known for complete understanding. First of all, here's their structure:

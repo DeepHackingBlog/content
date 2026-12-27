@@ -25,19 +25,6 @@ Yeah, I didn't believe it either until I found it.
 
 This is the story of how I chained **weak default policies in ImageMagick** with **vulnerabilities in Ghostscript 10.06.0** to go from a harmless-looking `magick input.svg output.png` to **arbitrary file write**, which trivially escalates to **Remote Code Execution**.
 
-- [TL;DR for the Impatient](#tldr-for-the-impatient)
-- [The Starting Point: A Weird SVG Parser Quirk](#the-starting-point-a-weird-svg-parser-quirk)
-- [Weak Policy 1: Carriage Return Injection in SVG → MVG Command Injection](#weak-policy-1-carriage-return-injection-in-svg--mvg-command-injection)
-- [Weak Policy 2: The Missing msl: in ImageMagick's Blacklist](#weak-policy-2-the-missing-msl-in-imagemagicks-blacklist)
-- [Vuln 1: Ghostscript SAFER .tempfile Is Too Generous](#vuln-1-ghostscript-safer-tempfile-is-too-generous)
-- [Vuln 2: Predictable Filenames via renamefile](#vuln-2-predictable-filenames-via-renamefile)
-- [Vuln 3: Modern SAFER Forgets to Lock the Door](#vuln-3-modern-safer-forgets-to-lock-the-door)
-- [Putting It All Together: The Full Chain](#putting-it-all-together-the-full-chain)
-- [Proof of Concept & Docker Lab](#proof-of-concept--docker-lab)
-- [Impact: Who Should Care?](#impact-who-should-care)
-- [Mitigations](#mitigations)
-- [Final Thoughts](#final-thoughts)
-
 ## TL;DR for the Impatient
 
 A self-contained SVG file chains weak default policies in ImageMagick (insufficient SVG sanitization + incomplete protocol blacklist) with Ghostscript SAFER bypass vulnerabilities (`.tempfile` + `renamefile`) to achieve **arbitrary file write on disk**. One command triggers everything: `magick input.svg output.png`. No user interaction, no special flags, no weird config. Just the defaults.

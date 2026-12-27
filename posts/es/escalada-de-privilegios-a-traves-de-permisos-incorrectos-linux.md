@@ -15,19 +15,6 @@ lang: "es"
 
 Una de las formas más típicas de escalada de privilegios consiste en una mala configuración de los permisos de un archivo o directorio, es por ello, que en este post vamos a ir viendo como podemos enumerar recursos con permisos que nos interesan, y la explotación de los más típicos.
 
-Índice:
-
-- [Enumeración Manual](#enumeración-manual)
-- [Permisos de Lectura](#permisos-de-lectura)
-    - [/etc/shadow](#etcshadow)
-    - [Otros recursos](#otros-recursos)
-- [Permisos de Escritura](#permisos-de-escritura)
-    - [/etc/shadow](#etcshadow-1)
-    - [/etc/passwd](#etcpasswd)
-    - [/etc/sudoers](#etcsudoers)
-    - [Otros recursos](#otros-recursos-1)
-- [Referencias](#referencias)
-
 ## Enumeración Manual
 
 Cada sistema de archivos de cada máquina es distinto, sin contar las estructuras bases del propio sistema operativo, es por ello, que por lo general, aunque verifiquemos algunos archivos típicos que veremos más adelante, es importante saber hacer una enumeración global de los archivos que poseen X permiso. Para ello se puede hacer uso de algún que otro comando:

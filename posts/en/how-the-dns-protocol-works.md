@@ -15,11 +15,6 @@ lang: "en"
 
 Understanding how the DNS protocol works is vitally important to understand how the internet works. But not only that, it's also really useful and necessary when conducting reconnaissance of a company's assets. Therefore, in this post we're going to see how the protocol works with practical reconnaissance examples.
 
-- [Introduction](#introduction)
-- [Most Common DNS Records](#most-common-dns-records)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Introduction
 
 The DNS (Domain Name System) protocol, in simple terms, translates a domain to an IP address, like a contact list. For example, on your phone you can save the contact "The Pizza Guy" and associate a phone number with it so that when you call them, you don't need to know their phone number. Well, the DNS protocol does the same thing, it's much easier to remember a domain like **deephacking.tech** than to remember its IP: 51.255.26.63.

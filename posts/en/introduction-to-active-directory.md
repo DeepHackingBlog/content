@@ -15,19 +15,6 @@ lang: "en"
 
 You've probably heard the term Active Directory a thousand times, or on the contrary, you may have never heard it before. In any case, the purpose of this article is to introduce the main concepts so that when you finish reading it, you have an idea of what it's about and how it works.
 
-- [Origin and Purpose of Active Directory](#origin-and-purpose-of-active-directory)
-- [Everything is an Object](#everything-is-an-object)
-- [Domains](#domains)
-- [Tree and Forests](#tree-and-forests)
-    - [Functional Modes](#functional-modes)
-- [Organizational Units (OUs)](#organizational-units-ous)
-- [Containers](#containers)
-- [Group Policies (GPO)](#group-policies-gpo)
-- [Domain Controllers (DCs)](#domain-controllers-dcs)
-    - [LDAP and Kerberos](#ldap-and-kerberos)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Origin and Purpose of Active Directory
 
 Active Directory had its beginnings in the early 1990s, in a context where Microsoft was under investigation for monopolistic practices in the personal computer operating system market. To diversify its focus and reduce its dependence on end consumers, Microsoft decided to expand into the enterprise market. With a strong presence already established thanks to Windows and Office, the company sought to create a solution that would facilitate the management of data and resources in large organizations. Thus, Active Directory was born, a tool designed to integrate with Windows Server, presenting a hierarchical and scalable structure.

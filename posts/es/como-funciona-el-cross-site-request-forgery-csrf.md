@@ -15,10 +15,6 @@ lang: "es"
 
 El Cross-site Request Forgery es un ataque web que obliga a un usuario a realizar acciones involuntarias por parte suya.
 
-- [Proof of Concept (PoC)](#proof-of-concept-poc)
-- [Defensas](#defensas)
-- [Referencias](#referencias)
-
 ## Proof of Concept (PoC)
 
 Por ejemplo, imaginémonos una situación donde nuestra web del banco, cada vez que nosotros cambiamos la contraseña. La petición del cambio es aproximadamente la siguiente:

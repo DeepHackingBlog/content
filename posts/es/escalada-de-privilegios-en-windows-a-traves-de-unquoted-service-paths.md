@@ -20,13 +20,6 @@ Cuando se inicia un servicio, Windows busca el ejecutable correspondiente para q
 
 De la primera forma, el sistema sabe exactamente donde está el ejecutable, sin embargo, en la segunda, si a lo largo de toda la ruta del ejecutable se encuentra entre medio carpetas que tengan algún nombre con espacios, Windows hace un proceso del cual quizás nos podamos aprovechar.
 
-Índice:
-
-- [Introducción](#introducción)
-- [Enumeración](#enumeración)
-- [Ejemplo de Explotación](#ejemplo-de-explotación)
-- [Referencias](#referencias)
-
 Nota: antes de seguir, recomiendo leer el post de: [Qué es un servicio en Windows](https://blog.deephacking.tech/es/posts/que-es-un-servicio-en-windows/)
 
 ## Introducción

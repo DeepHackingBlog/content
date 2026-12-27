@@ -18,15 +18,7 @@ Estos últimos días he estado un poco ausente en general porque me estaba exami
 
 ¡Aprobado!. Así que ya tengo la capacidad de poder hacer una review de esta certificación.
 
-Antes que nada, voy a seguir un poco la estructura que hice con la review del eJPT:
-
-- [Contexto](#contexto)
-- [¿Vale la pena?](#vale-la-pena)
-- [¿Qué tan difícil es?](#qué-tan-difícil-es)
-- [¿Qué necesito saber?](#qué-necesito-saber)
-- [¿Cómo es el examen?](#cómo-es-el-examen)
-- [Tips](#tips)
-- [Cheatsheet para aprobar 100% seguro no fake](#cheatsheet-para-aprobar-100-seguro-no-fake)
+Antes que nada, voy a seguir un poco la estructura que hice con la review del eJPT.
 
 ## Contexto
 

@@ -16,9 +16,6 @@ lang: "es"
 
 Socat es una herramienta que nos permite crear comunicaciones bidireccionales. Se le conoce como el netcat con esteroides, ya que es una herramienta tan completa que es casi imposible verla entera, por lo que vamos a centrarnos en los puntos más útiles para pivoting.
 
-- [Introducción](#introducción)
-- [Redirecciones](#redirecciones)
-
 ## Introducción
 
 Socat es una herramienta para sistemas Linux, aunque también tiene ciertos binarios para Windows, pero no son muy comunes, de todas formas para descargar ambos binarios los links son los siguientes:

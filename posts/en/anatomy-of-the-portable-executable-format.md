@@ -31,26 +31,6 @@ We are going to talk in detail about each of these headers. If for example, we o
 
 That said, let's start by looking at some important concepts and then we will see each part of the PE format one by one.
 
-- [Glossary of Terms](#glossary-of-terms)
-- [Loader and Linker](#loader-and-linker)
-- [Relative Virtual Address (RVA)](#relative-virtual-address-rva)
-- [Sections](#sections)
-- [winnt.h](#winnth)
-- [DOS Header](#dos-header)
-- [DOS Stub](#dos-stub)
-- [Rich Header](#rich-header)
-- [Difference in Execution Flow Between a Windows System and MS-DOS](#difference-in-execution-flow-between-a-windows-system-and-ms-dos)
-- [NT Headers (IMAGE_NT_HEADERS)](#nt-headers-image_nt_headers)
-    - [PE Signature](#pe-signature)
-    - [File Header (IMAGE_FILE_HEADER)](#file-header-image_file_header)
-    - [Optional Header (IMAGE_OPTIONAL_HEADER)](#optional-header-image_optional_header)
-        - [Data Directories (IMAGE_DATA_DIRECTORY)](#data-directories-image_data_directory)
-            - [Export Directory](#export-directory)
-            - [Import Address Table (IAT)](#import-address-table-iat)
-- [Section Headers](#section-headers)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Glossary of Terms
 
 Throughout the article we are going to see many terms that may be worth knowing beforehand. Anyway, when these terms are used they will be reminded of what they are about, but at least this way we have them in a centralized manner:

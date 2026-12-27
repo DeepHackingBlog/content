@@ -27,15 +27,6 @@ In advance, I apologize if there are any spelling or grammar mistakes. I hope yo
 
 ---
 
-* [Context](#context)
-* [Why this certification and not another?](#why-this-certification-and-not-another)
-* [Preparation (Course and labs)](#preparation-course-and-labs)
-* [Exam Day](#exam-day)
-* [The Report](#the-report)
-* [Personal Opinion](#personal-opinion)
-* [Tips](#tips)
-* [References](#references)
-
 ## Context
 In general terms, the "**OffSec Web Assessor**" certification is offered by [OffSec](https://www.offsec.com), which focuses exclusively on the fundamentals of web application security and the exploitation of vulnerabilities such as: XSS, CSRF, SQLi, SSRF, XXE, CORS, SSTI, and a few others.
 

@@ -17,13 +17,6 @@ lang: "es"
 
 ![Certificado OSED de Offensive Security](https://cdn.deephacking.tech/i/posts/offsec-osed-review/offsec-osed-review-1.avif)
 
-- [¿Qué es el OSED?](#qué-es-el-osed)
-- [Prerequisitos](#prerequisitos)
-- [Cómo afrontar el curso](#cómo-afrontar-el-curso)
-- [Ejercicios y Laboratorios](#ejercicios-y-laboratorios)
-- [Examen](#examen)
-- [Recursos Adicionales](#recursos-adicionales)
-
 ## ¿Qué es el OSED?
 
 OSED son las siglas de [Offensive Security Exploit Developer](https://www.offsec.com/courses/exp-301/), y es una certificación enfocada en el desarrollo de exploits en sistemas Windows. Es requerida junto al [OSEP](https://blog.deephacking.tech/es/posts/offsec-osep-review/) y el [OSWE](https://blog.deephacking.tech/es/posts/offsec-oswe-review/) para aquellas personas que quieran obtener el [OSCE³](https://www.offsec.com/certificates/osce3/).

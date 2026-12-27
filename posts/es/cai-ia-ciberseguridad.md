@@ -17,15 +17,6 @@ Seguro que estáis oyendo hablar de IA en ciberseguridad por todas partes. Que s
 
 Hoy no vamos a hablar solo de teoría. Vamos a contaros qué es CAI, nuestro _framework open-source_, y sobre todo, vamos a mostraros con datos y ejemplos (¡incluyendo _machines_ de HTB y labs de PortSwigger!) por qué pensamos que esto va a cambiar las reglas del juego.
 
-- [El Pain Point: ¿Por Qué Necesitamos Algo como CAI?](#el-pain-point-por-qué-necesitamos-algo-como-cai)
-- [¿Qué es CAI? Our Baby, Open Source](#qué-es-cai-our-baby-open-source)
-- [Capabilities: ¿Qué Sabe Hacer CAI?](#capabilities-qué-sabe-hacer-cai)
-- [Resultados Reales: Where the Magic Happens](#resultados-reales-where-the-magic-happens)
-- [Sobre los LLMs y lo que Dicen los Vendors...](#sobre-los-llms-y-lo-que-dicen-los-vendors)
-- [¿Para Quién Mola CAI?](#para-quién-mola-cai)
-- [Entonces, ¿Le Damos una Oportunidad a CAI?](#entonces-le-damos-una-oportunidad-a-cai)
-- [Get Involved!](#get-involved)
-
 ![Framework CAI de ciberseguridad con IA](https://cdn.deephacking.tech/i/posts/cai-ia-ciberseguridad/cai-ia-ciberseguridad-1.avif)
 
 ## El Pain Point: ¿Por Qué Necesitamos Algo como CAI?

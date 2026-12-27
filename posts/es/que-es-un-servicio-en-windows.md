@@ -19,13 +19,6 @@ Los servicios se pueden ejecutar en el contexto de otro usuario distinto al o lo
 
 Con esta última frase, pensándolo desde la perspectiva de un atacante ya nos puede llamar la atención esta característica de Windows de cara a una posible escalada de privilegios. Si un servicio está mal configurado y lo ejecuta por ejemplo el usuario `nt authority\system`, quizás podemos aprovecharnos para inyectar acciones suplantando a este usuario (o el usuario que lo ejecute).
 
-Índice:
-
-- [Tipos de Escaladas de Privilegios](#tipos-de-escaladas-de-privilegios)
-- [Enumeración usando accesschk.exe](#enumeración-usando-accesschkexe)
-- [Cómo reiniciar servicios](#cómo-reiniciar-servicios)
-- [Referencias](#referencias)
-
 ## Tipos de Escaladas de Privilegios
 
 Existen diversas escaladas de privilegios conocidas que están relacionadas con los servicios de Windows:

@@ -19,12 +19,6 @@ I hope you're doing great out there. My name is Oliver, and today I'm bringing y
 
 Whether it's due to its accessible price or its difficulty level theoretically designed for "junior" profiles (very much in quotes), this certification has become a promising option and is increasingly mentioned as a direct competitor to the **OSCP**.
 
-- [What is this certification about?](#what-is-this-certification-about)
-- [Price](#price)
-- [Path](#path)
-- [Exam](#exam)
-- [Final thoughts](#final-thoughts)
-
 ## What is this certification about?
 
 It's a certification completely focused on Pentesting, with quite general content and approach to this world. It stands out for its excellent content development, structured through a **mandatory path** that you must complete before taking the exam. This journey takes place in [HackTheBox Academy](https://academy.hackthebox.com/) and prepares you very well for what's coming in the test, without straying from the topics it covers.

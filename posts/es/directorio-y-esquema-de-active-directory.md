@@ -27,25 +27,7 @@ C:\Windows\NTDS\ntds.dit
 
 Cada controlador de dominio (DC) tiene su propia copia de la base de datos de Active Directory, conocida como NTDS (New Technology Directory Services Directory Information Tree - NTDS.DIT). Aunque cada DC mantiene su propia NTDS, todos ellos se mantienen sincronizados mediante un proceso llamado replicación (DCSync). Esto significa que cualquier cambio realizado en la base de datos de un controlador, como añadir un nuevo usuario o modificar una política, se comunica a los demás controladores de dominio para que actualicen sus propias copias. De esta manera, se asegura que todos los controladores de dominio tengan siempre la misma información actualizada. De manera por defecto, este proceso ocurre cada 3 horas.
 
-Sabiendo esto, vamos a ver el esquema de la base de datos y como se estructura Active Directory:
-
-- [¿Qué es un servicio de directorio?](#qué-es-un-servicio-de-directorio)
-- [Distinguished Names (DN)](#distinguished-names-dn)
-- [RootDSE y Naming Contexts](#rootdse-y-naming-contexts)
-    - [¿Qué es el RootDSE?](#qué-es-el-rootdse)
-    - [Naming Contexts predeterminados](#naming-contexts-predeterminados)
-        - [Domain Naming Context](#domain-naming-context)
-        - [Configuration Naming Context](#configuration-naming-context)
-        - [Schema Naming Context](#schema-naming-context)
-    - [Default Naming Context](#default-naming-context)
-    - [Application Naming Contexts](#application-naming-contexts)
-- [Global Catalog (GC)](#global-catalog-gc)
-- [Esquema de Active Directory](#esquema-de-active-directory)
-    - [Clases](#clases)
-    - [Definición de clases y atributos del esquema](#definición-de-clases-y-atributos-del-esquema)
-    - [Propiedades](#propiedades)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
+Sabiendo esto, vamos a ver el esquema de la base de datos y como se estructura Active Directory.
 
 ## ¿Qué es un servicio de directorio?
 

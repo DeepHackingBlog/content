@@ -16,22 +16,6 @@ lang: "en"
 
 NTLM (NT Lan Manager) consists of a series of authentication protocols used in Windows environments. These protocols allow a user to prove their identity to a server. It is in this authentication where we as attackers can take advantage to, among other things, perform Pass The Hash.
 
-Table of Contents:
-
-- [Terminology](#terminology)
-- [What is Pass The Hash?](#what-is-pass-the-hash)
-- [LM Hash](#lm-hash)
-- [NTLM (Aka. NT Hash)](#ntlm-aka-nt-hash)
-- [Net-NTLMv2 Authentication](#net-ntlmv2-authentication)
-    - [Negotiation Request/Response](#negotiation-requestresponse)
-    - [Session Setup Request (Message Type 1)](#session-setup-request-message-type-1)
-    - [Session Setup Response (Message Type 2)](#session-setup-response-message-type-2)
-    - [Session Setup Request (Message Type 3)](#session-setup-request-message-type-3)
-    - [Session Setup Response](#session-setup-response)
-- [NTLM Authentication in Active Directory](#ntlm-authentication-in-active-directory)
-- [Pentesting Perspective](#pentesting-perspective)
-- [References](#references)
-
 ## Terminology
 
 Before we start explaining things, let's clarify the terminology, as it can be quite confusing:

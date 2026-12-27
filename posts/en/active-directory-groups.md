@@ -21,33 +21,6 @@ That's what we're going to see today. In the last Active Directory article, we l
 
 Since we already know how it's structured and where the information is stored, today we're going to look at one of the most important objects, groups.
 
-- [Types of groups](#types-of-groups)
-    - [Security groups](#security-groups)
-    - [Distribution groups](#distribution-groups)
-    - [How do I differentiate them?](#how-do-i-differentiate-them)
-- [Group scope](#group-scope)
-    - [Universal Groups](#universal-groups)
-    - [Global Groups](#global-groups)
-    - [Domain Local Groups](#domain-local-groups)
-- [Groups vs Organizational Units (OU)](#groups-vs-organizational-units-ou)
-- [Notable groups that can be found within AD](#notable-groups-that-can-be-found-within-ad)
-    - [Administrative groups](#administrative-groups)
-    - [Protected Users](#protected-users)
-        - [Protections on devices](#protections-on-devices)
-        - [Protections on the domain controller](#protections-on-the-domain-controller)
-    - [Other important groups](#other-important-groups)
-        - [DNSAdmins](#dnsadmins)
-        - [Schema Admins](#schema-admins)
-        - [Server Operators](#server-operators)
-        - [Backup Operators](#backup-operators)
-        - [Account Operators](#account-operators)
-        - [Print Operators](#print-operators)
-        - [Remote Desktop Users](#remote-desktop-users)
-        - [Group Policy Creator Owners](#group-policy-creator-owners)
-    - [Custom groups](#custom-groups)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 We have mentioned several existing groups within an Active Directory environment. In addition to finding unique groups, there are several default groups that are found in all environments. Let's look at several of them and some types:
 
 ## Types of groups

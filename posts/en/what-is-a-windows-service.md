@@ -19,13 +19,6 @@ Services can run in the context of a different user than the one or those who ha
 
 With this last statement, thinking from an attacker's perspective, this Windows feature may already catch our attention regarding a possible privilege escalation. If a service is misconfigured and is executed by, for example, the `nt authority\system` user, we might be able to take advantage of it to inject actions by impersonating this user (or whatever user executes it).
 
-Index:
-
-- [Types of Privilege Escalations](#types-of-privilege-escalations)
-- [Enumeration using accesschk.exe](#enumeration-using-accesschkexe)
-- [How to restart services](#how-to-restart-services)
-- [References](#references)
-
 ## Types of Privilege Escalations
 
 There are several known privilege escalations that are related to Windows services:

@@ -20,10 +20,6 @@ Well, even though it may not seem like it, even in such a situation it's possibl
 
 Today we're going to see how to do it 🤭
 
-- [Kali Linux with Qemu](#kali-linux-with-qemu)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Kali Linux with Qemu
 
 For those who don't know it, [Qemu](https://www.qemu.org/) is an open-source tool that allows emulating different hardware architectures and running operating systems in virtualized environments. The great advantage of Qemu is that, being an emulator and not a hypervisor, it doesn't require administrator privileges to function. This is because it completely emulates the necessary hardware to run the operating system, instead of interacting directly with the host machine's components, as a hypervisor would (for example, VMWare or VirtualBox).

@@ -18,15 +18,6 @@ Last week I wrestled with eLearnSecurity’s toughest web certification, eWPTXv2
 
 Let’s go over the topics it covers, and especially, what I thought of it.
 
-- [Context](#context)
-- [How hard is it?](#how-hard-is-it)
-- [What do I need to know?](#what-do-i-need-to-know)
-- [What is the exam like?](#what-is-the-exam-like)
-- [My opinion](#my-opinion)
-- [Is it worth it?](#is-it-worth-it)
-- [Tips](#tips)
-- [Conclusion](#conclusion)
-
 ## Context
 
 eWPTXv2, eLearnSecurity Web Application Penetration Tester eXtreme, is the continuation of eWPT. It is a 100% practical web hacking certification that, according to eLearnSecurity, covers the following topics:

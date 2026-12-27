@@ -21,15 +21,6 @@ Este motivo fue el que me llevo en 2024 a iniciar mi formación ofensiva en Clou
 
 Tras completar el AzRTE, poseo todas las certificaciones cloud disponibles por parte de HackTricks (AzRTE, GRTE y ARTE), por lo que espero que esta review os sirva de referencia a todos ellos que estéis pensando en dar vuestros primeros pasos en Azure o queráis expandir vuestros conocimientos de cara a la ejecución de ejercicios de Red Team Cloud.
 
-Durante esta review, trataremos los siguientes puntos:
-
-- [Contexto](#contexto)
-- [Curso y Laboratorio](#curso-y-laboratorio)
-- [Examen AzRTE](#examen-azrte)
-- [Conclusiones](#conclusiones)
-- [AzRTA - AzRTE Lite](#azrta---azrte-lite)
-- [Descuento](#descuento)
-
 ## Contexto
 
 La pregunta que todos nos solemos hacer normalmente antes de comenzar una certificación es:

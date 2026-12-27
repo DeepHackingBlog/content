@@ -43,10 +43,6 @@ Although based on the experiences of acquaintances, this one also works well:
 
 Now yes, let's start with the post : )
 
-- [How did WPA come about?](#how-did-wpa-come-about)
-- [What is WPA and WPA-Enterprise?](#what-is-wpa-and-wpa-enterprise)
-- [How to exploit a WPA-Enterprise network?](#how-to-exploit-a-wpa-enterprise-network)
-
 ## How did WPA come about?
 
 WPA was born from the need to increase the security of password encryption seen in the WEP protocol, since the method used by WEP is very insecure (the password can be obtained without using a dictionary). In the case of WPA, the attack becomes more complicated because the password is obtained in hash format, so it needs to be cracked.

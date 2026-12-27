@@ -30,34 +30,6 @@ Before starting the article, I strongly recommend that you have knowledge of the
 
 That said, I'd like to tell you I'll shut up now, but I don't like to lie :|.
 
-- [Exercise Statement](#exercise-statement)
-- [Working Method](#working-method)
-    - [Understanding the Environment](#understanding-the-environment)
-    - [Translation Example](#translation-example)
-- [Static Analysis](#static-analysis)
-    - [SCAS/SCASB](#scasscasb)
-        - [SCASB Operation:](#scasb-operation)
-        - [Resource Discussion](#resource-discussion)
-        - [Relationship of ESI and ECX with the SCASB Instruction](#relationship-of-esi-and-ecx-with-the-scasb-instruction)
-    - [REPNE](#repne)
-        - [REPNE Operation](#repne-operation)
-        - [Resource Discussion](#resource-discussion-1)
-        - [Role of REPNE and SCASB in ECX and Status Flags](#role-of-repne-and-scasb-in-ecx-and-status-flags)
-    - [Second Part of the Function](#second-part-of-the-function)
-    - [STOS/STOSB](#stosstosb)
-        - [STOSB Operation](#stosb-operation)
-        - [Resource Discussion](#resource-discussion-2)
-    - [REP](#rep)
-        - [REP Operation](#rep-operation)
-        - [Resource Discussion](#resource-discussion-3)
-    - [Theory Summary](#theory-summary)
-- [Pseudocode in C](#pseudocode-in-c)
-- [Dynamic Analysis](#dynamic-analysis)
-    - [Debugging with GDB](#debugging-with-gdb)
-    - [Debugging Summary](#debugging-summary)
-- [Solution](#solution)
-- [Farewell](#farewell)
-
 ## Exercise Statement
 
 > _This function uses a combination of [SCAS](https://tizee.github.io/x86_ref_book_web/instruction/scas_scasb_scasw_scasd.html) and [STOS](https://tizee.github.io/x86_ref_book_web/instruction/stos_stosb_stosw_stosd.html) to perform its work. First, explain what the type of \[EBP+8\] and \[EBP+C\] is in lines 1 and 8, respectively. Then, explain what this code snippet does._

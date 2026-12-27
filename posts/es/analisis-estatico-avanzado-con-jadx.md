@@ -27,14 +27,6 @@ La razón de elegir esta aplicación es que tiene la cantidad justa de vulnerabi
 
 Dicho esto, vamos a darle caña.
 
-- [La lógica del análisis: por dónde se empieza una APK](#la-lógica-del-análisis-por-dónde-se-empieza-una-apk)
-- [Xrefs: seguir el rastro en lugar de leer código](#xrefs-seguir-el-rastro-en-lugar-de-leer-código)
-- [Desofuscación y renombrado: construir tu propio mapa](#desofuscación-y-renombrado-construir-tu-propio-mapa)
-- [Cuando Jadx no puede: leyendo smali](#cuando-jadx-no-puede-leyendo-smali)
-- [Exportar el proyecto: cuándo tiene sentido y cuándo no](#exportar-el-proyecto-cuándo-tiene-sentido-y-cuándo-no)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 ## La lógica del análisis: por dónde se empieza una APK
 
 Antes de tocar una sola clase, conviene tener claro un concepto que mucha gente que empieza pasa por alto: **el análisis estático no consiste en leer código de arriba abajo**. Una aplicación mediana puede tener cientos o miles de clases, y si os ponéis a leerlas una por una os vais a volver locos y no habréis encontrado nada. El análisis estático consiste en **seguir los datos**: identificar por dónde entra la información que nosotros controlamos y perseguirla hasta ver dónde acaba y qué se hace con ella por el camino.

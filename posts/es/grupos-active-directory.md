@@ -21,33 +21,6 @@ Eso es lo que vamos a ver hoy. En el último artículo de Active Directory estuv
 
 Como ya sabemos como se estructura y donde se almacena la información, hoy vamos a ver uno de los objetos mas importantes, los grupos.
 
-- [Tipos de grupos](#tipos-de-grupos)
-    - [Grupos de seguridad](#grupos-de-seguridad)
-    - [Grupos de distribución](#grupos-de-distribución)
-    - [¿Cómo los diferencio?](#cómo-los-diferencio)
-- [Alcance de los grupos](#alcance-de-los-grupos)
-    - [Grupos Universales](#grupos-universales)
-    - [Grupos Globales](#grupos-globales)
-    - [Grupos Locales de Dominio](#grupos-locales-de-dominio)
-- [Grupos vs Unidades Organizativas (OU)](#grupos-vs-unidades-organizativas-ou)
-- [Grupos destacables que podemos encontrar dentro de AD](#grupos-destacables-que-podemos-encontrar-dentro-de-ad)
-    - [Grupos administrativos](#grupos-administrativos)
-    - [Protected Users](#protected-users)
-        - [Protecciones en dispositivos](#protecciones-en-dispositivos)
-        - [Protecciones en el controlador de dominio](#protecciones-en-el-controlador-de-dominio)
-    - [Otros grupos importantes](#otros-grupos-importantes)
-        - [DNSAdmins](#dnsadmins)
-        - [Schema Admins](#schema-admins)
-        - [Server Operators](#server-operators)
-        - [Backup Operators](#backup-operators)
-        - [Account Operators](#account-operators)
-        - [Print Operators](#print-operators)
-        - [Remote Desktop Users](#remote-desktop-users)
-        - [Group Policy Creator Owners](#group-policy-creator-owners)
-    - [Grupos personalizados](#grupos-personalizados)
-- [Conclusión](#conclusión)
-- [Referencias](#referencias)
-
 Hemos hecho mención a varios grupos existentes dentro de un entorno de Active Directory. Además de encontrar grupos únicos, existen varios grupos por defecto que se encuentran en todos los entornos. Vamos a ver varios de ellos y algunos tipos:
 
 ## Tipos de grupos

@@ -17,15 +17,6 @@ You've probably been hearing about AI in cybersecurity everywhere. Whether it de
 
 Today we're not just going to talk theory. We're going to tell you what CAI is, our _open-source framework_, and above all, we're going to show you with data and examples (including HTB _machines_ and PortSwigger labs!) why we think this is going to change the game.
 
-- [The Pain Point: Why Do We Need Something Like CAI?](#the-pain-point-why-do-we-need-something-like-cai)
-- [What is CAI? Our Baby, Open Source](#what-is-cai-our-baby-open-source)
-- [Capabilities: What Can CAI Do?](#capabilities-what-can-cai-do)
-- [Real Results: Where the Magic Happens](#real-results-where-the-magic-happens)
-- [About LLMs and What Vendors Say...](#about-llms-and-what-vendors-say)
-- [Who is CAI For?](#who-is-cai-for)
-- [So, Should We Give CAI a Try?](#so-should-we-give-cai-a-try)
-- [Get Involved!](#get-involved)
-
 ![CAI cybersecurity framework with AI](https://cdn.deephacking.tech/i/posts/cai-ia-ciberseguridad/cai-ia-ciberseguridad-1.avif)
 
 ## The Pain Point: Why Do We Need Something Like CAI?

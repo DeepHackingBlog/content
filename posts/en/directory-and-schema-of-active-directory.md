@@ -27,25 +27,7 @@ C:\Windows\NTDS\ntds.dit
 
 Each domain controller (DC) has its own copy of the Active Directory database, known as NTDS (New Technology Directory Services Directory Information Tree - NTDS.DIT). Although each DC maintains its own NTDS, they all remain synchronized through a process called replication (DCSync). This means that any change made to one controller's database, such as adding a new user or modifying a policy, is communicated to the other domain controllers so they can update their own copies. This way, it ensures that all domain controllers always have the same updated information. By default, this process occurs every 3 hours.
 
-Knowing this, let's look at the database schema and how Active Directory is structured:
-
-- [What is a directory service?](#what-is-a-directory-service)
-- [Distinguished Names (DN)](#distinguished-names-dn)
-- [RootDSE and Naming Contexts](#rootdse-and-naming-contexts)
-    - [What is RootDSE?](#what-is-rootdse)
-    - [Default Naming Contexts](#default-naming-contexts)
-        - [Domain Naming Context](#domain-naming-context)
-        - [Configuration Naming Context](#configuration-naming-context)
-        - [Schema Naming Context](#schema-naming-context)
-    - [Default Naming Context](#default-naming-context)
-    - [Application Naming Contexts](#application-naming-contexts)
-- [Global Catalog (GC)](#global-catalog-gc)
-- [Active Directory Schema](#active-directory-schema)
-    - [Classes](#classes)
-    - [Definition of Schema Classes and Attributes](#definition-of-schema-classes-and-attributes)
-    - [Properties](#properties)
-- [Conclusion](#conclusion)
-- [References](#references)
+Knowing this, let's look at the database schema and how Active Directory is structured.
 
 ## What is a directory service?
 

@@ -26,21 +26,6 @@ An attack of this type can result in things like:
 
 And yes, all from SQL code injection.
 
-Table of Contents:
-
-- [Fundamentals](#fundamentals)
-- [SQL in Web Applications](#sql-in-web-applications)
-- [SQL Injection Concept](#sql-injection-concept)
-- [In-band SQL Injection](#in-band-sql-injection)
-    - [Union-based](#union-based)
-    - [Error-based](#error-based)
-- [Blind SQL Injection](#blind-sql-injection)
-    - [Boolean-based](#boolean-based)
-    - [Time-based](#time-based)
-- [Out-of-Band](#out-of-band)
-- [Conclusion](#conclusion)
-- [References](#references)
-
 ## Fundamentals
 
 Before seeing the different SQL injection techniques, we must understand the most basic thing, SQL itself.

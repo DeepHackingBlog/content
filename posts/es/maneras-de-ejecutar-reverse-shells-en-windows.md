@@ -15,14 +15,6 @@ lang: "es"
 
 Cuando recién entramos a aprender pentesting a sistemas Windows, la primera diferencia que nos podemos encontrar es como obtener una reverse shell. Por lo que en este post vamos a ver las principales formas de obtener una.
 
-- [Nc.exe](#ncexe)
-- [Msfvenom](#msfvenom)
-- [Powershell Reverse Shell One-Liner](#powershell-reverse-shell-one-liner)
-- [Nishang](#nishang)
-- [ConPtyShell](#conptyshell)
-- [Ver si nuestro proceso es de 32 o 64 bits](#ver-si-nuestro-proceso-es-de-32-o-64-bits)
-- [Referencias](#referencias)
-
 ## Nc.exe
 
 Al igual que tenemos netcat en Linux y sus respectivos binarios para ese sistema, existen los binarios respectivos para Windows, tanto de 32 bits (`nc.exe`) como de 64 bits (`nc64.exe`), se pueden descargar desde el [repositorio int0x33/nc.exe en GitHub](https://github.com/int0x33/nc.exe/).

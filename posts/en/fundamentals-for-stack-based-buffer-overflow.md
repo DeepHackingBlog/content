@@ -15,16 +15,6 @@ lang: "en"
 
 Before exploiting a Buffer Overflow, we need to understand what happens when we execute this type of attack. To do this, we're going to start from the basics.
 
-Table of Contents:
-
-- [Introduction](#introduction)
-- [Registers](#registers)
-- [Process in Memory](#process-in-memory)
-- [Stack](#stack)
-- [Functions](#functions)
-- [Endianness](#endianness)
-- [NOPS - No Operation Instruction](#nops---no-operation-instruction)
-
 ## Introduction
 
 The CPU (Central Processing Unit) is the part of our computer responsible for executing "machine code". Machine code is a series of instructions that the CPU processes. Each of these instructions is a basic command that executes a specific operation, such as moving data, changing the program's execution flow, performing arithmetic operations, logical operations, etc.

@@ -15,15 +15,6 @@ lang: "en"
 
 Clickjacking (or also UI redressing) is a web attack by which an attacker, through social engineering or phishing, manages to get a victim to perform unauthorized actions legitimately. For example, through this attack an attacker can cause a victim to send money without them knowing, with the victim themselves being the one who clicks send.
 
-Table of Contents:
-
-- [Introduction](#introduction)
-- [Clickjacking](#clickjacking)
-- [How to Prevent Clickjacking](#how-to-prevent-clickjacking)
-    - [X-Frame-Options](#x-frame-options)
-    - [Content-Security-Policy](#content-security-policy-csp)
-- [References](#references)
-
 ## Introduction
 
 The first thing is to understand what an iframe is. Basically, it's an HTML element that allows you to embed a web page within another (formally speaking, it allows you to embed an HTML document within a main HTML document). For example, with the following code:

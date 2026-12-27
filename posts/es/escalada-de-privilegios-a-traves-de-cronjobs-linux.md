@@ -15,18 +15,6 @@ lang: "es"
 
 Dentro del mundo de las escaladas de privilegios en Linux existen una serie de verificaciones que debemos hacer y los Cron Jobs no deben ser la excepción. En este post vamos a estar explicando como se pueden aprovechar los escenarios más típicos con los Cron Jobs para escalar privilegios.
 
-- [¿Qué es Cron?](#qué-es-cron)
-- [Fichero Crontab](#fichero-crontab)
-- [Comandos Crontab](#comandos-crontab)
-- [Operadores Crontab](#operadores-crontab)
-- [Restricciones de Crontab](#restricciones-de-crontab)
-- [Cron Jobs](#cron-jobs)
-- [Cron Jobs - File Permissions / File Overwrite](#cron-jobs---file-permissions--file-overwrite)
-- [Cron Jobs - PATH Environment Variable](#cron-jobs---path-environment-variable)
-- [Cron Jobs - Wildcards](#cron-jobs---wildcards)
-- [Enumeración de tareas ocultas](#enumeración-de-tareas-ocultas)
-- [Referencias](#referencias)
-
 En los sistemas operativos Linux, al igual que otros sistemas, se puede automatizar el lanzamiento de programas o scripts en ciertos periodos de tiempo. Si esto se configura incorrectamente (Misconfigurations) puede llegar a permitir que los atacantes escalen privilegios.
 
 Siempre es importante entender el proceso de lo que estamos haciendo, así que vamos a ver un poco de teoría:

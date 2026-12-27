@@ -18,15 +18,6 @@ This past week I sat the famous certification by [CyberMentor](https://www.youtu
 
 So in this post I am going to share what I thought of it and a few details.
 
-- [Context](#context)
-- [Exam](#exam)
-- [Preparation courses](#preparation-courses)
-- [Is it worth it?](#is-it-worth-it)
-- [How hard is it?](#how-hard-is-it)
-- [What do I need to know?](#what-do-i-need-to-know)
-- [Tip](#tip)
-- [Conclusion](#conclusion)
-
 ## Context
 
 According to the official site, the [PNPT, Practical Network Penetration Tester](https://certifications.tcm-sec.com/pnpt/), is an exam that evaluates your ability to perform professional level external and internal network penetration testing. Students have five, 5, full days to complete the assessment and two, 2, additional days to write a report.

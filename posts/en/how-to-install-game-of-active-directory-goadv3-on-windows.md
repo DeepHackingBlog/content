@@ -15,12 +15,6 @@ lang: "en"
 
 One year ago we released an article showing how to install the best Active Directory lab for practice, GOAD. Since then, quite some time has passed and GOAD has been updating, reaching its current version, version 3. Today's article is an update and replacement of the article we did at the time, we're going to see how to install the GOAD lab on Windows using VMWare and Python. The steps to perform the installation on VirtualBox should be practically the same, but since I haven't personally tested it I can't confirm it 100%. That said, let's get started :)
 
-- [GOAD Features](#goad-features)
-- [Requirements](#requirements)
-- [Installing GOAD Using VMWare and Python](#installing-goad-using-vmware-and-python)
-- [GOAD Credentials](#goad-credentials)
-- [Possible Issues if Using WSL](#possible-issues-if-using-wsl)
-
 ## GOAD Features
 
 Let's briefly mention the features that GOAD has for those who don't know it. The infrastructure of the complete lab (which is what we're going to install) is as follows:
