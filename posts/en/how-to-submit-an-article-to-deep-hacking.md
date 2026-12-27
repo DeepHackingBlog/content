@@ -21,19 +21,6 @@ The purpose of this article is to walk you through the process of proposing arti
 
 > **New:** you can now write your article and instantly see how it will look on the blog with the [article preview](https://preview.deephacking.tech/en/). It also checks for the most common mistakes and prepares the files for the Pull Request. I explain it in the [Article preview](#article-preview) section.
 
-- [Can anyone submit articles?](#can-anyone-submit-articles)
-- [How do I propose an article?](#how-do-i-propose-an-article)
-- [Article preview](#article-preview)
-- [Markdown format](#markdown-format)
-  - [Markdown styles](#markdown-styles)
-  - [Conclusion on Markdown](#conclusion-on-markdown)
-- [Author page](#author-page)
-- [Submitting your article in English too](#submitting-your-article-in-english-too)
-- [Submission process](#submission-process)
-  - [From the preview (no Git)](#from-the-preview-no-git)
-  - [With Git](#with-git)
-- [Conclusion](#conclusion)
-
 ## Can anyone submit articles?
 
 The short answer is: yes, but not just any way.
@@ -110,7 +97,7 @@ Also:
 
 - It has a tab for each file: the Spanish article, the English article and the author page in each language. Each one can start from a template that already follows the format explained below.
 - Images are added by dragging them, pasting them into the editor or from the Images tab, and they are used with the `./images/name.png` path the repository expects.
-- It checks the article as you write: frontmatter errors, missing images or invalid image names, internal links that don't lead to any heading, code blocks without a language, links without descriptive text... Clicking a warning takes you to its line. If there are errors, the blog couldn't publish the article as it is, so try to get them down to zero.
+- It checks the article as you write: frontmatter errors, missing images or invalid image names, internal links that don't lead to any heading, code blocks without a language, links without descriptive text... Clicking a warning takes you to its line. If there are errors, the blog couldn't publish the article as it is. Get the errors down to zero and resolve the warnings too; only two are allowed: an author who doesn't have an author page yet and, when editing an older article, an `id` that doesn't match the file name.
 - When you're done, **Export for the PR** creates a `.zip` with all the files already placed in the repository folders, ready for the Pull Request (explained in [Submission process](#submission-process)).
 
 This is what the checks look like: each warning shows its line and, when you click it, the editor jumps there.
@@ -133,7 +120,7 @@ author: "<github-username-or-author-slug>"
 publishedDate: YYYY-MM-DD
 updatedDate: YYYY-MM-DD
 image: "https://cdn.deephacking.tech/i/posts/<article-slug>/<main-image>.webp"
-description: "<Brief, clear description of the article's content (150-160 characters recommended)>"
+description: "<Brief, clear description of the article's content (120 to 160 characters)>"
 categories:
   - "<main-category>"
   # - "<secondary-category>" (optional)
@@ -177,6 +164,8 @@ Finally, the name of the article's Markdown file will typically be its title in 
 This applies as long as the filename doesn't end up too long. If it does, use a shorter name with the key words.
 
 ### Markdown styles
+
+You don't need to write a table of contents: the blog generates it from the `##` and `###` headings.
 
 #### Placing 2 images in 2 columns
 
@@ -317,13 +306,12 @@ To publish an article in English, keep the following in mind:
   - Translate the `bio` field in the frontmatter.
   - Translate the description below the frontmatter, if there is one.
 
-For all of these tasks, I have prompts already written that automate them. I recommend running them to make sure everything looks right. You can check the following repository:
+There are two ready-made prompts for reviewing and translating the article in the [prompts repository](https://github.com/DeepHackingBlog/ai-prompts):
 
-- [Prompts Repository](https://github.com/DeepHackingBlog/ai-prompts)
+- `revisar-articulo.md`: reviews and fixes the formatting, frontmatter, links and text, and tells you what it changed.
+- `traducir-articulo.md`: translates the article, or the author page, into the other language.
 
-You can run them with VS Code and Copilot, or whatever tool you prefer.
-
-> Important: It is strongly recommended to run these prompts only after you have moved the article to the cloned `content` repository. You can find the recommendations in the `README.md` of that repository.
+They work with any assistant (Claude, ChatGPT, Copilot...): copy the prompt, paste the article below it and follow the instructions at its top. Use them once the article has no errors or warnings in the [preview](#article-preview), and check what they return there.
 
 ## Submission process
 

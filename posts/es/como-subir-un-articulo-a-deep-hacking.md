@@ -21,19 +21,6 @@ El propósito de este artículo es mostrar el proceso a seguir para proponer art
 
 > **Novedad:** ya podéis escribir vuestro artículo y ver al momento cómo quedará en el blog con la [vista previa de artículos](https://preview.deephacking.tech/es/). Además, revisa los errores más habituales y prepara los archivos para el Pull Request. Os lo explico en la sección [Vista previa de artículos](#vista-previa-de-artículos).
 
-- [¿Cualquier persona puede subir artículos?](#cualquier-persona-puede-subir-artículos)
-- [¿Cómo propongo un artículo?](#cómo-propongo-un-artículo)
-- [Vista previa de artículos](#vista-previa-de-artículos)
-- [Formato del Markdown](#formato-del-markdown)
-  - [Estilos para el Markdown](#estilos-para-el-markdown)
-  - [Conclusión sobre Markdown](#conclusión-sobre-markdown)
-- [Página de autor](#página-de-autor)
-- [Subir tu artículo también en inglés](#subir-tu-artículo-también-en-inglés)
-- [Proceso de subida](#proceso-de-subida)
-  - [Desde la vista previa (sin Git)](#desde-la-vista-previa-sin-git)
-  - [Con Git](#con-git)
-- [Conclusión](#conclusión)
-
 ## ¿Cualquier persona puede subir artículos?
 
 La respuesta corta es: sí… pero no de cualquier manera.
@@ -110,7 +97,7 @@ Además:
 
 - Tiene una pestaña para cada archivo: el artículo en español, el artículo en inglés y la página de autor en cada idioma. Cada una puede empezar con una plantilla que ya sigue el formato que os explico más abajo.
 - Las imágenes se añaden arrastrándolas, pegándolas en el editor o desde la pestaña Imágenes, y se usan con la ruta `./images/nombre.png` que espera el repositorio.
-- Revisa el artículo mientras lo escribís: errores en el frontmatter, imágenes que faltan o con nombres no válidos, enlaces internos que no llevan a ningún encabezado, bloques de código sin lenguaje, enlaces sin texto descriptivo... Al hacer clic en un aviso, os lleva a su línea. Si hay errores, el blog no podría publicar el artículo tal cual, así que intentad dejarlos a cero.
+- Revisa el artículo mientras lo escribís: errores en el frontmatter, imágenes que faltan o con nombres no válidos, enlaces internos que no llevan a ningún encabezado, bloques de código sin lenguaje, enlaces sin texto descriptivo... Al hacer clic en un aviso, os lleva a su línea. Si hay errores, el blog no podría publicar el artículo tal cual. Dejad los errores a cero y resolved también los avisos; solo se admiten dos: que el autor todavía no tenga página de autor y, al editar un artículo antiguo, que su `id` no coincida con el nombre del archivo.
 - Cuando terminéis, **Exportar para el PR** genera un `.zip` con todos los archivos ya colocados en las carpetas del repositorio, listo para el Pull Request (lo explico en [Proceso de subida](#proceso-de-subida)).
 
 Así se ven las comprobaciones: cada aviso indica su línea y, al hacer clic, el editor salta a ella.
@@ -133,7 +120,7 @@ author: "<usuario-github-o-slug-del-autor>"
 publishedDate: YYYY-MM-DD
 updatedDate: YYYY-MM-DD
 image: "https://cdn.deephacking.tech/i/posts/<slug-del-articulo>/<imagen-principal>.webp"
-description: "<Descripción breve y clara del contenido del artículo (150-160 caracteres recomendados)>"
+description: "<Descripción breve y clara del contenido del artículo (entre 120 y 160 caracteres)>"
 categories:
   - "<categoria-principal>"
   # - "<categoria-secundaria>" (opcional)
@@ -177,6 +164,8 @@ Para finalizar, el nombre del archivo Markdown del artículo normalmente será s
 Esto será así siempre y cuando el nombre del archivo no quede demasiado largo. En tal caso, deberás poner un nombre mas corto con las palabras claves.
 
 ### Estilos para el Markdown
+
+No hace falta que escribáis un índice: el blog lo genera solo a partir de los encabezados `##` y `###`.
 
 #### Colocar 2 imágenes en 2 columnas
 
@@ -317,13 +306,12 @@ Para publicar un artículo en inglés, hay que tener en cuenta lo siguiente:
   - Traducir el campo `bio` del frontmatter.
   - Traducir la descripción que va debajo del frontmatter, si la hay.
 
-Para todas estas tareas, tengo prompts ya escritos que las automatizan. Recomiendo que los ejecutéis para revisar que todo esté bien. Podéis consultar el siguiente repositorio:
+Para revisar el artículo y traducirlo hay dos prompts ya escritos en el [repositorio de prompts](https://github.com/DeepHackingBlog/ai-prompts):
 
-- [Repositorio de Prompts](https://github.com/DeepHackingBlog/ai-prompts)
+- `revisar-articulo.md`: revisa y corrige el formato, el frontmatter, los enlaces y el texto, y os dice qué ha cambiado.
+- `traducir-articulo.md`: traduce el artículo, o la página de autor, al otro idioma.
 
-Podéis ejecutarlo con VSCode y Copilot o la herramienta que prefiráis.
-
-> Importante: Se recomienda encarecidamente ejecutar estos prompts únicamente después de haber movido el artículo al repositorio `content` clonado. Podéis ver las recomendaciones en el `README.md` del repositorio.
+Funcionan con cualquier asistente (Claude, ChatGPT, Copilot...): copiad el prompt, pegad debajo el artículo y seguid las instrucciones de su cabecera. Usadlos cuando el artículo ya no tenga errores ni avisos en la [vista previa](#vista-previa-de-artículos), y comprobad en ella lo que devuelvan.
 
 ## Proceso de subida
 
