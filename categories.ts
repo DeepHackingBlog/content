@@ -39,6 +39,11 @@ export const CATEGORIES = {
     color: 'bg-teal-700',
     nameKey: 'categories.osint',
   },
+  ai: {
+    id: 'ai',
+    color: 'bg-fuchsia-700',
+    nameKey: 'categories.ai',
+  },
   'low-level': {
     id: 'low-level',
     color: 'bg-red-700',
